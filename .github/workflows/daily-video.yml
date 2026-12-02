@@ -70,6 +70,13 @@ jobs:
           # on-time run instead of posting a second time. The window opens 30 min before the slot.
           day=$(TZ=Asia/Tokyo date -d '495 minutes ago' +%F)
           since=$(date -u -d "$day 07:45+0900" +%Y-%m-%dT%H:%M:%SZ)
+          if [ "$day" != "$(TZ=Asia/Tokyo date +%F)" ]; then
+            # Started after midnight for yesterday's slot: posting now would put today's episode
+            # out hours early (2026-12-02 00:13), and the clock posts it at its time.
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::This backup belongs to $day and started after midnight — it does nothing (the posting clock posts today's episode on time)."
+            exit 0
+          fi
           n=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/daily-video.yml/runs" \
             -f event=workflow_dispatch -f branch=main -f created=">=$since" -F per_page=100 \
             --jq '[.workflow_runs[] | select(.display_title | endswith(" (on time)"))] | length')

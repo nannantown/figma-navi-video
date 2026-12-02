@@ -163,7 +163,8 @@ async function main() {
       // IG insights) never loses a live post. post-sns's failure still fails
       // the run afterwards.
       console.log(`\n=== Step 6: Record Upload ===`);
-      runSafe("node scripts/record-upload.mjs", "record-upload");
+      // The rendered day, not the clock when this ends (a run crossing midnight).
+      runSafe(`node scripts/record-upload.mjs --date=${dateStr}`, "record-upload");
     }
   } else {
     console.log(`\n=== Step 5: SNS posting skipped (${dryRun ? "DRY_RUN=1" : "set SNS_POST_ENABLED=true to enable"}) ===`);
