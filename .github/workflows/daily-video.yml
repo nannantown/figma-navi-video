@@ -58,36 +58,18 @@ jobs:
     timeout-minutes: 3
     permissions:
       actions: read
+      contents: read
     outputs:
       skip: ${{ steps.check.outputs.skip }}
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - id: check
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          # The broadcast day this backup belongs to = the JST date 08:15 ago (the slot time), so a
-          # backup started 12+ h late (2026-12-02: 15 h, past midnight) still finds that day's
-          # on-time run instead of posting a second time. The window opens 30 min before the slot.
-          day=$(TZ=Asia/Tokyo date -d '495 minutes ago' +%F)
-          since=$(date -u -d "$day 07:45+0900" +%Y-%m-%dT%H:%M:%SZ)
-          if [ "$day" != "$(TZ=Asia/Tokyo date +%F)" ]; then
-            # Started after midnight for yesterday's slot: posting now would put today's episode
-            # out hours early (2026-12-02 00:13), and the clock posts it at its time.
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "::notice::This backup belongs to $day and started after midnight — it does nothing (the posting clock posts today's episode on time)."
-            exit 0
-          fi
-          n=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/daily-video.yml/runs" \
-            -f event=workflow_dispatch -f branch=main -f created=">=$since" -F per_page=100 \
-            --jq '[.workflow_runs[] | select(.display_title | endswith(" (on time)"))] | length')
-          echo "on-time runs since $since: $n"
-          if [ "$n" -gt 0 ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "::notice::The posting clock already started today's run on time — this late backup does nothing."
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::No on-time run since this broadcast day's window opened — the posting clock missed it, so this backup posts (scripts/posted-guard.mjs still skips a day already on record)."
-          fi
+        run: node scripts/backup-gate.mjs
 
   generate-video:
     needs: backup-gate

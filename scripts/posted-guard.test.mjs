@@ -81,9 +81,14 @@ test("the day's record is written under the rendered day (--date from pipeline.m
   assert.match(readFileSync(join(here, "pipeline.mjs"), "utf-8"), /record-upload\.mjs --date=\$\{dateStr\}/);
 });
 
-test("the late backup looks back to the broadcast day's slot, not a fixed 12 hours", () => {
+test("the backup workflow calls the tested gate", () => {
   const yml = readFileSync(join(here, "../.github/workflows/daily-video.yml"), "utf-8");
-  assert.doesNotMatch(yml, /12 hours ago/);
-  assert.match(yml, /day=\$\(TZ=Asia\/Tokyo date -d '\d+ minutes ago' \+%F\)/);
-  assert.match(yml, /if \[ "\$day" != "\$\(TZ=Asia\/Tokyo date \+%F\)" \]; then/, "a backup started after midnight does nothing");
+  assert.match(yml, /run: node scripts\/backup-gate\.mjs/);
+  assert.match(yml, /contents: read/);
+  assert.doesNotMatch(yml, /minutes ago|12 hours ago/);
+});
+
+test("Release day comes from the video just like the posted guard and recorder", () => {
+  const src = readFileSync(join(here, "post-sns.mjs"), "utf-8");
+  assert.match(src, /const dateStr = videoDate\(videoPath\)\.replaceAll\("-", ""\)/);
 });
