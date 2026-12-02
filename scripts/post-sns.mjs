@@ -18,6 +18,7 @@ import { execSync } from "child_process";
 import { existsSync, readFileSync } from "fs";
 import { join, dirname, basename } from "path";
 import { fileURLToPath } from "url";
+import { liveHistory, postPlan, postedOn, videoDate } from "./posted-guard.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = join(__dirname, "..");
@@ -167,6 +168,12 @@ async function main() {
   }
   console.log(`Video: ${videoPath}`);
 
+  // Never post the same day twice (scripts/posted-guard.mjs): the live record decides per platform.
+  const day = videoDate(videoPath);
+  const plan = postPlan(postedOn(liveHistory(rootDir), day));
+  if (plan.why) console.log(`::notice title=Already posted::${day}: ${plan.why}`);
+  if (!plan.youtube && !plan.instagram) return;
+
   // Step 1: Generate captions
   console.log("\n=== Generating Captions ===");
   run("node scripts/generate-caption.mjs", { stdio: "inherit" });
@@ -184,8 +191,8 @@ async function main() {
   // resumable upload directly; the GitHub Release above is kept as an
   // archival copy and a fallback source for manual re-posting.
   const results = {
-    youtube: await uploadYouTube(videoPath),
-    instagram: await uploadInstagram(videoPath, urls?.coverUrl),
+    youtube: plan.youtube ? await uploadYouTube(videoPath) : null,
+    instagram: plan.instagram ? await uploadInstagram(videoPath, urls?.coverUrl) : null,
   };
 
   // Summary
