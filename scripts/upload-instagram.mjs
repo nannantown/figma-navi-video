@@ -21,6 +21,7 @@
  * --url falls back to URL-based upload (kept for backwards compatibility).
  */
 
+import { publishOnce, sourceDate } from "./posting-receipts.mjs";
 import { readFileSync, statSync, writeFileSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
@@ -47,9 +48,8 @@ async function graphPost(path, params) {
   });
   const data = await res.json();
   if (data.error) {
-    throw new Error(
-      `Graph API error: ${data.error.message} (code: ${data.error.code})`
-    );
+    throw Object.assign(new Error(`Graph API error: ${data.error.message} (code: ${data.error.code})`),
+      { graphCode: data.error.code, graphSubcode: data.error.error_subcode });
   }
   return data;
 }
@@ -277,24 +277,16 @@ async function main() {
   await waitForMediaReady(containerId, pageToken);
 
   console.log("  Publishing...");
-  const published = await graphPost(`/${INSTAGRAM_USER_ID}/media_publish`, {
-    creation_id: containerId,
-    access_token: pageToken,
+  const published = await publishOnce({ rootDir: join(__dirname, ".."), date: sourceDate(source.value), platform: "instagram",
+    publish: async () => {
+      const response = await graphPost(`/${INSTAGRAM_USER_ID}/media_publish`, {
+        creation_id: containerId, access_token: pageToken,
+      });
+      return { mediaId: response.id, publishedAt: new Date().toISOString() };
+    },
   });
-
-  const mediaId = published.id;
+  const mediaId = published.mediaId;
   console.log(`  Published! Media ID: ${mediaId}`);
-
-  // Persist for record-upload.mjs so insights never need date-matching
-  // for new posts. Best-effort: a write failure must not fail the upload.
-  try {
-    writeFileSync(
-      join(outputDir, "instagram-result.json"),
-      JSON.stringify({ mediaId, publishedAt: new Date().toISOString() }, null, 2)
-    );
-  } catch (err) {
-    console.error(`  Could not write instagram-result.json: ${err.message}`);
-  }
 
   return { mediaId };
 }

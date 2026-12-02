@@ -241,7 +241,8 @@ jobs:
             echo "push attempt $i failed, retrying"
             sleep $((i * 10))
           done
-          echo "::warning title=performance history::push failed after 3 attempts — today's upload record is not on main (non-blocking; add it before the next routine, or the 30-day repeat check and the PDCA report miss this day)"
+          echo "::error title=performance history::push failed after 3 attempts — publication receipts still prevent a duplicate; restore today's record before the next routine"
+          exit 1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

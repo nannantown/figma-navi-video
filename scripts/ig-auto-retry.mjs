@@ -3,8 +3,9 @@
  * reached YouTube but Instagram failed, post the SAME archived video again a few
  * hours later — Instagram only, never twice, never re-rendered.
  *
- * The same file lives in github-trending-video, coffee-daily-video,
- * figma-navi-video and kawagutsu-zukan-video — change all four together.
+ * The original retry logic is shared with github-trending-video and kawagutsu-zukan-video.
+ * Coffee and AI Ground additionally use posting-receipts.mjs; port that helper
+ * and its workflow credentials together when moving these receipt checks.
  *
  *   node scripts/ig-auto-retry.mjs gate --records=data/performance-history.json --post-time=08:00 --last-slot="7 5 * * *" [--date=YYYYMMDD]
  *     → $GITHUB_OUTPUT go=true|false, final=true|false, stamp=YYYYMMDD, date=YYYY-MM-DD
@@ -38,6 +39,7 @@
  * earlier slot. Anything else that fails on an earlier slot is a note — the job
  * has continue-on-error and the next slot tries again; the last slot goes red.
  */
+import { clearLocalResults, receiptStore, restoreResults, withReceipts } from "./posting-receipts.mjs";
 import { execFileSync } from "node:child_process";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -268,17 +270,28 @@ function gate() {
     return;
   }
   // The live main, not this checkout: the daily run may have pushed its record after we started.
+  clearLocalResults(process.cwd());
   sh("git", ["fetch", "--quiet", "origin", "main"]);
   const data = JSON.parse(sh("git", ["show", `origin/main:${records}`]));
+  const receipts = receiptStore(process.cwd(), isoDate(stamp)).read();
+  const entry = data.videos?.find((v) => v.date === isoDate(stamp));
+  const posted = withReceipts({ youtube: entry?.videoId || null, instagram: entry?.instagram?.mediaId || null }, receipts);
+  restoreResults(process.cwd(), receipts);
+  const entries = (data.videos || []).filter((v) => v.date !== isoDate(stamp));
+  const merged = { ...entry, date: isoDate(stamp), videoId: posted.youtube,
+    instagram: posted.instagram ? { ...(entry?.instagram || {}), mediaId: posted.instagram } : null };
+  if (posted.youtube || posted.instagram) delete merged.skip;
+  entries.push(merged);
+  const recovered = Object.values(receipts).some((receipt) => receipt.status === "succeeded");
   const runs = JSON.parse(sh("gh", ["run", "list", "--workflow", "daily-video.yml", "--branch", "main", "--limit", "10", "--json", "status,updatedAt,createdAt,event,displayTitle"]));
   const dailyRunning = runs.some((r) => r.status !== "completed");
   const lastDone = postingRuns(runs).find((r) => r.status === "completed");
   const minutesSinceDaily = lastDone ? (Date.now() - Date.parse(lastDone.updatedAt)) / 60_000 : Infinity;
   const final = isFinalAttempt(auto ? "schedule" : process.env.GITHUB_EVENT_NAME, process.env.EVENT_SCHEDULE, arg("last-slot"));
-  const { go, reason } = recordDecision(data.videos ?? data.aired, stamp, { dailyRunning, auto, final, minutesSinceDaily, force: arg("force") === "true" });
+  const { go, reason } = recordDecision(entries, stamp, { dailyRunning, auto, final, minutesSinceDaily, force: arg("force") === "true" });
   console.log(reason);
   if (go) console.log(final ? "Last attempt: a failure turns this run red." : "Earlier slot: a failure is a warning, the next slot tries again.");
-  output({ go, final, stamp, date: isoDate(stamp) });
+  output({ go, final, stamp, date: isoDate(stamp), recovered });
 }
 
 async function check() {
@@ -312,6 +325,7 @@ async function check() {
   const posted = decision.action === "posted" && decision.media;
   const unknown = decision.action === "unknown" && decision.media;
   if (posted) {
+    receiptStore(process.cwd(), isoDate(stamp)).finish("instagram", { mediaId: posted.id, publishedAt: posted.timestamp });
     console.log(`::notice title=Already on Instagram::${isoDate(stamp)} is on Instagram (${posted.id}, ${posted.timestamp}) with this caption — recording it, not posting twice.`);
     mkdirSync("output", { recursive: true });
     writeFileSync("output/instagram-result.json", JSON.stringify({ mediaId: posted.id, publishedAt: posted.timestamp }, null, 2));
@@ -320,6 +334,13 @@ async function check() {
   }
   if (unknown) {
     stop(`the account already has a post since ${arg("post-time")} JST on ${isoDate(stamp)} (${unknown.id}, ${unknown.timestamp}) with a different caption — posting could put the day out twice. A person checks the account.`);
+  }
+  const receipt = receiptStore(process.cwd(), isoDate(stamp)).read().instagram;
+  if (receipt.status === "unknown") stop(`${isoDate(stamp)}: Instagram publish response is unknown; inspect the account before another attempt`);
+  if (receipt.status === "succeeded") {
+    restoreResults(process.cwd(), { instagram: receipt });
+    output({ posted: true, mediaId: receipt.result.mediaId });
+    return;
   }
   console.log(`Nothing on Instagram since ${arg("post-time")} JST on ${isoDate(stamp)} — posting.`);
   output({ posted: false });

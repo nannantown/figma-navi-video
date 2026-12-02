@@ -44,7 +44,7 @@ export function postPlan({ youtube, instagram }) {
 
 /**
  * The record on origin/main in Actions (3 tries), else the checked-out file. When main can't
- * be read the checked-out file still decides (with a warning) — the daily post must not stop.
+ * be read in Actions, stop explicitly: a stale checkout cannot authorize a second publication.
  */
 export function liveHistory(rootDir, { env = process.env, exec = execFileSync, warn = console.warn } = {}) {
   const local = () => {
@@ -61,6 +61,5 @@ export function liveHistory(rootDir, { env = process.env, exec = execFileSync, w
       last = err;
     }
   }
-  warn(`::warning title=Posted check::could not read ${HISTORY_PATH} on origin/main (${last?.message}) — checking the checked-out copy instead`);
-  return local();
+  throw new Error(`Posted check could not read ${HISTORY_PATH} on origin/main (${last?.message}); not publishing from a stale checkout`);
 }

@@ -103,6 +103,13 @@ export function mergeVideoEntry(existing, next) {
       if (!hasNumbers && existing.stats) continue;
     }
     if (key === "instagram" && existing.instagram?.mediaId && !value?.mediaId) continue;
+    if (key === "instagram" && existing.instagram?.mediaId === value?.mediaId) {
+      // A publication receipt knows the ID, not the insights already measured for it.
+      merged.instagram = { ...existing.instagram, ...Object.fromEntries(
+        Object.entries(value).filter(([, metric]) => !isEmptyValue(metric))
+      ) };
+      continue;
+    }
     merged[key] = value;
   }
   // A day that posted is no longer a paused day.

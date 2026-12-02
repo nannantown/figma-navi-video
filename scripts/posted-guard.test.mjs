@@ -54,17 +54,14 @@ test("liveHistory reads origin/main in Actions", () => {
   assert.deepEqual(calls, ["fetch --quiet origin main", `show origin/main:${HISTORY_PATH}`]);
 });
 
-test("liveHistory falls back to the checked-out copy (with a warning) when main can't be read", () => {
+test("liveHistory stops explicitly when live main cannot be read, without trusting a stale checkout", () => {
   const root = mkdtempSync(join(tmpdir(), "posted-guard-"));
   mkdirSync(join(root, "data"));
   writeFileSync(join(root, HISTORY_PATH), JSON.stringify(history));
   let tries = 0;
-  const warnings = [];
   const exec = () => { tries++; throw new Error("network down"); };
-  const got = liveHistory(root, { env: { GITHUB_ACTIONS: "true" }, exec, warn: (m) => warnings.push(m) });
+  assert.throws(() => liveHistory(root, { env: { GITHUB_ACTIONS: "true" }, exec }), /not publishing from a stale checkout/);
   assert.equal(tries, 3);
-  assert.equal(postedOn(got, "2026-12-02").youtube, "yt2");
-  assert.match(warnings[0], /network down/);
   assert.deepEqual(liveHistory(join(root, "missing"), { env: {} }), { videos: [] });
 });
 

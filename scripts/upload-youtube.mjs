@@ -10,6 +10,7 @@
  *   node scripts/upload-youtube.mjs --video=output/trending-20260405.mp4
  */
 
+import { publishOnce, sourceDate } from "./posting-receipts.mjs";
 import { google } from "googleapis";
 import { readFileSync, writeFileSync, createReadStream } from "fs";
 import { join, dirname } from "path";
@@ -68,7 +69,10 @@ async function main() {
   console.log(`  Title: ${title}`);
   console.log(`  Uploading...`);
 
-  const res = await youtube.videos.insert({
+  const publicationDate = sourceDate(videoPath);
+  const published = await publishOnce({ rootDir: join(__dirname, ".."), date: publicationDate, platform: "youtube",
+    publish: async () => {
+      const res = await youtube.videos.insert({
     part: ["snippet", "status"],
     requestBody: {
       snippet: {
@@ -90,8 +94,11 @@ async function main() {
     },
   });
 
-  const videoId = res.data.id;
-  const videoUrl = `https://youtube.com/shorts/${videoId}`;
+      const videoId = res.data.id;
+      return { videoId, videoUrl: `https://youtube.com/shorts/${videoId}`, uploadedAt: new Date().toISOString() };
+    },
+  });
+  const { videoId, videoUrl } = published;
   console.log(`  Uploaded! ${videoUrl}`);
 
   // Persist upload result first — record-upload.mjs needs it even if the thumbnail step hangs
