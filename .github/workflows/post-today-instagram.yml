@@ -182,6 +182,7 @@ jobs:
         id: check
         if: steps.gate.outputs.go == 'true'
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
@@ -197,6 +198,7 @@ jobs:
         id: upload
         if: steps.gate.outputs.go == 'true' && steps.check.outputs.posted == 'false' && (env.AUTO != 'true' || steps.count.outputs.go == 'true')
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
@@ -229,7 +231,7 @@ jobs:
       # the genre trial. Also runs when the check found the day already on
       # Instagram (a publish whose reply was lost) — its media id is recorded.
       - name: Record the post
-        if: always() && steps.gate.outputs.go == 'true' && hashFiles('output/instagram-result.json') != ''
+        if: always() && (steps.gate.outputs.go == 'true' || steps.gate.outputs.recovered == 'true') && (hashFiles('output/instagram-result.json') != '' || hashFiles('output/upload-result.json') != '')
         env:
           TZ: Asia/Tokyo
           # The day being recovered, not today: recording an older post as today
@@ -248,7 +250,7 @@ jobs:
             # Record onto the fresh main (output/ is untracked and survives), so a
             # stats/routine commit made meanwhile is folded in, not overwritten.
             git checkout -f -B main FETCH_HEAD
-            node scripts/record-upload.mjs
+            node scripts/record-upload.mjs --date="$RECORD_DATE"
             git add data/performance-history.json
             if git diff --staged --quiet; then
               echo "History unchanged, nothing to commit"

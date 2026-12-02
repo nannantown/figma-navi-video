@@ -14,10 +14,12 @@
  *   GITHUB_REPOSITORY (automatically available in GitHub Actions)
  */
 
+import { clearLocalResults, receiptStore, restoreResults, assertKnownOrUnattempted, withReceipts } from "./posting-receipts.mjs";
 import { execSync } from "child_process";
 import { existsSync, readFileSync } from "fs";
 import { join, dirname, basename } from "path";
 import { fileURLToPath } from "url";
+import { liveHistory, postPlan, postedOn, videoDate } from "./posted-guard.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = join(__dirname, "..");
@@ -59,8 +61,7 @@ async function createGitHubRelease(videoPath, coverPath) {
     return null;
   }
 
-  const today = new Date();
-  const dateStr = `${today.getFullYear()}${String(today.getMonth() + 1).padStart(2, "0")}${String(today.getDate()).padStart(2, "0")}`;
+  const dateStr = videoDate(videoPath).replaceAll("-", "");
   const tag = `v${dateStr}`;
   const title = `New AI Tools ${dateStr}`;
   const videoFileName = basename(videoPath);
@@ -167,6 +168,18 @@ async function main() {
   }
   console.log(`Video: ${videoPath}`);
 
+  // Never post the same day twice (scripts/posted-guard.mjs): the live record decides per platform.
+  const day = videoDate(videoPath);
+  clearLocalResults(rootDir);
+  const history = liveHistory(rootDir);
+  const receipts = receiptStore(rootDir, day).read();
+  const known = withReceipts(postedOn(history, day), receipts);
+  restoreResults(rootDir, receipts);
+  assertKnownOrUnattempted(receipts, day, known);
+  const plan = postPlan(known);
+  if (plan.why) console.log(`::notice title=Already posted::${day}: ${plan.why}`);
+  if (!plan.youtube && !plan.instagram) return;
+
   // Step 1: Generate captions
   console.log("\n=== Generating Captions ===");
   run("node scripts/generate-caption.mjs", { stdio: "inherit" });
@@ -184,8 +197,8 @@ async function main() {
   // resumable upload directly; the GitHub Release above is kept as an
   // archival copy and a fallback source for manual re-posting.
   const results = {
-    youtube: await uploadYouTube(videoPath),
-    instagram: await uploadInstagram(videoPath, urls?.coverUrl),
+    youtube: plan.youtube ? await uploadYouTube(videoPath) : null,
+    instagram: plan.instagram ? await uploadInstagram(videoPath, urls?.coverUrl) : null,
   };
 
   // Summary

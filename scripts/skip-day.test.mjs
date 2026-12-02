@@ -230,6 +230,22 @@ test("merging never trades a real value for an empty one, and clears a paused da
   assert.equal(replaced.videos[0].videoId, null);
 });
 
+test("recording a recovered Instagram ID keeps measured metrics, while a real zero can update them", () => {
+  const existing = { ...postedDay("2026-09-17"), instagram: { mediaId: "ig-1", views: 90, saved: 4, reach: 80, updatedAt: "measured" } };
+  const recovered = buildPostEntry({ date: existing.date, igResult: { mediaId: "ig-1" } });
+  const merged = mergeVideoEntry(existing, recovered);
+  assert.equal(merged.instagram.views, 90);
+  assert.equal(merged.instagram.saved, 4);
+  assert.equal(merged.instagram.reach, 80);
+  assert.equal(merged.instagram.updatedAt, "measured");
+  const updated = mergeVideoEntry(merged, { instagram: { mediaId: "ig-1", saved: 0, updatedAt: "new-measurement" } });
+  assert.equal(updated.instagram.saved, 0, "a measured zero is not an unknown value");
+  assert.equal(updated.instagram.views, 90);
+  assert.equal(updated.instagram.updatedAt, "new-measurement");
+  const different = mergeVideoEntry(existing, { instagram: { mediaId: "ig-2", saved: null } });
+  assert.equal(different.instagram.views, undefined, "another media ID must not inherit the first post's metrics");
+});
+
 test("resolveRecordDate takes the day from --date or RECORD_DATE, and refuses junk", () => {
   const now = new Date("2026-09-17T09:00:00+09:00");
   assert.equal(resolveRecordDate({ argv: ["node", "x"], env: {}, now }), "2026-09-17");
