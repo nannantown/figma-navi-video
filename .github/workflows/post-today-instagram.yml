@@ -250,7 +250,7 @@ jobs:
             # Record onto the fresh main (output/ is untracked and survives), so a
             # stats/routine commit made meanwhile is folded in, not overwritten.
             git checkout -f -B main FETCH_HEAD
-            node scripts/record-upload.mjs
+            node scripts/record-upload.mjs --date="$RECORD_DATE"
             git add data/performance-history.json
             if git diff --staged --quiet; then
               echo "History unchanged, nothing to commit"

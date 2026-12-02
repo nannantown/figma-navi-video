@@ -173,10 +173,9 @@ async function main() {
   clearLocalResults(rootDir);
   const history = liveHistory(rootDir);
   const receipts = receiptStore(rootDir, day).read();
-  const posted = postedOn(history, day);
-  const known = withReceipts(posted, receipts);
-  assertKnownOrUnattempted(receipts, day, posted);
+  const known = withReceipts(postedOn(history, day), receipts);
   restoreResults(rootDir, receipts);
+  assertKnownOrUnattempted(receipts, day, known);
   const plan = postPlan(known);
   if (plan.why) console.log(`::notice title=Already posted::${day}: ${plan.why}`);
   if (!plan.youtube && !plan.instagram) return;

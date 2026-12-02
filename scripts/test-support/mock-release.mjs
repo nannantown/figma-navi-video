@@ -12,6 +12,7 @@ const path = require("node:path");
 const args = process.argv.slice(2);
 const directory = path.join(process.cwd(), "mock-release", args[2]);
 fs.mkdirSync(directory, { recursive: true });
+if (args[0] === "run" && args[1] === "list") { process.stdout.write("[]"); process.exit(0); }
 if (args[0] !== "release") throw new Error("Only fixture Release commands are supported");
 if (args[1] === "view") process.stdout.write(JSON.stringify({ assets: fs.readdirSync(directory).map((name) => ({ name })) }));
 else if (args[1] === "download") process.stdout.write(fs.readFileSync(path.join(directory, args[args.indexOf("-p") + 1])));
