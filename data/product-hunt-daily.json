@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "fetchedAt": "2026-12-02T15:19:14.696Z",
-  "forVideoDate": "2026-12-03",
-  "freshSince": "2026-12-01T08:00:00.000Z",
+  "fetchedAt": "2026-12-03T05:33:55.827Z",
+  "forVideoDate": "2026-12-04",
+  "freshSince": "2026-12-02T08:00:00.000Z",
   "source": "feed",
   "mode": "pickup",
   "note": "Official Atom feed (default since the owner decision of 2026-09-15; AI category first). Order is NOT a ranking — use only posts with fresh=true (new launch: publishedAt or listedAfter inside the window) and present them as an editorial pickup (2-5 tools, never 'TOP5').",
@@ -68,19 +68,19 @@
         },
         {
           "order": 3,
-          "id": "1339402",
-          "name": "Friday",
-          "tagline": "Claude Code writes it. Codex reviews it. You ship it.",
+          "id": "1333286",
+          "name": "Wellows 2.0",
+          "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
           "description": "",
-          "slug": "friday-work",
-          "url": "https://www.producthunt.com/products/friday-work",
-          "phUrl": "https://www.producthunt.com/products/friday-work",
-          "website": "https://www.producthunt.com/r/p/1339402?app_id=339",
+          "slug": "wellows-3",
+          "url": "https://www.producthunt.com/products/wellows-3",
+          "phUrl": "https://www.producthunt.com/products/wellows-3",
+          "website": "https://www.producthunt.com/r/p/1333286?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-01T17:25:36-08:00",
+          "createdAt": "2026-11-27T04:08:36-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-01T17:25:36-08:00",
+          "publishedAt": "2026-11-27T04:08:36-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -116,174 +116,6 @@
         },
         {
           "order": 5,
-          "id": "1333286",
-          "name": "Wellows 2.0",
-          "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
-          "description": "",
-          "slug": "wellows-3",
-          "url": "https://www.producthunt.com/products/wellows-3",
-          "phUrl": "https://www.producthunt.com/products/wellows-3",
-          "website": "https://www.producthunt.com/r/p/1333286?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-27T04:08:36-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-27T04:08:36-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 6,
-          "id": "1328304",
-          "name": "Localhero.ai",
-          "tagline": "Make your app multilingual",
-          "description": "",
-          "slug": "localhero-ai",
-          "url": "https://www.producthunt.com/products/localhero-ai",
-          "phUrl": "https://www.producthunt.com/products/localhero-ai",
-          "website": "https://www.producthunt.com/r/p/1328304?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-23T14:12:21-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-23T14:12:21-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 7,
-          "id": "1337689",
-          "name": "Software Factory Security",
-          "tagline": "Access control for fleets of AI coding agents",
-          "description": "",
-          "slug": "permit-io",
-          "url": "https://www.producthunt.com/products/permit-io",
-          "phUrl": "https://www.producthunt.com/products/permit-io",
-          "website": "https://www.producthunt.com/r/p/1337689?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T13:17:08-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T13:17:08-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 8,
-          "id": "1339320",
-          "name": "Atelier Social MCP",
-          "tagline": "Let your AI agent run your social media",
-          "description": "",
-          "slug": "atelier-social-mcp",
-          "url": "https://www.producthunt.com/products/atelier-social-mcp",
-          "phUrl": "https://www.producthunt.com/products/atelier-social-mcp",
-          "website": "https://www.producthunt.com/r/p/1339320?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T15:03:56-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T15:03:56-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 9,
-          "id": "1333314",
-          "name": "Atelier by Drippy",
-          "tagline": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
-          "description": "",
-          "slug": "drippy-beta",
-          "url": "https://www.producthunt.com/products/drippy-beta",
-          "phUrl": "https://www.producthunt.com/products/drippy-beta",
-          "website": "https://www.producthunt.com/r/p/1333314?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-27T04:33:05-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-27T04:33:05-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 10,
-          "id": "1339298",
-          "name": "REA Cloud",
-          "tagline": "Reverse engineer software in your browser",
-          "description": "",
-          "slug": "rea-cloud",
-          "url": "https://www.producthunt.com/products/rea-cloud",
-          "phUrl": "https://www.producthunt.com/products/rea-cloud",
-          "website": "https://www.producthunt.com/r/p/1339298?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T14:32:14-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T14:32:14-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 11,
-          "id": "1324569",
-          "name": "Thrivea",
-          "tagline": "Free hiring for startups, HR for every day after",
-          "description": "",
-          "slug": "thrivea",
-          "url": "https://www.producthunt.com/products/thrivea",
-          "phUrl": "https://www.producthunt.com/products/thrivea",
-          "website": "https://www.producthunt.com/r/p/1324569?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-20T09:53:34-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-20T09:53:34-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 12,
           "id": "1339122",
           "name": "HobCrew",
           "tagline": "Ready-made AI crews for everyday routines",
@@ -307,7 +139,127 @@
           "fresh": true
         },
         {
-          "order": 13,
+          "order": 6,
+          "id": "1333314",
+          "name": "Atelier by Drippy",
+          "tagline": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
+          "description": "",
+          "slug": "drippy-beta",
+          "url": "https://www.producthunt.com/products/drippy-beta",
+          "phUrl": "https://www.producthunt.com/products/drippy-beta",
+          "website": "https://www.producthunt.com/r/p/1333314?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-27T04:33:05-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-27T04:33:05-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 7,
+          "id": "1339741",
+          "name": "Kai",
+          "tagline": "AI sticky notes: your memories at the speed of AI",
+          "description": "",
+          "slug": "kai-9001",
+          "url": "https://www.producthunt.com/products/kai-9001",
+          "phUrl": "https://www.producthunt.com/products/kai-9001",
+          "website": "https://www.producthunt.com/r/p/1339741?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T23:07:21-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T23:07:21-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 8,
+          "id": "1324569",
+          "name": "Thrivea",
+          "tagline": "Free hiring for startups, HR for every day after",
+          "description": "",
+          "slug": "thrivea",
+          "url": "https://www.producthunt.com/products/thrivea",
+          "phUrl": "https://www.producthunt.com/products/thrivea",
+          "website": "https://www.producthunt.com/r/p/1324569?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-20T09:53:34-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-20T09:53:34-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 9,
+          "id": "1339320",
+          "name": "Atelier Social MCP",
+          "tagline": "Let your AI agent run your social media",
+          "description": "",
+          "slug": "atelier-social-mcp",
+          "url": "https://www.producthunt.com/products/atelier-social-mcp",
+          "phUrl": "https://www.producthunt.com/products/atelier-social-mcp",
+          "website": "https://www.producthunt.com/r/p/1339320?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T15:03:56-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T15:03:56-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 10,
+          "id": "1337689",
+          "name": "Software Factory Security",
+          "tagline": "Access control for fleets of AI coding agents",
+          "description": "",
+          "slug": "permit-io",
+          "url": "https://www.producthunt.com/products/permit-io",
+          "phUrl": "https://www.producthunt.com/products/permit-io",
+          "website": "https://www.producthunt.com/r/p/1337689?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T13:17:08-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T13:17:08-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 11,
           "id": "1333124",
           "name": "GWork",
           "tagline": "A safe way to bring AI to employees where they already work",
@@ -331,20 +283,68 @@
           "fresh": true
         },
         {
-          "order": 14,
-          "id": "1339303",
-          "name": "Next Gen Zaps by Zapier",
-          "tagline": "Your agent builds the workflow. Zapier keeps it running.",
+          "order": 12,
+          "id": "1339402",
+          "name": "Friday",
+          "tagline": "Claude Code writes it. Codex reviews it. You ship it.",
           "description": "",
-          "slug": "zapier",
-          "url": "https://www.producthunt.com/products/zapier",
-          "phUrl": "https://www.producthunt.com/products/zapier",
-          "website": "https://www.producthunt.com/r/p/1339303?app_id=339",
+          "slug": "friday-work",
+          "url": "https://www.producthunt.com/products/friday-work",
+          "phUrl": "https://www.producthunt.com/products/friday-work",
+          "website": "https://www.producthunt.com/r/p/1339402?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-01T14:42:58-08:00",
+          "createdAt": "2026-12-01T17:25:36-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-01T14:42:58-08:00",
+          "publishedAt": "2026-12-01T17:25:36-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 13,
+          "id": "1328304",
+          "name": "Localhero.ai",
+          "tagline": "Make your app multilingual",
+          "description": "",
+          "slug": "localhero-ai",
+          "url": "https://www.producthunt.com/products/localhero-ai",
+          "phUrl": "https://www.producthunt.com/products/localhero-ai",
+          "website": "https://www.producthunt.com/r/p/1328304?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-23T14:12:21-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-23T14:12:21-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 14,
+          "id": "1339298",
+          "name": "REA Cloud",
+          "tagline": "Reverse engineer software in your browser",
+          "description": "",
+          "slug": "rea-cloud",
+          "url": "https://www.producthunt.com/products/rea-cloud",
+          "phUrl": "https://www.producthunt.com/products/rea-cloud",
+          "website": "https://www.producthunt.com/r/p/1339298?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T14:32:14-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T14:32:14-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -356,102 +356,6 @@
         },
         {
           "order": 15,
-          "id": "1339155",
-          "name": "Squire",
-          "tagline": "Run a 24/7 company of AI agents in the cloud",
-          "description": "",
-          "slug": "squire-7",
-          "url": "https://www.producthunt.com/products/squire-7",
-          "phUrl": "https://www.producthunt.com/products/squire-7",
-          "website": "https://www.producthunt.com/r/p/1339155?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T11:40:40-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T11:40:40-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 16,
-          "id": "1338806",
-          "name": "HRun",
-          "tagline": "Launch AI coding sessions across Mac & SSH hosts in 1 click",
-          "description": "",
-          "slug": "hrun",
-          "url": "https://www.producthunt.com/products/hrun",
-          "phUrl": "https://www.producthunt.com/products/hrun",
-          "website": "https://www.producthunt.com/r/p/1338806?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T07:28:36-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T07:28:36-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 17,
-          "id": "1339433",
-          "name": "Willow for Android",
-          "tagline": "Turn your voice into ready-to-send text in any app",
-          "description": "",
-          "slug": "willow-voice",
-          "url": "https://www.producthunt.com/products/willow-voice",
-          "phUrl": "https://www.producthunt.com/products/willow-voice",
-          "website": "https://www.producthunt.com/r/p/1339433?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T18:02:47-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T18:02:47-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 18,
-          "id": "1339043",
-          "name": "Singularity",
-          "tagline": "Paid Marketing Agentified",
-          "description": "",
-          "slug": "hawky-3",
-          "url": "https://www.producthunt.com/products/hawky-3",
-          "phUrl": "https://www.producthunt.com/products/hawky-3",
-          "website": "https://www.producthunt.com/r/p/1339043?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T10:07:10-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T10:07:10-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 19,
           "id": "1327351",
           "name": "SoKal: Shared Calendar",
           "tagline": "Plan with friends & family through Claude, ChatGPT or Gemini",
@@ -475,79 +379,7 @@
           "fresh": true
         },
         {
-          "order": 20,
-          "id": "1338303",
-          "name": "opencommerce for Muse",
-          "tagline": "Muse finds the best price and buys it for you",
-          "description": "",
-          "slug": "opencommerce",
-          "url": "https://www.producthunt.com/products/opencommerce",
-          "phUrl": "https://www.producthunt.com/products/opencommerce",
-          "website": "https://www.producthunt.com/r/p/1338303?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T00:36:21-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T00:36:21-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 21,
-          "id": "1337067",
-          "name": "Referat",
-          "tagline": "Private meeting recorder: transcript, speakers, summary",
-          "description": "",
-          "slug": "referat",
-          "url": "https://www.producthunt.com/products/referat",
-          "phUrl": "https://www.producthunt.com/products/referat",
-          "website": "https://www.producthunt.com/r/p/1337067?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T05:42:11-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T05:42:11-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 22,
-          "id": "1333601",
-          "name": "withvibe",
-          "tagline": "Self-hosted AI dev environments your whole team can join",
-          "description": "",
-          "slug": "withvibe",
-          "url": "https://www.producthunt.com/products/withvibe",
-          "phUrl": "https://www.producthunt.com/products/withvibe",
-          "website": "https://www.producthunt.com/r/p/1333601?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-27T09:21:32-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-27T09:21:32-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 23,
+          "order": 16,
           "id": "1339533",
           "name": "Wafflenote",
           "tagline": "Meeting notes for any call, on your PC or in the cloud",
@@ -571,7 +403,79 @@
           "fresh": true
         },
         {
-          "order": 24,
+          "order": 17,
+          "id": "1337067",
+          "name": "Referat",
+          "tagline": "Private meeting recorder: transcript, speakers, summary",
+          "description": "",
+          "slug": "referat",
+          "url": "https://www.producthunt.com/products/referat",
+          "phUrl": "https://www.producthunt.com/products/referat",
+          "website": "https://www.producthunt.com/r/p/1337067?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T05:42:11-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T05:42:11-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 18,
+          "id": "1338806",
+          "name": "HRun",
+          "tagline": "Launch AI coding sessions across Mac & SSH hosts in 1 click",
+          "description": "",
+          "slug": "hrun",
+          "url": "https://www.producthunt.com/products/hrun",
+          "phUrl": "https://www.producthunt.com/products/hrun",
+          "website": "https://www.producthunt.com/r/p/1338806?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T07:28:36-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T07:28:36-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 19,
+          "id": "1339303",
+          "name": "Next Gen Zaps by Zapier",
+          "tagline": "Your agent builds the workflow. Zapier keeps it running.",
+          "description": "",
+          "slug": "zapier",
+          "url": "https://www.producthunt.com/products/zapier",
+          "phUrl": "https://www.producthunt.com/products/zapier",
+          "website": "https://www.producthunt.com/r/p/1339303?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T14:42:58-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T14:42:58-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 20,
           "id": "1339275",
           "name": "AssemblyAI now on SageMaker",
           "tagline": "Real-time Speech-to-Text for voice agents, inside your VPC",
@@ -595,295 +499,127 @@
           "fresh": true
         },
         {
-          "order": 25,
-          "id": "1330052",
-          "name": "Hexby.ai",
-          "tagline": "Design directly in your codebase with your agents & team",
+          "order": 21,
+          "id": "1339433",
+          "name": "Willow for Android",
+          "tagline": "Turn your voice into ready-to-send text in any app",
           "description": "",
-          "slug": "hexby-ai",
-          "url": "https://www.producthunt.com/products/hexby-ai",
-          "phUrl": "https://www.producthunt.com/products/hexby-ai",
-          "website": "https://www.producthunt.com/r/p/1330052?app_id=339",
+          "slug": "willow-voice",
+          "url": "https://www.producthunt.com/products/willow-voice",
+          "phUrl": "https://www.producthunt.com/products/willow-voice",
+          "website": "https://www.producthunt.com/r/p/1339433?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-24T21:40:03-08:00",
+          "createdAt": "2026-12-01T18:02:47-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-24T21:40:03-08:00",
+          "publishedAt": "2026-12-01T18:02:47-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 22,
+          "id": "1339155",
+          "name": "Squire",
+          "tagline": "Run a 24/7 company of AI agents in the cloud",
+          "description": "",
+          "slug": "squire-7",
+          "url": "https://www.producthunt.com/products/squire-7",
+          "phUrl": "https://www.producthunt.com/products/squire-7",
+          "website": "https://www.producthunt.com/r/p/1339155?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T11:40:40-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T11:40:40-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 23,
+          "id": "1338303",
+          "name": "opencommerce for Muse",
+          "tagline": "Muse finds the best price and buys it for you",
+          "description": "",
+          "slug": "opencommerce",
+          "url": "https://www.producthunt.com/products/opencommerce",
+          "phUrl": "https://www.producthunt.com/products/opencommerce",
+          "website": "https://www.producthunt.com/r/p/1338303?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T00:36:21-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T00:36:21-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 24,
+          "id": "1333601",
+          "name": "withvibe",
+          "tagline": "Self-hosted AI dev environments your whole team can join",
+          "description": "",
+          "slug": "withvibe",
+          "url": "https://www.producthunt.com/products/withvibe",
+          "phUrl": "https://www.producthunt.com/products/withvibe",
+          "website": "https://www.producthunt.com/r/p/1333601?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-27T09:21:32-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-27T09:21:32-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
           "isDev": true,
           "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 25,
+          "id": "1339043",
+          "name": "Singularity",
+          "tagline": "Paid Marketing Agentified",
+          "description": "",
+          "slug": "hawky-3",
+          "url": "https://www.producthunt.com/products/hawky-3",
+          "phUrl": "https://www.producthunt.com/products/hawky-3",
+          "website": "https://www.producthunt.com/r/p/1339043?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T10:07:10-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T10:07:10-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
         },
         {
           "order": 26,
-          "id": "1328377",
-          "name": "One",
-          "tagline": "The trust layer for AI agents",
-          "description": "",
-          "slug": "one-11",
-          "url": "https://www.producthunt.com/products/one-11",
-          "phUrl": "https://www.producthunt.com/products/one-11",
-          "website": "https://www.producthunt.com/r/p/1328377?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-23T15:57:48-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-23T15:57:48-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 27,
-          "id": "1337127",
-          "name": "Mistral Clipstral",
-          "tagline": "Mistral's 1.2B open model for multimodal retrieval",
-          "description": "",
-          "slug": "mistral-7b",
-          "url": "https://www.producthunt.com/products/mistral-7b",
-          "phUrl": "https://www.producthunt.com/products/mistral-7b",
-          "website": "https://www.producthunt.com/r/p/1337127?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T06:13:10-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T06:13:10-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 28,
-          "id": "1337901",
-          "name": "Aulopolis 2.0",
-          "tagline": "Turn ideas into interactive web presentations with AI",
-          "description": "",
-          "slug": "aulopolis-slides",
-          "url": "https://www.producthunt.com/products/aulopolis-slides",
-          "phUrl": "https://www.producthunt.com/products/aulopolis-slides",
-          "website": "https://www.producthunt.com/r/p/1337901?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T17:42:33-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T17:42:33-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 29,
-          "id": "1332215",
-          "name": "Obvious",
-          "tagline": "Build your dream software factory",
-          "description": "",
-          "slug": "obvious",
-          "url": "https://www.producthunt.com/products/obvious",
-          "phUrl": "https://www.producthunt.com/products/obvious",
-          "website": "https://www.producthunt.com/r/p/1332215?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-26T07:16:52-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-26T07:16:52-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 30,
-          "id": "1337804",
-          "name": "Inba : Slack for Agents & Humans",
-          "tagline": "A group chat where your AI agents share context",
-          "description": "",
-          "slug": "inba",
-          "url": "https://www.producthunt.com/products/inba",
-          "phUrl": "https://www.producthunt.com/products/inba",
-          "website": "https://www.producthunt.com/r/p/1337804?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T14:58:20-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T14:58:20-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 31,
-          "id": "1337958",
-          "name": "AWS Quick Docs, Sheets & Slides",
-          "tagline": "Amazon's AI-native alternative to Microsoft Office",
-          "description": "",
-          "slug": "aws-quick-docs-sheets-slides",
-          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-          "phUrl": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-          "website": "https://www.producthunt.com/r/p/1337958?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T19:08:02-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T19:08:02-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 32,
-          "id": "1279087",
-          "name": "Gander",
-          "tagline": "Your own hands-free tour guide. Just look and ask!",
-          "description": "",
-          "slug": "gander",
-          "url": "https://www.producthunt.com/products/gander",
-          "phUrl": "https://www.producthunt.com/products/gander",
-          "website": "https://www.producthunt.com/r/p/1279087?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-10-13T06:48:58-07:00",
-          "featuredAt": null,
-          "publishedAt": "2026-10-13T06:48:58-07:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 33,
-          "id": "1338030",
-          "name": "Tend",
-          "tagline": "let anyone book a paid meeting with you",
-          "description": "",
-          "slug": "tend-6",
-          "url": "https://www.producthunt.com/products/tend-6",
-          "phUrl": "https://www.producthunt.com/products/tend-6",
-          "website": "https://www.producthunt.com/r/p/1338030?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T20:29:16-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T20:29:16-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 34,
-          "id": "1337153",
-          "name": "Reckon",
-          "tagline": "a natural-language calculator",
-          "description": "",
-          "slug": "reckon-2",
-          "url": "https://www.producthunt.com/products/reckon-2",
-          "phUrl": "https://www.producthunt.com/products/reckon-2",
-          "website": "https://www.producthunt.com/r/p/1337153?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T06:30:52-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T06:30:52-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 35,
-          "id": "1337572",
-          "name": "Tably",
-          "tagline": "A new way to type: autocomplete that knows your work",
-          "description": "",
-          "slug": "tably-5",
-          "url": "https://www.producthunt.com/products/tably-5",
-          "phUrl": "https://www.producthunt.com/products/tably-5",
-          "website": "https://www.producthunt.com/r/p/1337572?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T11:38:17-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T11:38:17-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 36,
-          "id": "1337041",
-          "name": "Xiaomi-Lens-0",
-          "tagline": "A 4B open model that points to objects at pixel level",
-          "description": "",
-          "slug": "xiaomi-lens-0",
-          "url": "https://www.producthunt.com/products/xiaomi-lens-0",
-          "phUrl": "https://www.producthunt.com/products/xiaomi-lens-0",
-          "website": "https://www.producthunt.com/r/p/1337041?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T05:23:32-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T05:23:32-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 37,
           "id": "1320237",
           "name": "Human+",
           "tagline": "AI roleplay for sales, management & difficult conversations.",
@@ -907,44 +643,20 @@
           "fresh": false
         },
         {
-          "order": 38,
-          "id": "1337380",
-          "name": "Browser Layer",
-          "tagline": "A terminal browser for AI agents",
+          "order": 27,
+          "id": "1337041",
+          "name": "Xiaomi-Lens-0",
+          "tagline": "A 4B open model that points to objects at pixel level",
           "description": "",
-          "slug": "browser-layer",
-          "url": "https://www.producthunt.com/products/browser-layer",
-          "phUrl": "https://www.producthunt.com/products/browser-layer",
-          "website": "https://www.producthunt.com/r/p/1337380?app_id=339",
+          "slug": "xiaomi-lens-0",
+          "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+          "phUrl": "https://www.producthunt.com/products/xiaomi-lens-0",
+          "website": "https://www.producthunt.com/r/p/1337041?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-30T09:02:45-08:00",
+          "createdAt": "2026-11-30T05:23:32-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-30T09:02:45-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 39,
-          "id": "1324603",
-          "name": "Dear Santa",
-          "tagline": "Personalized Santa video that says your child's name",
-          "description": "",
-          "slug": "dear-santa-2",
-          "url": "https://www.producthunt.com/products/dear-santa-2",
-          "phUrl": "https://www.producthunt.com/products/dear-santa-2",
-          "website": "https://www.producthunt.com/r/p/1324603?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-20T10:33:20-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-20T10:33:20-08:00",
+          "publishedAt": "2026-11-30T05:23:32-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -955,20 +667,20 @@
           "fresh": false
         },
         {
-          "order": 40,
-          "id": "1327991",
-          "name": "KCAP Desktop App",
-          "tagline": "Shared memory for coding agents, on your own machine",
+          "order": 28,
+          "id": "1324683",
+          "name": "RELAI Agent Eval Loop",
+          "tagline": "Make your coding agent measurably better at your codebase",
           "description": "",
-          "slug": "capacitor-shared-mem-for-coding-agents",
-          "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
-          "phUrl": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
-          "website": "https://www.producthunt.com/r/p/1327991?app_id=339",
+          "slug": "relai-agent-eval-loop",
+          "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+          "phUrl": "https://www.producthunt.com/products/relai-agent-eval-loop",
+          "website": "https://www.producthunt.com/r/p/1324683?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-23T08:56:27-08:00",
+          "createdAt": "2026-11-20T12:24:14-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-23T08:56:27-08:00",
+          "publishedAt": "2026-11-20T12:24:14-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -979,20 +691,44 @@
           "fresh": false
         },
         {
-          "order": 41,
-          "id": "1337046",
-          "name": "Wrap",
-          "tagline": "The Mac recorder that knows what you did",
+          "order": 29,
+          "id": "1330052",
+          "name": "Hexby.ai",
+          "tagline": "Design directly in your codebase with your agents & team",
           "description": "",
-          "slug": "wrap-for-mac",
-          "url": "https://www.producthunt.com/products/wrap-for-mac",
-          "phUrl": "https://www.producthunt.com/products/wrap-for-mac",
-          "website": "https://www.producthunt.com/r/p/1337046?app_id=339",
+          "slug": "hexby-ai",
+          "url": "https://www.producthunt.com/products/hexby-ai",
+          "phUrl": "https://www.producthunt.com/products/hexby-ai",
+          "website": "https://www.producthunt.com/r/p/1330052?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-30T05:27:10-08:00",
+          "createdAt": "2026-11-24T21:40:03-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-30T05:27:10-08:00",
+          "publishedAt": "2026-11-24T21:40:03-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 30,
+          "id": "1337127",
+          "name": "Mistral Clipstral",
+          "tagline": "Mistral's 1.2B open model for multimodal retrieval",
+          "description": "",
+          "slug": "mistral-7b",
+          "url": "https://www.producthunt.com/products/mistral-7b",
+          "phUrl": "https://www.producthunt.com/products/mistral-7b",
+          "website": "https://www.producthunt.com/r/p/1337127?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T06:13:10-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T06:13:10-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1003,31 +739,55 @@
           "fresh": false
         },
         {
-          "order": 42,
-          "id": "1337907",
-          "name": "Besydr",
-          "tagline": "A self-learning supervisor for coding agents",
+          "order": 31,
+          "id": "1332215",
+          "name": "Obvious",
+          "tagline": "Build your dream software factory",
           "description": "",
-          "slug": "besydr",
-          "url": "https://www.producthunt.com/products/besydr",
-          "phUrl": "https://www.producthunt.com/products/besydr",
-          "website": "https://www.producthunt.com/r/p/1337907?app_id=339",
+          "slug": "obvious",
+          "url": "https://www.producthunt.com/products/obvious",
+          "phUrl": "https://www.producthunt.com/products/obvious",
+          "website": "https://www.producthunt.com/r/p/1332215?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-30T17:59:56-08:00",
+          "createdAt": "2026-11-26T07:16:52-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-30T17:59:56-08:00",
+          "publishedAt": "2026-11-26T07:16:52-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
-          "isDev": true,
+          "isDev": false,
           "inAiCategory": true,
           "listedAfter": null,
           "fresh": false
         },
         {
-          "order": 43,
+          "order": 32,
+          "id": "1337958",
+          "name": "AWS Quick Docs, Sheets & Slides",
+          "tagline": "Amazon's AI-native alternative to Microsoft Office",
+          "description": "",
+          "slug": "aws-quick-docs-sheets-slides",
+          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+          "phUrl": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+          "website": "https://www.producthunt.com/r/p/1337958?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T19:08:02-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T19:08:02-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 33,
           "id": "1328999",
           "name": "Watari",
           "tagline": "Turn support tickets into draft PRs and customer updates",
@@ -1051,7 +811,7 @@
           "fresh": false
         },
         {
-          "order": 44,
+          "order": 34,
           "id": "1314851",
           "name": "Samva",
           "tagline": "Give your AI agent an inbox and a WhatsApp number",
@@ -1075,79 +835,7 @@
           "fresh": false
         },
         {
-          "order": 45,
-          "id": "1322145",
-          "name": "Arcangel",
-          "tagline": "Snap a sketch, patent your idea and license it for income",
-          "description": "",
-          "slug": "arcangel-ai",
-          "url": "https://www.producthunt.com/products/arcangel-ai",
-          "phUrl": "https://www.producthunt.com/products/arcangel-ai",
-          "website": "https://www.producthunt.com/r/p/1322145?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-18T12:54:09-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-18T12:54:09-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 46,
-          "id": "1331348",
-          "name": "QuickVOC",
-          "tagline": "The CRM with an AI agent that answers, follows up and calls",
-          "description": "",
-          "slug": "quickvoc",
-          "url": "https://www.producthunt.com/products/quickvoc",
-          "phUrl": "https://www.producthunt.com/products/quickvoc",
-          "website": "https://www.producthunt.com/r/p/1331348?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-25T18:15:58-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-25T18:15:58-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 47,
-          "id": "1311103",
-          "name": "DripRaven",
-          "tagline": "Run WhatsApp campaigns from the AI you already use",
-          "description": "",
-          "slug": "dripraven",
-          "url": "https://www.producthunt.com/products/dripraven",
-          "phUrl": "https://www.producthunt.com/products/dripraven",
-          "website": "https://www.producthunt.com/r/p/1311103?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-10T00:11:13-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-10T00:11:13-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 48,
+          "order": 35,
           "id": "1314103",
           "name": "Responsly AI",
           "tagline": "AI that replies to your Google reviews for you",
@@ -1171,7 +859,295 @@
           "fresh": false
         },
         {
-          "order": 49,
+          "order": 36,
+          "id": "1337572",
+          "name": "Tably",
+          "tagline": "A new way to type: autocomplete that knows your work",
+          "description": "",
+          "slug": "tably-5",
+          "url": "https://www.producthunt.com/products/tably-5",
+          "phUrl": "https://www.producthunt.com/products/tably-5",
+          "website": "https://www.producthunt.com/r/p/1337572?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T11:38:17-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T11:38:17-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 37,
+          "id": "1327991",
+          "name": "KCAP Desktop App",
+          "tagline": "Shared memory for coding agents, on your own machine",
+          "description": "",
+          "slug": "capacitor-shared-mem-for-coding-agents",
+          "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+          "phUrl": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+          "website": "https://www.producthunt.com/r/p/1327991?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-23T08:56:27-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-23T08:56:27-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 38,
+          "id": "1337046",
+          "name": "Wrap",
+          "tagline": "The Mac recorder that knows what you did",
+          "description": "",
+          "slug": "wrap-for-mac",
+          "url": "https://www.producthunt.com/products/wrap-for-mac",
+          "phUrl": "https://www.producthunt.com/products/wrap-for-mac",
+          "website": "https://www.producthunt.com/r/p/1337046?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T05:27:10-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T05:27:10-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 39,
+          "id": "1337804",
+          "name": "Inba : Slack for Agents & Humans",
+          "tagline": "A group chat where your AI agents share context",
+          "description": "",
+          "slug": "inba",
+          "url": "https://www.producthunt.com/products/inba",
+          "phUrl": "https://www.producthunt.com/products/inba",
+          "website": "https://www.producthunt.com/r/p/1337804?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T14:58:20-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T14:58:20-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 40,
+          "id": "1322145",
+          "name": "Arcangel",
+          "tagline": "Snap a sketch, patent your idea and license it for income",
+          "description": "",
+          "slug": "arcangel-ai",
+          "url": "https://www.producthunt.com/products/arcangel-ai",
+          "phUrl": "https://www.producthunt.com/products/arcangel-ai",
+          "website": "https://www.producthunt.com/r/p/1322145?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-18T12:54:09-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-18T12:54:09-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 41,
+          "id": "1324603",
+          "name": "Dear Santa",
+          "tagline": "Personalized Santa video that says your child's name",
+          "description": "",
+          "slug": "dear-santa-2",
+          "url": "https://www.producthunt.com/products/dear-santa-2",
+          "phUrl": "https://www.producthunt.com/products/dear-santa-2",
+          "website": "https://www.producthunt.com/r/p/1324603?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-20T10:33:20-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-20T10:33:20-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 42,
+          "id": "1337380",
+          "name": "Browser Layer",
+          "tagline": "A terminal browser for AI agents",
+          "description": "",
+          "slug": "browser-layer",
+          "url": "https://www.producthunt.com/products/browser-layer",
+          "phUrl": "https://www.producthunt.com/products/browser-layer",
+          "website": "https://www.producthunt.com/r/p/1337380?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T09:02:45-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T09:02:45-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 43,
+          "id": "1328377",
+          "name": "One",
+          "tagline": "The trust layer for AI agents",
+          "description": "",
+          "slug": "one-11",
+          "url": "https://www.producthunt.com/products/one-11",
+          "phUrl": "https://www.producthunt.com/products/one-11",
+          "website": "https://www.producthunt.com/r/p/1328377?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-23T15:57:48-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-23T15:57:48-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 44,
+          "id": "1338030",
+          "name": "Tend",
+          "tagline": "let anyone book a paid meeting with you",
+          "description": "",
+          "slug": "tend-6",
+          "url": "https://www.producthunt.com/products/tend-6",
+          "phUrl": "https://www.producthunt.com/products/tend-6",
+          "website": "https://www.producthunt.com/r/p/1338030?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T20:29:16-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T20:29:16-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 45,
+          "id": "1337153",
+          "name": "Reckon",
+          "tagline": "a natural-language calculator",
+          "description": "",
+          "slug": "reckon-2",
+          "url": "https://www.producthunt.com/products/reckon-2",
+          "phUrl": "https://www.producthunt.com/products/reckon-2",
+          "website": "https://www.producthunt.com/r/p/1337153?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T06:30:52-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T06:30:52-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 46,
+          "id": "1279087",
+          "name": "Gander",
+          "tagline": "Your own hands-free tour guide. Just look and ask!",
+          "description": "",
+          "slug": "gander",
+          "url": "https://www.producthunt.com/products/gander",
+          "phUrl": "https://www.producthunt.com/products/gander",
+          "website": "https://www.producthunt.com/r/p/1279087?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-10-13T06:48:58-07:00",
+          "featuredAt": null,
+          "publishedAt": "2026-10-13T06:48:58-07:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 47,
+          "id": "1337907",
+          "name": "Besydr",
+          "tagline": "A self-learning supervisor for coding agents",
+          "description": "",
+          "slug": "besydr",
+          "url": "https://www.producthunt.com/products/besydr",
+          "phUrl": "https://www.producthunt.com/products/besydr",
+          "website": "https://www.producthunt.com/r/p/1337907?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T17:59:56-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T17:59:56-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 48,
           "id": "1329961",
           "name": "RecPix",
           "tagline": "Your AI agent records and edits your product tutorials",
@@ -1195,20 +1171,44 @@
           "fresh": false
         },
         {
-          "order": 50,
-          "id": "1337667",
-          "name": "Tally",
-          "tagline": "Your expenses, tracked by AI",
+          "order": 49,
+          "id": "1337901",
+          "name": "Aulopolis 2.0",
+          "tagline": "Turn ideas into interactive web presentations with AI",
           "description": "",
-          "slug": "tally-15",
-          "url": "https://www.producthunt.com/products/tally-15",
-          "phUrl": "https://www.producthunt.com/products/tally-15",
-          "website": "https://www.producthunt.com/r/p/1337667?app_id=339",
+          "slug": "aulopolis-slides",
+          "url": "https://www.producthunt.com/products/aulopolis-slides",
+          "phUrl": "https://www.producthunt.com/products/aulopolis-slides",
+          "website": "https://www.producthunt.com/r/p/1337901?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-30T12:58:52-08:00",
+          "createdAt": "2026-11-30T17:42:33-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-30T12:58:52-08:00",
+          "publishedAt": "2026-11-30T17:42:33-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": null,
+          "fresh": false
+        },
+        {
+          "order": 50,
+          "id": "1311103",
+          "name": "DripRaven",
+          "tagline": "Run WhatsApp campaigns from the AI you already use",
+          "description": "",
+          "slug": "dripraven",
+          "url": "https://www.producthunt.com/products/dripraven",
+          "phUrl": "https://www.producthunt.com/products/dripraven",
+          "website": "https://www.producthunt.com/r/p/1311103?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-10T00:11:13-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-10T00:11:13-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1220,30 +1220,6 @@
         },
         {
           "order": 51,
-          "id": "1335703",
-          "name": "jager.social",
-          "tagline": "Clean up your late-night posts from WhatsApp or Telegram",
-          "description": "",
-          "slug": "jager-social",
-          "url": "https://www.producthunt.com/products/jager-social",
-          "phUrl": "https://www.producthunt.com/products/jager-social",
-          "website": "https://www.producthunt.com/r/p/1335703?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-29T04:59:03-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-29T04:59:03-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 52,
           "id": "1330659",
           "name": "readywhen",
           "tagline": "Your personal assistant on your phone",
@@ -1257,6 +1233,30 @@
           "createdAt": "2026-11-25T05:56:27-08:00",
           "featuredAt": null,
           "publishedAt": "2026-11-25T05:56:27-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 52,
+          "id": "1339225",
+          "name": "Offreel",
+          "tagline": "Instagram and YouTube without Reels and Shorts",
+          "description": "",
+          "slug": "offreel",
+          "url": "https://www.producthunt.com/products/offreel",
+          "phUrl": "https://www.producthunt.com/products/offreel",
+          "website": "https://www.producthunt.com/r/p/1339225?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T12:46:37-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T12:46:37-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1292,30 +1292,6 @@
         },
         {
           "order": 54,
-          "id": "1338659",
-          "name": "Rebound",
-          "tagline": "Listen live with friends, every song at the same second",
-          "description": "",
-          "slug": "rebound-3",
-          "url": "https://www.producthunt.com/products/rebound-3",
-          "phUrl": "https://www.producthunt.com/products/rebound-3",
-          "website": "https://www.producthunt.com/r/p/1338659?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T05:42:02-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T05:42:02-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 55,
           "id": "1338665",
           "name": "Cloud for prod",
           "tagline": "Run servers + managed PostgreSQL on enterprise Dell hardware",
@@ -1339,127 +1315,31 @@
           "fresh": true
         },
         {
+          "order": 55,
+          "id": "1338659",
+          "name": "Rebound",
+          "tagline": "Listen live with friends, every song at the same second",
+          "description": "",
+          "slug": "rebound-3",
+          "url": "https://www.producthunt.com/products/rebound-3",
+          "phUrl": "https://www.producthunt.com/products/rebound-3",
+          "website": "https://www.producthunt.com/r/p/1338659?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T05:42:02-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T05:42:02-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
           "order": 56,
-          "id": "1337934",
-          "name": "Tailwing",
-          "tagline": "The most private AI note-taker, free and on your Mac",
-          "description": "",
-          "slug": "tailwing",
-          "url": "https://www.producthunt.com/products/tailwing",
-          "phUrl": "https://www.producthunt.com/products/tailwing",
-          "website": "https://www.producthunt.com/r/p/1337934?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T18:26:01-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T18:26:01-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 57,
-          "id": "1339368",
-          "name": "Snuggly",
-          "tagline": "Mac clipboard history that strips trackers & hidden prompts",
-          "description": "",
-          "slug": "snuggly",
-          "url": "https://www.producthunt.com/products/snuggly",
-          "phUrl": "https://www.producthunt.com/products/snuggly",
-          "website": "https://www.producthunt.com/r/p/1339368?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T16:09:33-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T16:09:33-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 58,
-          "id": "1338724",
-          "name": "MacRelay",
-          "tagline": "Notifications you can finish, not just read",
-          "description": "",
-          "slug": "macrelay",
-          "url": "https://www.producthunt.com/products/macrelay",
-          "phUrl": "https://www.producthunt.com/products/macrelay",
-          "website": "https://www.producthunt.com/r/p/1338724?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-01T06:36:56-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-01T06:36:56-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 59,
-          "id": "1325739",
-          "name": "Keyclash",
-          "tagline": "Find Mac shortcut conflicts and see which keys are free",
-          "description": "",
-          "slug": "keyclash-2",
-          "url": "https://www.producthunt.com/products/keyclash-2",
-          "phUrl": "https://www.producthunt.com/products/keyclash-2",
-          "website": "https://www.producthunt.com/r/p/1325739?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-21T14:00:26-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-21T14:00:26-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 60,
-          "id": "1327611",
-          "name": "Keynod",
-          "tagline": "Let AI agents use your API keys without ever seeing them",
-          "description": "",
-          "slug": "keynod",
-          "url": "https://www.producthunt.com/products/keynod",
-          "phUrl": "https://www.producthunt.com/products/keynod",
-          "website": "https://www.producthunt.com/r/p/1327611?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-23T03:40:53-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-23T03:40:53-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 61,
           "id": "1339112",
           "name": "Ritemark",
           "tagline": "Your AI, extended from one chat box to all your documents",
@@ -1483,7 +1363,31 @@
           "fresh": true
         },
         {
-          "order": 62,
+          "order": 57,
+          "id": "1338724",
+          "name": "MacRelay",
+          "tagline": "Notifications you can finish, not just read",
+          "description": "",
+          "slug": "macrelay",
+          "url": "https://www.producthunt.com/products/macrelay",
+          "phUrl": "https://www.producthunt.com/products/macrelay",
+          "website": "https://www.producthunt.com/r/p/1338724?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T06:36:56-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T06:36:56-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 58,
           "id": "1297597",
           "name": "Tethered",
           "tagline": "Power Management and Automation for Mac",
@@ -1507,20 +1411,20 @@
           "fresh": true
         },
         {
-          "order": 63,
-          "id": "1339225",
-          "name": "Offreel",
-          "tagline": "Instagram and YouTube without Reels and Shorts",
+          "order": 59,
+          "id": "1335703",
+          "name": "jager.social",
+          "tagline": "Clean up your late-night posts from WhatsApp or Telegram",
           "description": "",
-          "slug": "offreel",
-          "url": "https://www.producthunt.com/products/offreel",
-          "phUrl": "https://www.producthunt.com/products/offreel",
-          "website": "https://www.producthunt.com/r/p/1339225?app_id=339",
+          "slug": "jager-social",
+          "url": "https://www.producthunt.com/products/jager-social",
+          "phUrl": "https://www.producthunt.com/products/jager-social",
+          "website": "https://www.producthunt.com/r/p/1335703?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-01T12:46:37-08:00",
+          "createdAt": "2026-11-29T04:59:03-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-01T12:46:37-08:00",
+          "publishedAt": "2026-11-29T04:59:03-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1531,7 +1435,127 @@
           "fresh": true
         },
         {
+          "order": 60,
+          "id": "1339368",
+          "name": "Snuggly",
+          "tagline": "Mac clipboard history that strips trackers & hidden prompts",
+          "description": "",
+          "slug": "snuggly",
+          "url": "https://www.producthunt.com/products/snuggly",
+          "phUrl": "https://www.producthunt.com/products/snuggly",
+          "website": "https://www.producthunt.com/r/p/1339368?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T16:09:33-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T16:09:33-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 61,
+          "id": "1337934",
+          "name": "Tailwing",
+          "tagline": "The most private AI note-taker, free and on your Mac",
+          "description": "",
+          "slug": "tailwing",
+          "url": "https://www.producthunt.com/products/tailwing",
+          "phUrl": "https://www.producthunt.com/products/tailwing",
+          "website": "https://www.producthunt.com/r/p/1337934?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-30T18:26:01-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-30T18:26:01-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 62,
+          "id": "1325739",
+          "name": "Keyclash",
+          "tagline": "Find Mac shortcut conflicts and see which keys are free",
+          "description": "",
+          "slug": "keyclash-2",
+          "url": "https://www.producthunt.com/products/keyclash-2",
+          "phUrl": "https://www.producthunt.com/products/keyclash-2",
+          "website": "https://www.producthunt.com/r/p/1325739?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-21T14:00:26-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-21T14:00:26-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 63,
+          "id": "1327611",
+          "name": "Keynod",
+          "tagline": "Let AI agents use your API keys without ever seeing them",
+          "description": "",
+          "slug": "keynod",
+          "url": "https://www.producthunt.com/products/keynod",
+          "phUrl": "https://www.producthunt.com/products/keynod",
+          "website": "https://www.producthunt.com/r/p/1327611?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-11-23T03:40:53-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-11-23T03:40:53-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
           "order": 64,
+          "id": "1338794",
+          "name": "CodeSearch",
+          "tagline": "Faster code search for agents on your Mac",
+          "description": "",
+          "slug": "codesearch-2",
+          "url": "https://www.producthunt.com/products/codesearch-2",
+          "phUrl": "https://www.producthunt.com/products/codesearch-2",
+          "website": "https://www.producthunt.com/r/p/1338794?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-01T07:24:25-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-01T07:24:25-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-02T06:59:40.778Z",
+          "fresh": true
+        },
+        {
+          "order": 65,
           "id": "1157747",
           "name": "Kanbanq",
           "tagline": "The task board for game teams, with bots as teammates",
@@ -1555,7 +1579,7 @@
           "fresh": true
         },
         {
-          "order": 65,
+          "order": 66,
           "id": "1339127",
           "name": "Fireling",
           "tagline": "See which apps use the internet and monitor your network",
@@ -1569,30 +1593,6 @@
           "createdAt": "2026-12-01T11:12:06-08:00",
           "featuredAt": null,
           "publishedAt": "2026-12-01T11:12:06-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-02T06:59:40.778Z",
-          "fresh": true
-        },
-        {
-          "order": 66,
-          "id": "1335961",
-          "name": "But First",
-          "tagline": "Your feed stays locked until you've read for the day",
-          "description": "",
-          "slug": "but-first-read-then-scroll",
-          "url": "https://www.producthunt.com/products/but-first-read-then-scroll",
-          "phUrl": "https://www.producthunt.com/products/but-first-read-then-scroll",
-          "website": "https://www.producthunt.com/r/p/1335961?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-29T09:13:41-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-29T09:13:41-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1628,19 +1628,19 @@
         },
         {
           "order": 68,
-          "id": "1338794",
-          "name": "CodeSearch",
-          "tagline": "Faster code search for agents on your Mac",
+          "id": "1335961",
+          "name": "But First",
+          "tagline": "Your feed stays locked until you've read for the day",
           "description": "",
-          "slug": "codesearch-2",
-          "url": "https://www.producthunt.com/products/codesearch-2",
-          "phUrl": "https://www.producthunt.com/products/codesearch-2",
-          "website": "https://www.producthunt.com/r/p/1338794?app_id=339",
+          "slug": "but-first-read-then-scroll",
+          "url": "https://www.producthunt.com/products/but-first-read-then-scroll",
+          "phUrl": "https://www.producthunt.com/products/but-first-read-then-scroll",
+          "website": "https://www.producthunt.com/r/p/1335961?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-01T07:24:25-08:00",
+          "createdAt": "2026-11-29T09:13:41-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-01T07:24:25-08:00",
+          "publishedAt": "2026-11-29T09:13:41-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1652,115 +1652,19 @@
         },
         {
           "order": 69,
-          "id": "1325513",
-          "name": "PromptFix 2.1",
-          "tagline": "Better AI answers in one click, now on iPhone",
+          "id": "1308995",
+          "name": "Twinpane",
+          "tagline": "Your Mac and PC on iPhone and iPad, nothing to install",
           "description": "",
-          "slug": "prompt-debugger-and-template-library",
-          "url": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
-          "phUrl": "https://www.producthunt.com/products/prompt-debugger-and-template-library",
-          "website": "https://www.producthunt.com/r/p/1325513?app_id=339",
+          "slug": "deskbeam",
+          "url": "https://www.producthunt.com/products/deskbeam",
+          "phUrl": "https://www.producthunt.com/products/deskbeam",
+          "website": "https://www.producthunt.com/r/p/1308995?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-11-21T09:25:11-08:00",
+          "createdAt": "2026-11-08T08:58:18-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-11-21T09:25:11-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 70,
-          "id": "1313420",
-          "name": "StandBy Mode Pro 2",
-          "tagline": "Your charging Android as a bedside clock, now with alarms",
-          "description": "",
-          "slug": "standby-mode-pro",
-          "url": "https://www.producthunt.com/products/standby-mode-pro",
-          "phUrl": "https://www.producthunt.com/products/standby-mode-pro",
-          "website": "https://www.producthunt.com/r/p/1313420?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-11T15:05:43-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-11T15:05:43-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 71,
-          "id": "1327861",
-          "name": "AdLab AI",
-          "tagline": "The ad tracker you run from Claude or ChatGPT",
-          "description": "",
-          "slug": "adlab-ai",
-          "url": "https://www.producthunt.com/products/adlab-ai",
-          "phUrl": "https://www.producthunt.com/products/adlab-ai",
-          "website": "https://www.producthunt.com/r/p/1327861?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-23T06:57:39-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-23T06:57:39-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 72,
-          "id": "1337531",
-          "name": "Rho Incorporation",
-          "tagline": "Incorporate your LLC or Delaware C-corp today",
-          "description": "",
-          "slug": "rho",
-          "url": "https://www.producthunt.com/products/rho",
-          "phUrl": "https://www.producthunt.com/products/rho",
-          "website": "https://www.producthunt.com/r/p/1337531?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T11:07:43-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T11:07:43-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": null,
-          "fresh": false
-        },
-        {
-          "order": 73,
-          "id": "1337351",
-          "name": "Raybeam",
-          "tagline": "Share Part of Your Screen on macOS",
-          "description": "",
-          "slug": "raybeam",
-          "url": "https://www.producthunt.com/products/raybeam",
-          "phUrl": "https://www.producthunt.com/products/raybeam",
-          "website": "https://www.producthunt.com/r/p/1337351?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-11-30T08:40:46-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-11-30T08:40:46-08:00",
+          "publishedAt": "2026-11-08T08:58:18-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1774,7 +1678,7 @@
     }
   ],
   "listing": {
-    "lastCompleteAt": "2026-12-02T15:19:14.696Z",
+    "lastCompleteAt": "2026-12-03T05:33:55.827Z",
     "posts": {
       "1096678": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
@@ -1782,11 +1686,7 @@
       },
       "1157747": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
-      },
-      "1187496": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1225286": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
@@ -1794,7 +1694,7 @@
       },
       "1279087": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1284051": {
         "listedAfter": "2026-11-29T00:03:42.848Z",
@@ -1822,7 +1722,7 @@
       },
       "1297597": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1302938": {
         "listedAfter": "2026-11-29T00:03:42.848Z",
@@ -1862,7 +1762,7 @@
       },
       "1308995": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T06:59:40.778Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1310082": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -1874,11 +1774,7 @@
       },
       "1311103": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
-      },
-      "1311824": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1312026": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -1918,7 +1814,7 @@
       },
       "1314103": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1314593": {
         "listedAfter": null,
@@ -1926,7 +1822,7 @@
       },
       "1314851": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1314978": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
@@ -1966,11 +1862,7 @@
       },
       "1316470": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
-      },
-      "1316502": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1316562": {
         "listedAfter": "2026-11-21T00:19:00.215Z",
@@ -1980,10 +1872,6 @@
         "listedAfter": "2026-11-22T23:52:30.985Z",
         "lastSeenAt": "2026-11-25T02:49:08.967Z"
       },
-      "1316806": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1316846": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
         "lastSeenAt": "2026-11-27T19:01:39.296Z"
@@ -1992,21 +1880,9 @@
         "listedAfter": "2026-11-25T02:49:08.967Z",
         "lastSeenAt": "2026-11-27T19:01:39.296Z"
       },
-      "1317062": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1317169": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-25T02:49:08.967Z"
-      },
-      "1317347": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
-      "1317549": {
-        "listedAfter": "2026-11-20T00:56:34.506Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1317808": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -2015,10 +1891,6 @@
       "1318115": {
         "listedAfter": null,
         "lastSeenAt": "2026-12-01T08:44:48.146Z"
-      },
-      "1318366": {
-        "listedAfter": "2026-11-20T00:56:34.506Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1318840": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -2058,11 +1930,7 @@
       },
       "1320237": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
-      },
-      "1320275": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1320357": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -2096,10 +1964,6 @@
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-27T01:57:09.511Z"
       },
-      "1320898": {
-        "listedAfter": "2026-11-21T23:36:15.107Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1321014": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
         "lastSeenAt": "2026-11-25T02:49:08.967Z"
@@ -2128,10 +1992,6 @@
         "listedAfter": "2026-11-29T00:03:42.848Z",
         "lastSeenAt": "2026-12-01T08:44:48.146Z"
       },
-      "1321826": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1321896": {
         "listedAfter": "2026-11-30T00:51:28.693Z",
         "lastSeenAt": "2026-12-02T06:59:40.778Z"
@@ -2148,10 +2008,6 @@
         "listedAfter": null,
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
       },
-      "1321985": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1322011": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-27T01:57:09.511Z"
@@ -2162,11 +2018,11 @@
       },
       "1322083": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1322145": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1322292": {
         "listedAfter": null,
@@ -2175,14 +2031,6 @@
       "1322364": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-26T01:57:20.071Z"
-      },
-      "1322372": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
-      "1322397": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1322413": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
@@ -2208,10 +2056,6 @@
         "listedAfter": null,
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
       },
-      "1322788": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1322851": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
@@ -2224,10 +2068,6 @@
         "listedAfter": null,
         "lastSeenAt": "2026-12-02T06:59:40.778Z"
       },
-      "1322959": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T17:12:20.472Z"
-      },
       "1322985": {
         "listedAfter": null,
         "lastSeenAt": "2026-11-23T16:27:31.110Z"
@@ -2235,10 +2075,6 @@
       "1323002": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
-      },
-      "1323083": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T17:12:20.472Z"
       },
       "1323133": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -2260,21 +2096,9 @@
         "listedAfter": "2026-11-22T23:52:30.985Z",
         "lastSeenAt": "2026-11-25T02:49:08.967Z"
       },
-      "1323277": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T17:12:20.472Z"
-      },
-      "1323362": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1323414": {
         "listedAfter": null,
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
-      },
-      "1323572": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1323604": {
         "listedAfter": "2026-11-21T23:36:15.107Z",
@@ -2304,10 +2128,6 @@
         "listedAfter": null,
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
       },
-      "1323788": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1323870": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-26T01:57:20.071Z"
@@ -2316,17 +2136,9 @@
         "listedAfter": "2026-11-24T04:05:48.923Z",
         "lastSeenAt": "2026-11-26T15:45:49.378Z"
       },
-      "1324133": {
-        "listedAfter": "2026-11-21T23:36:15.107Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1324163": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
-      },
-      "1324299": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1324358": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
@@ -2338,23 +2150,15 @@
       },
       "1324569": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1324603": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
-      },
-      "1324641": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1324651": {
         "listedAfter": "2026-11-21T00:19:00.215Z",
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
-      },
-      "1324672": {
-        "listedAfter": "2026-11-21T00:19:00.215Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
       },
       "1324678": {
         "listedAfter": null,
@@ -2362,7 +2166,7 @@
       },
       "1324683": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T06:59:40.778Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1324692": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
@@ -2404,10 +2208,6 @@
         "listedAfter": "2026-11-22T23:52:30.985Z",
         "lastSeenAt": "2026-11-24T04:05:48.923Z"
       },
-      "1325261": {
-        "listedAfter": "2026-11-21T23:36:15.107Z",
-        "lastSeenAt": "2026-11-22T23:52:30.985Z"
-      },
       "1325269": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
         "lastSeenAt": "2026-11-27T19:01:39.296Z"
@@ -2434,7 +2234,7 @@
       },
       "1325739": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1325852": {
         "listedAfter": "2026-11-22T23:52:30.985Z",
@@ -2546,7 +2346,7 @@
       },
       "1327351": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1327369": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
@@ -2566,7 +2366,7 @@
       },
       "1327611": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1327680": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
@@ -2614,7 +2414,7 @@
       },
       "1327991": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1328073": {
         "listedAfter": "2026-11-30T00:51:28.693Z",
@@ -2666,7 +2466,7 @@
       },
       "1328304": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1328307": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
@@ -2678,7 +2478,7 @@
       },
       "1328377": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1328434": {
         "listedAfter": "2026-11-24T04:05:48.923Z",
@@ -2734,7 +2534,7 @@
       },
       "1328999": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1329023": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
@@ -2838,7 +2638,7 @@
       },
       "1329961": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1329988": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
@@ -2854,7 +2654,7 @@
       },
       "1330052": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1330145": {
         "listedAfter": "2026-11-25T02:49:08.967Z",
@@ -2922,7 +2722,7 @@
       },
       "1330659": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1330663": {
         "listedAfter": "2026-11-29T00:03:42.848Z",
@@ -3062,7 +2862,7 @@
       },
       "1332215": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1332445": {
         "listedAfter": "2026-11-27T01:57:09.511Z",
@@ -3098,15 +2898,15 @@
       },
       "1333124": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1333286": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1333314": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1333341": {
         "listedAfter": "2026-11-28T01:41:02.039Z",
@@ -3122,7 +2922,7 @@
       },
       "1333601": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1333847": {
         "listedAfter": "2026-11-28T01:41:02.039Z",
@@ -3178,7 +2978,7 @@
       },
       "1335703": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1335793": {
         "listedAfter": null,
@@ -3190,7 +2990,7 @@
       },
       "1335961": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1335970": {
         "listedAfter": "2026-11-30T00:51:28.693Z",
@@ -3238,27 +3038,27 @@
       },
       "1336502": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337041": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337046": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337067": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337127": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337153": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337351": {
         "listedAfter": null,
@@ -3266,7 +3066,7 @@
       },
       "1337380": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337531": {
         "listedAfter": null,
@@ -3274,7 +3074,7 @@
       },
       "1337572": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337597": {
         "listedAfter": null,
@@ -3286,7 +3086,7 @@
       },
       "1337689": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337710": {
         "listedAfter": null,
@@ -3298,7 +3098,7 @@
       },
       "1337804": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337829": {
         "listedAfter": null,
@@ -3310,19 +3110,19 @@
       },
       "1337901": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337907": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337934": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337958": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1337964": {
         "listedAfter": null,
@@ -3338,113 +3138,115 @@
       },
       "1338030": {
         "listedAfter": null,
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338303": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338659": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338665": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338724": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338794": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338806": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1338878": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339043": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339112": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339122": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339127": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339155": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339225": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339275": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339298": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339303": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339320": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339368": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339402": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339424": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339433": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       },
       "1339533": {
         "listedAfter": "2026-12-02T06:59:40.778Z",
-        "lastSeenAt": "2026-12-02T15:19:14.696Z"
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
+      },
+      "1339741": {
+        "listedAfter": null,
+        "lastSeenAt": "2026-12-03T05:33:55.827Z"
       }
     }
   },
   "listingHealth": {
     "registry": "carried",
     "thisFetch": "complete",
-    "lastCompleteAt": "2026-12-02T15:19:14.696Z",
+    "lastCompleteAt": "2026-12-03T05:33:55.827Z",
     "hoursSinceComplete": 0,
-    "known": 31,
-    "added": 42,
-    "dated": 42,
-    "belowKnown": 0,
+    "known": 68,
+    "added": 1,
+    "dated": 0,
+    "belowKnown": 1,
     "noKnownInFeed": 0,
     "feedsWithoutKnown": 0,
-    "registrySize": 371,
+    "registrySize": 387,
     "alerts": [],
-    "warnings": [
-      "42 posts were dated by listing at once — check the feed"
-    ]
+    "warnings": []
   }
 }
