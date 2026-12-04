@@ -20,6 +20,7 @@ import { loadHistory } from "./history.mjs";
 import { mayCharacterOn, readLessonLook } from "./jev.mjs";
 import { reelScenes, voiceScenes, reelSeconds, reelCoverOffsetMs, REEL_RATES, REEL_FPS, REEL_COMPOSITION_ID } from "./reel.mjs";
 import { renderWithFallback } from "./render-fallback.mjs";
+import { requireMorioki, VOICE_BUDGET_MS } from "./morioki-voice.mjs";
 import {
   ENDING_EXTRA_FRAMES,
   FPS,
@@ -40,8 +41,7 @@ const COMPOSITION_ID = "AiToolsTop5"; // src/Root.tsx
 const TARGET_MAX_SECONDS = 58; // Instagram Reels rejects > 60 s
 const HARD_MAX_SECONDS = 59.5;
 const REEL_MAX_SECONDS = 59; // the owner's Instagram limit for the reel look
-const REEL_VOICE_BUDGET_MS = 4 * 60 * 1000; // all reel voice clips, every rate tried
-const REEL_RENDER_KILL_MS = 8 * 60 * 1000; // the reel render; the cards still fit in the 20-minute job after it
+const REEL_RENDER_KILL_MS = 8 * 60 * 1000; // reel render; the 30-minute job leaves room for morioki cards after it
 const REEL_STILL_KILL_MS = 2 * 60 * 1000; // the reel cover still (best effort)
 const IMAGE_STEP_KILL_MS =150000; // fetch-tool-images.mjs budgets itself to STEP_BUDGET_MS (90 s)
 
@@ -126,6 +126,8 @@ async function main() {
   // or the slide cards. A reel that cannot be made must not cost the day's post: the same
   // episode goes out as cards instead, with a warning on the run.
   const data = readJson("trending-data.json");
+  // A missing mandatory voice stops both looks; the visual fallback never chooses another voice.
+  requireMorioki();
   let result = null;
   if (data.reel && readLessonLook(rootDir) === "reel") {
     try {
@@ -200,9 +202,9 @@ async function renderReel(data, dateStr) {
   if (!script.prompt) throw new Error("no prompt on the lesson (slide 2)");
   let scenes = null;
   let seconds = Infinity;
-  // The job has 20 minutes (daily-video.yml): the reel gets a budget, so a slow day still
+  // The job has 30 minutes (daily-video.yml): the reel gets a budget, so a slow day still
   // leaves time to make the cards instead.
-  const voiceDeadline = Date.now() + REEL_VOICE_BUDGET_MS;
+  const voiceDeadline = Date.now() + VOICE_BUDGET_MS;
   for (const rate of REEL_RATES) {
     scenes = await voiceScenes(script.scenes, { root: rootDir, rate, deadline: voiceDeadline });
     seconds = reelSeconds(scenes);
@@ -279,9 +281,10 @@ function renderCards(dateStr) {
   // Step 2: TTS + BGM, keeping the video under 60 s
   console.log("\n=== Step 2: Generate Audio ===");
   const rates = ["+30%", "+40%", "+50%"];
+  const voiceDeadline = Date.now() + VOICE_BUDGET_MS;
   let seconds = Infinity;
   for (const rate of rates) {
-    run(`node scripts/generate-audio.mjs --data=output/trending-data.json --rate=${rate}`);
+    run(`node scripts/generate-audio.mjs --data=output/trending-data.json --rate=${rate} --deadline=${voiceDeadline}`);
     seconds = videoSeconds(readJson("audio-durations.json"));
     console.log(`  Estimated video length at ${rate}: ${seconds.toFixed(1)} s`);
     if (seconds <= TARGET_MAX_SECONDS) break;

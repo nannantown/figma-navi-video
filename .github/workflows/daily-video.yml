@@ -28,6 +28,13 @@ on:
           - jev-usecase
           - pickup
         default: lesson
+      lesson_look:
+        description: "検証だけ: lesson の見た目（reel / cards）。本番は data/content-format.json に従う"
+        type: choice
+        options:
+          - reel
+          - cards
+        default: reel
   push:
     paths:
       - '.recovery-trigger'
@@ -76,13 +83,18 @@ jobs:
     # Runs when the gate was skipped (not a schedule run) or said go; a failed gate posts nothing.
     if: ${{ !cancelled() && (needs.backup-gate.result == 'skipped' || needs.backup-gate.outputs.skip == 'false') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Allow the five-minute engine setup (overlapped with apt/npm) and bounded
+    # morioki narration for cards if the eight-minute reel render has to fall back.
+    timeout-minutes: 30
 
     # Anything that is not the main branch is a verification run: it renders
     # from the committed sample and never posts or commits, even if someone
     # forgets to tick dry_run.
     env:
       VERIFY_RUN: ${{ (inputs.dry_run == true || github.ref != 'refs/heads/main') && '1' || '' }}
+      AIVIS_VERSION: cpu-1.3.0
+      AIVIS_MORIOKI_UUID: baaae3c0-7b22-4605-8ba5-80c959b41a48
+      TTS_VOICE: morioki
 
     steps:
       - name: Checkout
@@ -93,6 +105,23 @@ jobs:
           # generate-data.mjs cross-checks against the Product Hunt snapshot in
           # the routine's commit, a few commits back; depth 1 would hide it.
           fetch-depth: 50
+
+      - name: Restore AivisSpeech models cache
+        id: aivis-cache
+        timeout-minutes: 3
+        continue-on-error: true
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}
+
+      # Preparation includes readiness/initialization in the background. A slow
+      # apt/npm step cannot invalidate an engine that was ready within five minutes.
+      - name: Start AivisSpeech Engine (background)
+        timeout-minutes: 1
+        run: node scripts/aivis-engine.mjs start
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -172,12 +201,19 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Wait for AivisSpeech Engine (morioki)
+        id: aivis-wait
+        timeout-minutes: 5
+        run: node scripts/aivis-engine.mjs wait
+
       - name: Run pipeline
         run: node scripts/pipeline.mjs
         env:
           TZ: Asia/Tokyo
           SNS_POST_ENABLED: ${{ env.VERIFY_RUN != '1' && secrets.SNS_POST_ENABLED || 'false' }}
           DRY_RUN: ${{ env.VERIFY_RUN }}
+          AIVIS_READY: ${{ steps.aivis-wait.outcome }}
+          LESSON_LOOK: ${{ env.VERIFY_RUN == '1' && (inputs.lesson_look || 'reel') || '' }}
           # Production follows data/content-format.json ("lesson" since the owner
           # decision of 2026-10-22; "news" 2026-10-13..10-22; "jev" 2026-09-23..10-13).
           # Verification renders the chosen sample: a lesson, a news episode, a Jev
@@ -246,6 +282,27 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Check AivisSpeech models for the cache
+        id: aivis-final
+        if: always() && steps.aivis-wait.outcome == 'success' && steps.aivis-cache.outputs.cache-hit != 'true'
+        timeout-minutes: 1
+        continue-on-error: true
+        run: |
+          curl -sf -m 10 localhost:10101/speakers | jq -e 'any(.[]; .name == "morioki")' >/dev/null
+          test -s ~/aivis-data/Models/$AIVIS_MORIOKI_UUID.aivmx
+          sudo chown -R "$(id -u):$(id -g)" ~/aivis-data
+
+      - name: Save AivisSpeech models cache
+        if: always() && steps.aivis-final.outcome == 'success'
+        timeout-minutes: 2
+        continue-on-error: true
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            ~/aivis-data/Models
+            ~/aivis-data/BertModelCaches
+          key: aivis-${{ env.AIVIS_VERSION }}-${{ env.AIVIS_MORIOKI_UUID }}
+
       - name: Upload video artifact
         if: always()
         uses: actions/upload-artifact@v4
@@ -257,6 +314,10 @@ jobs:
             output/youtube-thumbnail.jpg
             output/captions.json
             output/trending-data.json
+            output/render.json
+            output/reel-props.json
+            output/audio-durations.json
+            output/subtitles.json
             output/skip.json
           if-no-files-found: warn
           retention-days: 30

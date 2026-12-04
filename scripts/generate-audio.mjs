@@ -1,20 +1,18 @@
 /**
- * Generate TTS narration using Edge TTS (Microsoft Neural voices, scripts/edge-tts.mjs)
- * Voice: ja-JP-NanamiNeural (female) or ja-JP-KeitaNeural (male)
+ * Generate card narration with the mandatory morioki voice (AivisSpeech Engine).
+ * Failure stops before rendering/publishing; no other voice is substituted.
  * Output: public/audio/*.mp3 + output/audio-durations.json
  *
  * Usage:
  *   node scripts/generate-audio.mjs                         # use hardcoded defaults
  *   node scripts/generate-audio.mjs --data=output/trending-data.json  # from data file
- *   node scripts/generate-audio.mjs --voice=keita           # male voice
  */
 
-import { synthesizeOnce } from "./edge-tts.mjs";
+import { moriokiSpeech, requireMorioki, VOICE_BUDGET_MS } from "./morioki-voice.mjs";
 import { forSpeech } from "./tts-reading.mjs";
-import { readFileSync, writeFileSync, mkdirSync, statSync } from "fs";
+import { readFileSync, writeFileSync, mkdirSync, statSync, rmSync } from "fs";
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
-import { execSync } from "child_process";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = join(__dirname, "..");
@@ -22,15 +20,14 @@ const audioDir = join(rootDir, "public", "audio");
 const outputDir = join(rootDir, "output");
 
 const voiceArg = process.argv.find((a) => a.startsWith("--voice="));
-const voiceName =
-  voiceArg?.split("=")[1] === "keita"
-    ? "ja-JP-KeitaNeural"
-    : "ja-JP-NanamiNeural";
+const requestedVoice = voiceArg?.slice("--voice=".length) || process.env.TTS_VOICE || "morioki";
 
 // Speaking rate. +30% matches AI Trend Daily's TOP5 videos; pipeline.mjs
 // re-runs with a faster rate if the rendered video would pass 58 s.
 const rateArg = process.argv.find((a) => a.startsWith("--rate="));
 const speakingRate = rateArg ? rateArg.slice("--rate=".length) : "+30%";
+const deadlineArg = process.argv.find((a) => a.startsWith("--deadline="));
+const deadline = deadlineArg ? Number(deadlineArg.slice("--deadline=".length)) : Date.now() + VOICE_BUDGET_MS;
 
 // Fallback narrations used only when --data= is not passed (local smoke
 // test). Production always uses --data=output/trending-data.json, built from
@@ -65,48 +62,29 @@ function loadNarrations() {
 }
 
 function getAudioDuration(filePath) {
-  // MP3 at 48kbps mono = ~6000 bytes/sec (Edge TTS default codec)
+  // The Aivis client encodes MP3 at 48kbps CBR = ~6000 bytes/sec.
   const size = statSync(filePath).size;
   return Math.round((size / 6000) * 100) / 100;
 }
 
-// Each attempt gets TTS_TIMEOUT_MS; after TTS_ATTEMPTS failures the script
-// exits 1 saying how long it waited and how often it tried (it must never
-// exit 0 without writing audio-durations.json, as it did on 2026-10-13).
-const TTS_TIMEOUT_MS = 30_000;
-const TTS_ATTEMPTS = 4;
-
 async function synthesize(text, outputPath) {
-  const errors = [];
-  for (let attempt = 1; attempt <= TTS_ATTEMPTS; attempt++) {
-    try {
-      // the voice gets kana for the words in data/tts-readings.json; the subtitle words keep the original spelling
-      const speech = forSpeech(text);
-      const { audio, words } = await synthesizeOnce(speech.spoken, {
-        voice: voiceName,
-        rate: speakingRate,
-        timeoutMs: TTS_TIMEOUT_MS,
-      });
-      writeFileSync(outputPath, audio);
-      return { bytes: audio.length, wordBoundaries: speech.restoreWords(words) };
-    } catch (err) {
-      errors.push(err.message);
-      console.error(`\n  TTS attempt ${attempt}/${TTS_ATTEMPTS} failed: ${err.message}`);
-      if (attempt < TTS_ATTEMPTS) await new Promise((r) => setTimeout(r, 2000 * attempt));
-    }
-  }
-  throw new Error(
-    `TTS が応答しない: ${TTS_ATTEMPTS} 回試行（1 回あたり最大 ${TTS_TIMEOUT_MS / 1000} 秒待機）してすべて失敗 — ${errors.join(" / ")}`,
-  );
+  const speech = forSpeech(text);
+  const { audio, words } = await moriokiSpeech(speech.spoken, { rate: speakingRate, deadline });
+  writeFileSync(outputPath, audio);
+  return { bytes: audio.length, wordBoundaries: speech.restoreWords(words) };
 }
 
 async function main() {
   mkdirSync(audioDir, { recursive: true });
   mkdirSync(outputDir, { recursive: true });
 
+  // A failed run cannot leave an earlier success manifest for a later render.
+  for (const name of ["audio-durations.json", "subtitles.json"]) rmSync(join(outputDir, name), { force: true });
+  requireMorioki({ voice: requestedVoice });
+
   const narrations = loadNarrations();
 
-  console.log(`Voice: ${voiceName} (rate ${speakingRate})`);
+  console.log(`Voice: morioki (AivisSpeech, rate ${speakingRate})`);
   console.log(`Output: ${audioDir}\n`);
 
   const durations = {};
@@ -136,6 +114,7 @@ async function main() {
   const subtitlesPath = join(outputDir, "subtitles.json");
   writeFileSync(subtitlesPath, JSON.stringify(subtitles, null, 2));
   console.log(`Subtitles → ${subtitlesPath}`);
+  console.log(`morioki: cards narration ready (${narrations.length} clips)`);
 }
 
 main().catch((err) => {
