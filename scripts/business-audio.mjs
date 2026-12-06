@@ -4,7 +4,8 @@ import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { moriokiSpeech, requireMorioki, VOICE_BUDGET_MS } from "./morioki-voice.mjs";
 import { forSpeech } from "./tts-reading.mjs";
-import { validateBusinessEpisode, businessNameShown } from "./business.mjs";
+import { BUSINESS_PROGRAM, programExtraFrames } from "./business-program.mjs";
+import { businessPresentation, validateBusinessEpisode, businessNameShown } from "./business.mjs";
 
 export const BUSINESS_FPS = 30;
 // AAC can extend the container by ~0.06 s; ffprobe still enforces <= 59 s.
@@ -13,7 +14,8 @@ export const BUSINESS_RATES = ["+15%", "+25%", "+35%"];
 export const businessFrames = (scenes) => scenes.reduce((n, s) => n + s.frames, 0);
 const probe = (path) => Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], { encoding: "utf8", timeout: 10_000 }));
 
-export async function voiceBusiness(episode, { root, synthesize, measure = probe, deadline = Date.now() + VOICE_BUDGET_MS, rates = BUSINESS_RATES } = {}) {
+export async function voiceBusiness(episode, { root, synthesize, measure = probe, deadline = Date.now() + VOICE_BUDGET_MS, rates = BUSINESS_RATES, maxFrames = BUSINESS_MAX_FRAMES } = {}) {
+  if (!Number.isInteger(maxFrames) || maxFrames < 1 || maxFrames > BUSINESS_MAX_FRAMES) throw new Error("Finite business narration frame budget required");
   const dir = join(root, "public/audio/business");
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -42,11 +44,58 @@ export async function voiceBusiness(episode, { root, synthesize, measure = probe
         from += frames;
       }
       console.log(`morioki business ${rate}: ${scenes.length} measured scenes, ${(from / BUSINESS_FPS).toFixed(2)} s`);
-      if (from <= BUSINESS_MAX_FRAMES) return { episode, scenes, fps: BUSINESS_FPS, durationInFrames: from };
+      if (from <= maxFrames) return { episode, scenes, fps: BUSINESS_FPS, durationInFrames: from, rate };
     }
-    throw new Error("business narration exceeds 58.9 s even at the final reviewed speed; split or shorten the script before publication");
+    throw new Error("business narration exceeds its reserved frame budget even at the final reviewed speed; split or shorten the script before publication");
   } catch (error) {
     rmSync(dir, { recursive: true, force: true });
     throw error;
   }
+}
+
+/** Intro/outro live outside the authored lesson and are added exactly once. */
+export async function voiceBusinessProgram(episode, { root, programSpec = BUSINESS_PROGRAM, synthesize, measure = probe, deadline = Date.now() + VOICE_BUDGET_MS, rates = BUSINESS_RATES } = {}) {
+  if (programSpec == null) return voiceBusiness(episode, { root, synthesize, measure, deadline, rates });
+  if (JSON.stringify(programSpec) !== JSON.stringify(BUSINESS_PROGRAM)) throw new Error("Unsupported business presentation; use the archived original video for recovery");
+  requireMorioki();
+  const dir = join(root, "public/audio/business-program");
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  try {
+    const speech = forSpeech(programSpec.outro.narration);
+    const { audio, words } = await moriokiSpeech(speech.spoken, { rate: programSpec.outro.rate, deadline, ...(synthesize ? { synthesize } : {}) });
+    const audioPath = "audio/business-program/outro.mp3";
+    const path = join(root, "public", audioPath);
+    writeFileSync(path, audio);
+    const durationSeconds = measure(path);
+    if (!(Number.isFinite(durationSeconds) && durationSeconds > 0 && durationSeconds < 59)) throw new Error("Invalid measured closing duration");
+    const subtitles = speech.restoreWords(words).map((w) => ({ text: w.text, start: w.offset, end: w.offset + w.duration }));
+    if (!subtitles.length || subtitles.some((w) => !w.text || !Number.isFinite(w.start) || !Number.isFinite(w.end) || w.start < 0 || w.end <= w.start || w.end > durationSeconds + 0.2)) throw new Error("Invalid closing subtitle timings");
+    const presentation = businessPresentation(programSpec);
+    const program = {
+      ...presentation,
+      intro: { ...programSpec.intro, lines: [...programSpec.intro.lines] },
+      outro: { narration: programSpec.outro.narration, lines: [...programSpec.outro.lines], actions: [...programSpec.outro.actions], frames: Math.max(90, Math.ceil((durationSeconds + programSpec.outro.tailSeconds) * BUSINESS_FPS)), durationSeconds, audioPath, words: subtitles },
+    };
+    const extra = programExtraFrames(program);
+    const body = await voiceBusiness(episode, { root, synthesize, measure, deadline, rates, maxFrames: BUSINESS_MAX_FRAMES - extra });
+    const durationInFrames = body.durationInFrames + extra;
+    console.log(`morioki program: silent intro ${program.intro.frames}f + body ${body.durationInFrames}f + closing ${program.outro.frames}f = ${(durationInFrames / BUSINESS_FPS).toFixed(2)} s`);
+    return { ...body, program, durationInFrames };
+  } catch (error) {
+    rmSync(dir, { recursive: true, force: true });
+    rmSync(join(root, "public/audio/business"), { recursive: true, force: true });
+    throw error;
+  }
+}
+
+/** The topic cover follows the silent program opener; explicit operator offsets remain effective. */
+export function businessCoverCue(props, { env = process.env } = {}) {
+  const frames = businessFrames(props.scenes) + programExtraFrames(props.program);
+  const raw = env.INSTAGRAM_THUMB_OFFSET_MS;
+  const provided = typeof raw === "string" && raw.trim() !== "";
+  const offsetMs = provided ? Number(raw) : ((props.program?.intro.frames ?? 0) + Math.min(45, props.scenes[0].frames - 1)) / BUSINESS_FPS * 1000;
+  const frame = Math.round(offsetMs / 1000 * BUSINESS_FPS);
+  if (!Number.isFinite(offsetMs) || offsetMs < 0 || frame >= frames) throw new Error("Business cover offset must be within the measured video");
+  return { frame, offsetMs: Math.round(offsetMs) };
 }

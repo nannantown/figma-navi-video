@@ -40,7 +40,34 @@ export type BusinessTimedScene = {
   audioPath: string | null;
   words: { text: string; start: number; end: number }[];
 };
-export type BusinessEducationProps = { episode: BusinessEpisode; scenes: BusinessTimedScene[] };
+export type BusinessProgram = {
+  version: string;
+  hash: string;
+  intro: { lines: string[]; frames: number };
+  outro: {
+    narration: string; lines: string[]; actions: string[];
+    frames: number; durationSeconds: number; audioPath: string | null;
+    words: { text: string; start: number; end: number }[];
+  };
+};
+export type BusinessEducationProps = { episode: BusinessEpisode; scenes: BusinessTimedScene[]; program?: BusinessProgram };
+
+/** The body remains an independent, contiguous timeline for legacy archive recovery. */
+export function businessVideoFrames(props: BusinessEducationProps): number {
+  const body = businessFrames(props.scenes);
+  if (!props.program) return body;
+  const { intro, outro } = props.program;
+  if (!props.program.version || !props.program.hash || intro.frames !== 60 ||
+      !intro.lines?.length || !outro.lines?.length || !outro.narration ||
+      !Number.isInteger(outro.frames) || outro.frames < 1 ||
+      !Number.isFinite(outro.durationSeconds) || outro.durationSeconds <= 0 ||
+      Math.ceil(outro.durationSeconds * BUSINESS_FPS) > outro.frames) {
+    throw new Error("Business program timing is invalid");
+  }
+  const total = body + intro.frames + outro.frames;
+  if (total > BUSINESS_MAX_FRAMES) throw new Error("Business video exceeds the encoded-duration budget");
+  return total;
+}
 
 /** Timelines must be contiguous. Never silently shorten or replace a malformed episode. */
 export function businessFrames(scenes: BusinessTimedScene[]): number {
