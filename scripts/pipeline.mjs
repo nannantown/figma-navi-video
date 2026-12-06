@@ -20,6 +20,7 @@ import { loadHistory } from "./history.mjs";
 import { mayCharacterOn, readLessonLook } from "./jev.mjs";
 import { reelScenes, voiceScenes, reelSeconds, reelCoverOffsetMs, REEL_RATES, REEL_FPS, REEL_COMPOSITION_ID } from "./reel.mjs";
 import { renderWithFallback } from "./render-fallback.mjs";
+import { voiceBusiness, BUSINESS_FPS } from "./business-audio.mjs";
 import { requireMorioki, VOICE_BUDGET_MS } from "./morioki-voice.mjs";
 import {
   ENDING_EXTRA_FRAMES,
@@ -119,7 +120,7 @@ async function main() {
   //          text-only (genre trial #2), so there is nothing to fetch.
   console.log("\n=== Step 1b: Tool Images ===");
   // The script keeps its own time budget; the kill is only a backstop (cards stay text-only).
-  if (readJson("trending-data.json").meta?.mode === "jev") console.log("  Jev format — no images");
+  if (["business", "jev"].includes(readJson("trending-data.json").meta?.mode)) console.log("  Jev format — no images");
   else runSafe("node scripts/fetch-tool-images.mjs", "fetch-tool-images", { timeout: IMAGE_STEP_KILL_MS, killSignal: "SIGKILL" });
 
   // Steps 2-4c: the lesson's step-by-step reel (data/content-format.json "lessonLook": "reel"),
@@ -129,7 +130,8 @@ async function main() {
   // A missing mandatory voice stops both looks; the visual fallback never chooses another voice.
   requireMorioki();
   let result = null;
-  if (data.reel && readLessonLook(rootDir) === "reel") {
+  if (data.meta.mode === "business") result = await renderBusiness(data, dateStr);
+  else if (data.reel && readLessonLook(rootDir) === "reel") {
     try {
       result = await renderReel(data, dateStr);
     } catch (err) {
@@ -244,6 +246,30 @@ async function renderReel(data, dateStr) {
   renameSync(join(rootDir, reelFile), join(rootDir, outputFile));
   if (existsSync(join(rootDir, reelCover))) renameSync(join(rootDir, reelCover), join(rootDir, `output/aitools-${dateStr}-cover.jpg`));
   return { look: "reel", outputFile, seconds: probed, coverOffsetMs };
+}
+
+/** Business has one render path; a failed lesson cannot silently become an AI tutorial. */
+async function renderBusiness(data, dateStr) {
+  const propsPath = join(outputDir, "business-props.json");
+  const outputFile = `output/aitools-${dateStr}.mp4`;
+  const rawFile = `output/business-${dateStr}.raw.mp4`;
+  const coverFile = `output/aitools-${dateStr}-cover.jpg`;
+  for (const path of [propsPath, join(rootDir, outputFile), join(rootDir, rawFile), join(rootDir, coverFile)]) rmSync(path, { force: true });
+  const props = await voiceBusiness(data.episode, { root: rootDir });
+  writeFileSync(propsPath, JSON.stringify(props));
+  writeFileSync(join(outputDir, "audio-durations.json"), JSON.stringify(Object.fromEntries(props.scenes.map((s) => [s.id, s.durationSeconds]))));
+  writeFileSync(join(outputDir, "subtitles.json"), JSON.stringify(Object.fromEntries(props.scenes.map((s) => [s.id, s.words]))));
+  await runGroup(`npx remotion render BusinessEducation "${rawFile}" --props="${propsPath}"`, REEL_RENDER_KILL_MS);
+  normalizeVideo(rawFile, outputFile);
+  const seconds = Number(execSync(`ffprobe -v error -show_entries format=duration -of csv=p=0 "${outputFile}"`, { cwd: rootDir, timeout: 10000 }).toString());
+  if (!(seconds > 0 && seconds <= 59)) {
+    rmSync(join(rootDir, outputFile), { force: true });
+    throw new Error(`business video is ${seconds} s; no publication above 59 seconds`);
+  }
+  const frame = Math.min(45, props.scenes[0].frames - 1);
+  await runGroup(`npx remotion still BusinessEducation "${coverFile}" --frame=${frame} --props="${propsPath}"`, REEL_STILL_KILL_MS);
+  console.log(`business: measured mp4 ${seconds.toFixed(3)} s, same video for YouTube and Instagram`);
+  return { look: "business", outputFile, seconds, coverOffsetMs: Math.round(frame / BUSINESS_FPS * 1000) };
 }
 
 /**

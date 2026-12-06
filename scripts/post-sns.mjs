@@ -20,6 +20,7 @@ import { existsSync, readFileSync } from "fs";
 import { join, dirname, basename } from "path";
 import { fileURLToPath } from "url";
 import { liveHistory, postPlan, postedOn, videoDate } from "./posted-guard.mjs";
+import { assertBusinessPostIdentity } from "./business.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = join(__dirname, "..");
@@ -63,7 +64,9 @@ async function createGitHubRelease(videoPath, coverPath) {
 
   const dateStr = videoDate(videoPath).replaceAll("-", "");
   const tag = `v${dateStr}`;
-  const title = `New AI Tools ${dateStr}`;
+  let business = false;
+  try { business = JSON.parse(readFileSync(join(outputDir, "trending-data.json"), "utf8")).meta?.mode === "business"; } catch { /* archive label only */ }
+  const title = `${business ? "Business Education" : "New AI Tools"} ${dateStr}`;
   const videoFileName = basename(videoPath);
   const coverFileName = coverPath ? basename(coverPath) : null;
   const coverArg = coverPath && existsSync(coverPath) ? ` "${coverPath}"` : "";
@@ -78,7 +81,7 @@ async function createGitHubRelease(videoPath, coverPath) {
   try {
     // Create release and upload both video + cover image
     run(
-      `gh release create "${tag}" "${videoPath}"${coverArg} --title "${title}" --notes "Auto-generated new AI tools video for ${dateStr}" --latest`,
+      `gh release create "${tag}" "${videoPath}"${coverArg} --title "${title}" --notes "Auto-generated ${business ? "business education" : "new AI tools"} video for ${dateStr}" --latest`,
       { env: { ...process.env, GH_TOKEN: token } }
     );
     console.log(`  Video URL:  ${videoUrl}`);
@@ -170,9 +173,12 @@ async function main() {
 
   // Never post the same day twice (scripts/posted-guard.mjs): the live record decides per platform.
   const day = videoDate(videoPath);
+  const dataPath = join(outputDir, "trending-data.json");
+  const plannedData = existsSync(dataPath) ? JSON.parse(readFileSync(dataPath, "utf8")) : null;
   clearLocalResults(rootDir);
   const history = liveHistory(rootDir);
   const receipts = receiptStore(rootDir, day).read();
+  assertBusinessPostIdentity(plannedData, { history, receipts, date: day });
   const known = withReceipts(postedOn(history, day), receipts);
   restoreResults(rootDir, receipts);
   assertKnownOrUnattempted(receipts, day, known);

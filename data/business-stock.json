@@ -1,0 +1,1558 @@
+{
+  "schemaVersion": 1,
+  "requiredFirstId": "business-001",
+  "note": "User-selected concrete-term entry: BPO first, then D2C, B2B/B2C/D2C, BizDev, PdM, SaaS, MVP, PoC, PMF and their differences. Only source/concept-reviewed content is admitted. Voice, duration and actual render must pass before every publication. Proposal draft/publicationReady fields are intentionally not carried into this active contract; editorialReview is its explicit source gate.",
+  "episodes": [
+    {
+      "id": "business-001",
+      "topic_key": "business-001-bpo",
+      "title": "BPOって何？会社の仕事を外に任せる仕組み",
+      "primaryTermIds": [
+        "bpo"
+      ],
+      "learningObjective": "BPOの略語の意味と、給与計算などの具体例を普通の言葉で説明できる",
+      "englishNames": [
+        {
+          "text": "BPO = Business Process Outsourcing",
+          "meaning": "業務プロセスの外部委託"
+        }
+      ],
+      "classificationAxis": "会社の業務プロセスをどう担うか",
+      "fictionalExample": true,
+      "fictionalNote": "給与計算の例は説明用の架空ケースです。実際の分担は契約によって異なります。",
+      "scenes": [
+        {
+          "id": "hook",
+          "title": "BPOって何？",
+          "narration": "ビー・ピー・オーって何？会社の仕事を、外の専門会社に任せる仕組みです。",
+          "onScreen": [
+            "BPOって何？",
+            "会社の仕事を、外の専門会社へ"
+          ],
+          "diagram": "自社から外部の専門会社へ、仕事を渡す一本の矢印。最初からBPOと問いを表示する。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "自社の業務",
+            "外部の専門会社"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "業務を委託"
+            }
+          ]
+        },
+        {
+          "id": "english",
+          "title": "何の略？",
+          "narration": "ビジネス・プロセス・アウトソーシングの略です。",
+          "onScreen": [
+            "Business Process Outsourcing"
+          ],
+          "diagram": "英語の正式名称を、意味が分かれる3単語で縦に表示。",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "Business",
+            "Process",
+            "Outsourcing"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "words",
+          "title": "単語を分けると、",
+          "narration": "ビジネスは業務、プロセスは一連の仕事の流れ、アウトソーシングは外部に任せること。",
+          "onScreen": [
+            "Business＝業務",
+            "Process＝仕事の流れ",
+            "Outsourcing＝外部委託"
+          ],
+          "diagram": "3単語と日本語の意味を、同じ行で対応させる。",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Business：業務",
+            "Process：仕事の流れ",
+            "Outsourcing：外部委託"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "example",
+          "title": "例えば、毎月の給与計算。",
+          "narration": "例えば、毎月の給与計算。勤務の情報を受け取った専門会社が、給与の計算や明細の作成を担当する、といったケースです。",
+          "onScreen": [
+            "自社：勤務の情報を確認",
+            "専門会社：給与計算・明細作成",
+            "説明用の架空ケース"
+          ],
+          "diagram": "自社の勤務情報→専門会社の給与計算→明細という流れ。会社ごとの分担の一例として表示。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "勤務の情報",
+            "専門会社が給与計算",
+            "明細を作成"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "業務の運用を任せる。",
+          "narration": "業務の運用を任せる、というイメージ。経理や問い合わせ対応でも使われます。",
+          "onScreen": [
+            "給与計算",
+            "経理",
+            "問い合わせ対応"
+          ],
+          "diagram": "BPOの活用例として3つの業務を並べる。すべてを同時に委託するという意味にはしない。",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "給与計算",
+            "経理",
+            "問い合わせ対応"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "why",
+          "title": "何のために？",
+          "narration": "専門家の力を借りて、本業に時間を使いやすくするためです。ただし、任せる範囲や情報の扱いは決める必要があります。",
+          "onScreen": [
+            "専門家の力を借りる",
+            "本業へ時間を使う",
+            "分担と情報管理は必要"
+          ],
+          "diagram": "狙いと注意を同じ画面に置き、必ず安くなる、管理不要とは主張しない。",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "狙い：本業へ時間を使う",
+            "注意：分担・情報管理"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "recap",
+          "title": "仕事の流れを、専門会社へ。",
+          "narration": "会社の仕事の流れを、外の専門会社に任せる。これがビー・ピー・オーです。保存して、あとで見返してみてください。",
+          "onScreen": [
+            "BPO＝業務プロセスの外部委託",
+            "保存して、あとで見返す"
+          ],
+          "diagram": "最初の自社→専門会社の図へ戻り、英語正式名と日本語の意味を短く再掲。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "自社の業務プロセス",
+            "外部の専門会社"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "BPO"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "BPOの例として当てはまるのは？",
+        "options": [
+          "毎月の給与計算の業務を専門会社へ委託する",
+          "給与明細の色を変える",
+          "自社の商品名を変える"
+        ],
+        "correctIndex": 0,
+        "explanation": "会社の業務プロセスを外部の専門会社に任せる例です。実際に任せる範囲は契約によって異なります。"
+      },
+      "caution": "BPOを人材派遣や全ての単発発注と同義にしない。費用削減を保証しない。分担と情報管理は必要。",
+      "references": [
+        {
+          "title": "IBM: Business process outsourcing",
+          "url": "https://www.ibm.com/think/topics/business-process-outsourcing",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名、外部への業務プロセス委託、対象業務、狙いと管理。"
+        },
+        {
+          "title": "ADP: Business process outsourcing guide",
+          "url": "https://www.adp.com/resources/articles-and-insights/articles/w/what-is-bpo",
+          "checkedOn": "2026-12-06",
+          "claimScope": "給与計算・経理・顧客対応などの例と、専門会社による業務運用。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-002",
+      "topic_key": "business-002-d2c",
+      "title": "D2Cって何？作り手から直接買う仕組み",
+      "primaryTermIds": [
+        "d2c"
+      ],
+      "learningObjective": "消費者への直接販売",
+      "englishNames": [
+        {
+          "text": "D2C = Direct-to-Consumer",
+          "meaning": "消費者への直接販売"
+        }
+      ],
+      "classificationAxis": "消費者までの販売経路",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "D2Cって何？",
+          "narration": "ディー・トゥー・シーって何？作り手のブランドが、お客さんへ直接販売する形です。",
+          "onScreen": [
+            "D2Cって何？",
+            "ブランドから、お客さんへ直接"
+          ],
+          "diagram": "ブランド → お客さん",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "ブランド",
+            "お客さん"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "直接販売"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Direct-to-Consumer",
+          "narration": "ダイレクト・トゥー・コンシューマーの略。ダイレクトは直接、コンシューマーは消費者、という意味です。",
+          "onScreen": [
+            "Direct-to-Consumer",
+            "Direct＝直接",
+            "to＝〜へ",
+            "Consumer＝消費者"
+          ],
+          "diagram": "Direct：直接 → Consumer：消費者",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Direct：直接",
+            "Consumer：消費者"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "自社ブランドの服",
+          "narration": "例えば、架空の服のブランド。自分たちの服を、自社のネットショップでお客さんへ売る。これがディー・トゥー・シーの例です。",
+          "onScreen": [
+            "自社ブランドの服",
+            "自社ショップで販売",
+            "説明用の架空例"
+          ],
+          "diagram": "服のブランド → 自社ショップ → 消費者",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "服のブランド",
+            "自社ショップ",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "お客さんの反応が分かる",
+          "narration": "お客さんの反応を直接知れる一方で、集客や販売の運営も自分たちで考える必要があります。ネットで売るもの全てを指す言葉ではありません。",
+          "onScreen": [
+            "お客さんの反応が分かる",
+            "集客・販売の運営も必要"
+          ],
+          "diagram": "反応を直接知る → 販売の運営を担う",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "反応を直接知る",
+            "販売の運営を担う"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "作り手→消費者へ直接",
+          "narration": "覚え方は、作り手から、消費者へ直接。誰が、誰へ売っているかを見れば分かりやすくなります。",
+          "onScreen": [
+            "作り手→消費者へ直接",
+            "保存して見返す"
+          ],
+          "diagram": "作り手 → 消費者",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "作り手",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "D2C"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "D2Cの例は？",
+        "options": [
+          "自社の服を自社ショップで消費者へ売る",
+          "小売店が他社ブランドの服を仕入れて売る",
+          "ネットで売るものは全部"
+        ],
+        "correctIndex": 0,
+        "explanation": "自社ブランドから消費者へ直接販売するという関係に注目します。"
+      },
+      "caution": "D2CはB2Cに含まれる。すべてのネット販売をD2Cとは呼ばない。",
+      "references": [
+        {
+          "title": "Shopify: B2B terminology",
+          "url": "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "Shopify: Business to consumer",
+          "url": "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "Shopify: Direct to consumer",
+          "url": "https://www.shopify.com/blog/what-is-direct-to-consumer",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-003",
+      "topic_key": "business-003-b2b-b2c-d2c",
+      "title": "B2B・B2C・D2Cの違いを図で整理",
+      "primaryTermIds": [
+        "b2b",
+        "b2c",
+        "d2c"
+      ],
+      "learningObjective": "売る相手と、販売する経路を分ける",
+      "englishNames": [
+        {
+          "text": "B2B = Business-to-Business",
+          "meaning": "会社などの事業者どうしの取引"
+        },
+        {
+          "text": "B2C = Business-to-Consumer",
+          "meaning": "事業者から消費者への取引"
+        },
+        {
+          "text": "D2C = Direct-to-Consumer",
+          "meaning": "作り手から消費者へ直接販売"
+        }
+      ],
+      "classificationAxis": "顧客の種類と販売経路",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "B2B・B2C・D2C",
+          "narration": "ビー・トゥー・ビー、ビー・トゥー・シー、ディー・トゥー・シー。まずは、売る相手を見てみましょう。",
+          "onScreen": [
+            "B2B・B2C・D2C",
+            "誰に売る？"
+          ],
+          "diagram": "B2B → B2C → D2C",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "B2B",
+            "B2C",
+            "D2C"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "B2B：Business-to-Business",
+          "narration": "ビジネス・トゥー・ビジネスは、会社などの事業者どうし。ビジネス・トゥー・コンシューマーは、事業者から消費者へ、という意味です。",
+          "onScreen": [
+            "B2B：Business-to-Business",
+            "B2C：Business-to-Consumer"
+          ],
+          "diagram": "B2B：事業者どうし → B2C：消費者へ",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "B2B：事業者どうし",
+            "B2C：消費者へ"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "会社のオフィス用→B2B",
+          "narration": "例えば、家具を会社のオフィスへ売るならビー・トゥー・ビー。個人の家で使うために売るなら、ビー・トゥー・シーです。",
+          "onScreen": [
+            "会社のオフィス用→B2B",
+            "個人の家用→B2C",
+            "説明用の架空例"
+          ],
+          "diagram": "会社が買う家具 → 個人が買う家具",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "会社が買う家具",
+            "個人が買う家具"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "D2C：Direct-to-Consumer",
+          "narration": "ディー・トゥー・シーは、ダイレクト・トゥー・コンシューマー。作り手が消費者へ直接売るので、ビー・トゥー・シーの中に含まれます。",
+          "onScreen": [
+            "D2C：Direct-to-Consumer",
+            "B2Cの中にD2C"
+          ],
+          "diagram": "B2C：消費者へ → D2C：作り手から直接",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "B2C：消費者へ",
+            "D2C：作り手から直接"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "含む"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "誰に売る？",
+          "narration": "事業者向けか、消費者向けか。そして、作り手が直接売るか。この二つを分けると、違いを整理できます。",
+          "onScreen": [
+            "誰に売る？",
+            "どの経路で売る？",
+            "保存して見返す"
+          ],
+          "diagram": "顧客の種類 → 販売の経路",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "顧客の種類",
+            "販売の経路"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "D2CとB2Cの関係は？",
+        "options": [
+          "必ずどちらか一つ",
+          "D2CはB2Cの中に含まれる",
+          "どちらも法人向け"
+        ],
+        "correctIndex": 1,
+        "explanation": "D2Cは消費者への取引の中で、作り手が直接販売するという特徴を持ちます。"
+      },
+      "caution": "D2CとB2Cは排他的ではない。D2CはB2C内の直接販売。",
+      "references": [
+        {
+          "title": "Shopify: B2B terminology",
+          "url": "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "Shopify: Business to consumer",
+          "url": "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-004",
+      "topic_key": "business-004-bizdev",
+      "title": "BizDevって何をする仕事？",
+      "primaryTermIds": [
+        "bizdev"
+      ],
+      "learningObjective": "事業開発",
+      "englishNames": [
+        {
+          "text": "BizDev = Business Development",
+          "meaning": "事業開発"
+        }
+      ],
+      "classificationAxis": "事業を成長させる活動・役割",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "BizDevって何をする？",
+          "narration": "ビズデブって、何をする人？事業が伸びる、新しい道をつくる仕事です。",
+          "onScreen": [
+            "BizDevって何をする？",
+            "事業が伸びる道をつくる"
+          ],
+          "diagram": "今の事業 → 新しい成長の道",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "今の事業",
+            "新しい成長の道"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "機会をつくる"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Business Development",
+          "narration": "ビジネス・デベロップメント、事業開発のこと。ビジネスは事業、デベロップメントは開発や発展、という意味です。",
+          "onScreen": [
+            "Business Development",
+            "Business＝事業",
+            "Development＝開発・発展"
+          ],
+          "diagram": "Business：事業 → Development：開発・発展",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Business：事業",
+            "Development：開発・発展"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリの会社。お店へ一軒ずつ売るだけでなく、お店を支援する別の会社と組み、多くのお店へ届ける道を探します。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "支援会社と提携→お店へ"
+          ],
+          "diagram": "予約アプリ会社 → お店の支援会社 → お店",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約アプリ会社",
+            "お店の支援会社",
+            "お店"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "提携の例"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "label": "届ける"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "新しい顧客・市場・提携",
+          "narration": "誰が新しいお客さんになるか、どの市場へ進むか、誰と組むか。調べて、交渉して、試しながら機会をつくります。",
+          "onScreen": [
+            "新しい顧客・市場・提携",
+            "調べる→交渉する→試す"
+          ],
+          "diagram": "調べる → 交渉する → 試す",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "調べる",
+            "交渉する",
+            "試す"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "会社によって役割は違う",
+          "narration": "担当する範囲は会社によって違います。まずは、事業が伸びる機会をつくる仕事、と覚えてみてください。",
+          "onScreen": [
+            "会社によって役割は違う",
+            "事業が伸びる機会をつくる"
+          ],
+          "diagram": "新しい顧客 → 新しい市場 → 提携",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "新しい顧客",
+            "新しい市場",
+            "提携"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "BizDevの仕事の例は？",
+        "options": [
+          "新しい提携先と事業の機会をつくる",
+          "必ずプログラムだけを書く",
+          "すべての会社で同じ仕事をする"
+        ],
+        "correctIndex": 0,
+        "explanation": "顧客・市場・関係や提携から成長機会をつくる活動です。役割の範囲は会社で異なります。"
+      },
+      "caution": "業務範囲は会社や成長段階で異なる。営業や企画との境界を固定しない。",
+      "references": [
+        {
+          "title": "Salesforce: Business development",
+          "url": "https://www.salesforce.com/blog/sales/business-development/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "US Chamber of Commerce: Business development",
+          "url": "https://www.uschamber.com/co/start/strategy/business-development-explained",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-005",
+      "topic_key": "business-005-pdm",
+      "title": "PdMって何？何を作るかを考える役割",
+      "primaryTermIds": [
+        "pdm"
+      ],
+      "learningObjective": "プロダクトマネージャー",
+      "englishNames": [
+        {
+          "text": "PdM = Product Manager",
+          "meaning": "プロダクトマネージャー"
+        }
+      ],
+      "classificationAxis": "製品づくりの役割",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PdMって何？",
+          "narration": "ピー・ディー・エムって何？誰のために、何を優先して作るかを考える役割です。",
+          "onScreen": [
+            "PdMって何？",
+            "誰のために、何を作る？"
+          ],
+          "diagram": "誰の困りごと？ → 何を優先する？",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "誰の困りごと？",
+            "何を優先する？"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "Product Manager",
+          "narration": "プロダクト・マネージャーのこと。プロダクトは製品やサービス。日本では、ピー・ディー・エムと表記することがあります。",
+          "onScreen": [
+            "Product Manager",
+            "Product＝製品・サービス",
+            "Manager＝方向や優先順位を担う役割"
+          ],
+          "diagram": "Product：製品・サービス → Manager：役割を担う人",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Product：製品・サービス",
+            "Manager：役割を担う人"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリ。利用者から、予約変更が難しいと分かったら、何に困っているかを調べ、改善の優先順位を考えます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "予約変更が難しい→調べる"
+          ],
+          "diagram": "利用者の困りごと → 調査 → 改善の優先順位",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "利用者の困りごと",
+            "調査",
+            "改善の優先順位"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "開発・デザイン・事業と協力",
+          "narration": "開発やデザイン、事業の仲間と、何を作り、どう良くなったかを確かめる。全てを一人で決めて作る、という意味ではありません。",
+          "onScreen": [
+            "開発・デザイン・事業と協力",
+            "作る→結果を確かめる"
+          ],
+          "diagram": "仲間と決める → 作る → 結果を確かめる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "仲間と決める",
+            "作る",
+            "結果を確かめる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "困りごとと製品をつなぐ",
+          "narration": "責任の範囲は会社によって違います。顧客の困りごとと、製品で目指すことをつなぐ役割、と考えると入りやすくなります。",
+          "onScreen": [
+            "困りごとと製品をつなぐ",
+            "保存して見返す"
+          ],
+          "diagram": "顧客の困りごと → 製品で目指すこと",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "顧客の困りごと",
+            "製品で目指すこと"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "PdM"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PdMが考える問いの例は？",
+        "options": [
+          "誰の困りごとを、何から解決するか",
+          "必ず一人で全部を作れるか",
+          "ロゴの色だけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "顧客の課題や事業の目的を踏まえ、仲間と優先順位や結果を考える役割です。"
+      },
+      "caution": "PdMは日本実務の表記。英語で唯一の公式略称とは言わない。会社で権限と範囲が異なる。",
+      "references": [
+        {
+          "title": "Atlassian: Product manager",
+          "url": "https://www.atlassian.com/agile/product-management/product-manager",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-006",
+      "topic_key": "business-006-saas",
+      "title": "SaaSって何？ソフトをサービスとして使う",
+      "primaryTermIds": [
+        "saas"
+      ],
+      "learningObjective": "サービスとして提供されるソフトウェア",
+      "englishNames": [
+        {
+          "text": "SaaS = Software as a Service",
+          "meaning": "サービスとして提供されるソフトウェア"
+        }
+      ],
+      "classificationAxis": "ソフトウェアの提供方式",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "SaaSって何？",
+          "narration": "サースって何？ソフトウェアを、サービスとして使う形です。",
+          "onScreen": [
+            "SaaSって何？",
+            "ソフトウェアをサービスとして使う"
+          ],
+          "diagram": "提供者のクラウド → 利用者の端末",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "提供者のクラウド",
+            "利用者の端末"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "アプリを利用"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Software as a Service",
+          "narration": "ソフトウェア・アズ・ア・サービスの略。アズ・ア・サービスは、サービスとして、という意味です。",
+          "onScreen": [
+            "Software as a Service",
+            "Software＝ソフトウェア",
+            "as a Service＝サービスとして"
+          ],
+          "diagram": "Software → as a Service",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Software",
+            "as a Service"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の会計アプリ",
+          "narration": "例えば、ブラウザで使う会計アプリ。提供する会社がクラウド上で動かし、利用者はネットワーク経由で機能を使います。",
+          "onScreen": [
+            "架空の会計アプリ",
+            "クラウド上のアプリを利用"
+          ],
+          "diagram": "会社がクラウドで運用 → ブラウザで会計機能を使う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "会社がクラウドで運用",
+            "ブラウザで会計機能を使う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "利用"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "提供者が基盤を運用",
+          "narration": "利用者は、サーバーの運用まで全て自分で行う必要はありません。ただし、使える機能やデータの扱いは、サービスの条件によります。",
+          "onScreen": [
+            "提供者が基盤を運用",
+            "機能・データの条件を確認"
+          ],
+          "diagram": "提供者が運用する範囲 → 利用者が使う機能",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "提供者が運用する範囲",
+            "利用者が使う機能"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "SaaS＝提供の形",
+          "narration": "月額という料金の名前ではなく、ソフトの提供の形です。サースと課金方法は、分けて覚えましょう。",
+          "onScreen": [
+            "SaaS＝提供の形",
+            "月額など＝課金の形"
+          ],
+          "diagram": "ソフトの提供 → 料金の取り方",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "ソフトの提供",
+            "料金の取り方"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "SaaSは何を表す？",
+        "options": [
+          "ソフトウェアの提供方式",
+          "必ず月額だけの料金",
+          "必ず法人だけの取引"
+        ],
+        "correctIndex": 0,
+        "explanation": "提供者がクラウド上で運用するソフトウェアを使う形です。課金方式とは別の軸です。"
+      },
+      "caution": "月額課金と同義にしない。クラウド上の提供者のアプリを利用する方式。",
+      "references": [
+        {
+          "title": "NIST: Software as a Service",
+          "url": "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-007",
+      "topic_key": "business-007-mvp",
+      "title": "MVPって何？小さく作って顧客から学ぶ",
+      "primaryTermIds": [
+        "mvp"
+      ],
+      "learningObjective": "学ぶために必要な最小限の製品",
+      "englishNames": [
+        {
+          "text": "MVP = Minimum Viable Product",
+          "meaning": "学ぶために必要な最小限の製品"
+        }
+      ],
+      "classificationAxis": "製品と仮説検証",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "MVPって何？",
+          "narration": "エム・ブイ・ピーって何？顧客から学ぶために、必要な範囲で小さく作る製品です。",
+          "onScreen": [
+            "MVPって何？",
+            "小さく作って、顧客から学ぶ"
+          ],
+          "diagram": "小さな製品 → 顧客の利用 → 学び",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "小さな製品",
+            "顧客の利用",
+            "学び"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Minimum Viable Product",
+          "narration": "ミニマム・バイアブル・プロダクトの略。ミニマムは最小限、バイアブルは成立し得る、プロダクトは製品です。",
+          "onScreen": [
+            "Minimum Viable Product",
+            "最小限の、成立し得る製品"
+          ],
+          "diagram": "Minimum：最小限 → Viable：成立し得る → Product：製品",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Minimum：最小限",
+            "Viable：成立し得る",
+            "Product：製品"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリを作る時。最初から全機能をそろえず、予約を受け付ける機能を用意して、お店に使ってもらいます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "最小限の予約受付"
+          ],
+          "diagram": "予約受付を作る → お店が使う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約受付を作る",
+            "お店が使う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "試す"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "何を確かめたい？",
+          "narration": "使ってもらえるか、どこで困るか。確かめたいことが分かる範囲を決めて、次の改善につなげます。",
+          "onScreen": [
+            "何を確かめたい？",
+            "利用を見て改善する"
+          ],
+          "diagram": "顧客の利用 → 分かったこと → 次の改善",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "顧客の利用",
+            "分かったこと",
+            "次の改善"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "機能の少なさより、何を学ぶか",
+          "narration": "ただ機能を減らせばよい、という意味ではありません。顧客から学ぶための、最小限の製品。それがエム・ブイ・ピーです。",
+          "onScreen": [
+            "機能の少なさより、何を学ぶか",
+            "保存して見返す"
+          ],
+          "diagram": "最小限の製品 → 顧客から学ぶ",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "最小限の製品",
+            "顧客から学ぶ"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "MVPで大切なのは？",
+        "options": [
+          "顧客から何を学ぶか",
+          "できるだけ低品質にすること",
+          "機能を減らすことだけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "必要な学習を得られる範囲を考えます。低品質を目的にはしません。"
+      },
+      "caution": "低品質や機能の少なさ自体を目的にしない。顧客から学ぶために必要な範囲を考える。",
+      "references": [
+        {
+          "title": "Eric Ries: Lean Startup principles",
+          "url": "https://theleanstartup.com/principles",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-008",
+      "topic_key": "business-008-poc",
+      "title": "PoCって何？まず実現できるか確かめる",
+      "primaryTermIds": [
+        "poc"
+      ],
+      "learningObjective": "考えた仕組みや仮説の実現性などを検証する",
+      "englishNames": [
+        {
+          "text": "PoC = Proof of Concept",
+          "meaning": "考えた仕組みや仮説の実現性などを検証する"
+        }
+      ],
+      "classificationAxis": "仮説検証",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PoCって何？",
+          "narration": "ピー・オー・シーって何？考えた仕組みが実現できるか、まず小さく確かめる検証です。",
+          "onScreen": [
+            "PoCって何？",
+            "考えた仕組みを小さく確かめる"
+          ],
+          "diagram": "考えた仕組み → 小さく検証",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "考えた仕組み",
+            "小さく検証"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Proof of Concept",
+          "narration": "プルーフ・オブ・コンセプトの略。プルーフは立証、コンセプトは概念や構想です。",
+          "onScreen": [
+            "Proof of Concept",
+            "Proof＝立証",
+            "Concept＝概念・構想"
+          ],
+          "diagram": "Proof：立証 → Concept：概念・構想",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Proof：立証",
+            "Concept：概念・構想"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のアプリ",
+          "narration": "例えば、紙の予約表を写真から読み取るアプリ。作り込む前に、数種類の写真で、必要な情報を読み取れるか確かめます。",
+          "onScreen": [
+            "架空のアプリ",
+            "写真→予約情報を読み取れる？"
+          ],
+          "diagram": "予約表の写真 → 読み取りを試す → 結果を確認",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約表の写真",
+            "読み取りを試す",
+            "結果を確認"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "条件と確かめ方を先に決める",
+          "narration": "ここでは、どんな条件で、何ができたら次へ進むかを先に決めます。できた例だけでなく、うまくいかない条件も見ます。",
+          "onScreen": [
+            "条件と確かめ方を先に決める",
+            "うまくいかない場合も確認"
+          ],
+          "diagram": "できた条件 → できなかった条件",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "できた条件",
+            "できなかった条件"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "この例だけでは、継続需要までは未確認",
+          "narration": "この写真の例だけでは、お客さんが使い続けるかまでは分かりません。確かめたい構想を小さく検証する。それが、ピー・オー・シーの考え方です。",
+          "onScreen": [
+            "この例だけでは、継続需要までは未確認",
+            "保存して見返す"
+          ],
+          "diagram": "構想を確かめる → この例では継続需要は未確認",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "構想を確かめる",
+            "この例では継続需要は未確認"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "このPoCの例で確かめるのは？",
+        "options": [
+          "必要な予約情報を写真から読めるか",
+          "全ての顧客が必ず買うか",
+          "必ず利益が出るか"
+        ],
+        "correctIndex": 0,
+        "explanation": "この例は読み取りの実現性を検証します。需要や利益が実証されたという意味ではありません。"
+      },
+      "caution": "この回は技術的な実現性検証の例。PoCを技術のみの概念や固定工程に限定しない。",
+      "references": [
+        {
+          "title": "AWS: Development and architecting",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-009",
+      "topic_key": "business-009-pmf",
+      "title": "PMFって何？製品が市場の需要に合うこと",
+      "primaryTermIds": [
+        "pmf"
+      ],
+      "learningObjective": "製品と市場の需要が適合すること",
+      "englishNames": [
+        {
+          "text": "PMF = Product-Market Fit",
+          "meaning": "製品と市場の需要が適合すること"
+        }
+      ],
+      "classificationAxis": "製品と市場の関係",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PMFって何？",
+          "narration": "ピー・エム・エフって何？作った製品が、市場の強い需要に合っていることです。",
+          "onScreen": [
+            "PMFって何？",
+            "製品と市場の需要が合う"
+          ],
+          "diagram": "製品 → 市場の需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "市場の需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "適合"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Product-Market Fit",
+          "narration": "プロダクト・マーケット・フィットの略。プロダクトは製品、マーケットは市場、フィットは合う、という意味です。",
+          "onScreen": [
+            "Product-Market Fit",
+            "製品・市場・適合"
+          ],
+          "diagram": "Product：製品 → Market：市場 → Fit：適合",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Product：製品",
+            "Market：市場",
+            "Fit：適合"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリを使ったお店が、何度も戻り、仕事に使い、料金を払う。そうした行動から、必要とされているかを調べます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "繰り返し使われる？"
+          ],
+          "diagram": "使う → 戻って使う → 料金を払う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "使う",
+            "戻って使う",
+            "料金を払う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "注目と、継続する需要を分ける",
+          "narration": "一度たくさん見られただけでは、使い続ける価値までは分かりません。誰に、どんな需要が続いているかを見ます。",
+          "onScreen": [
+            "注目と、継続する需要を分ける"
+          ],
+          "diagram": "一度の注目 → 継続する需要",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "一度の注目",
+            "継続する需要"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "万能の達成数値はない",
+          "narration": "何人なら達成、と一律に決まるものではありません。製品と市場の需要が合っているか。ピー・エム・エフは、その関係を表す言葉です。",
+          "onScreen": [
+            "万能の達成数値はない",
+            "製品と市場の関係"
+          ],
+          "diagram": "製品 → 強い需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "強い需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "PMF"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PMFを見る時に確かめたいのは？",
+        "options": [
+          "対象顧客の強い需要が続いているか",
+          "一度だけ大量に見られたか",
+          "機能の数だけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "継続利用などを含む証拠を見ます。一つの行動や数値で全事業を判定するわけではありません。"
+      },
+      "caution": "一度のバズや一つの数値で普遍的に判定しない。",
+      "references": [
+        {
+          "title": "YC: The real product market fit",
+          "url": "https://www.ycombinator.com/blog/the-real-product-market-fit/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-010",
+      "topic_key": "business-010-mvp-poc-pmf",
+      "title": "MVP・PoC・PMF、何が違う？",
+      "primaryTermIds": [
+        "mvp",
+        "poc",
+        "pmf"
+      ],
+      "learningObjective": "製品・検証・市場との適合を分けて見る",
+      "englishNames": [
+        {
+          "text": "MVP = Minimum Viable Product",
+          "meaning": "顧客から学ぶための最小限の製品"
+        },
+        {
+          "text": "PoC = Proof of Concept",
+          "meaning": "構想を確かめる検証"
+        },
+        {
+          "text": "PMF = Product-Market Fit",
+          "meaning": "製品と市場の適合"
+        }
+      ],
+      "classificationAxis": "概念の役割の違い",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "MVP・PoC・PMF",
+          "narration": "エム・ブイ・ピー、ピー・オー・シー、ピー・エム・エフ。三つとも同じ試作品の名前、ではありません。",
+          "onScreen": [
+            "MVP・PoC・PMF",
+            "何を表す言葉？"
+          ],
+          "diagram": "MVP → PoC → PMF",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "MVP",
+            "PoC",
+            "PMF"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "PoC：Proof of Concept",
+          "narration": "ピー・オー・シーは、構想を確かめる検証。例えば、写真から予約情報を読み取れるか、小さく試します。",
+          "onScreen": [
+            "PoC：Proof of Concept",
+            "構想を確かめる検証"
+          ],
+          "diagram": "構想 → 検証",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "構想",
+            "検証"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "MVP：Minimum Viable Product",
+          "narration": "エム・ブイ・ピーは、顧客から学ぶための最小限の製品。必要な機能を用意して、使われ方から学びます。",
+          "onScreen": [
+            "MVP：Minimum Viable Product",
+            "顧客から学ぶための製品",
+            "説明用の架空例"
+          ],
+          "diagram": "最小限の製品 → 顧客から学ぶ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "最小限の製品",
+            "顧客から学ぶ"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "PMF：Product-Market Fit",
+          "narration": "ピー・エム・エフは、製品と市場の需要が合っていること。作れたかだけでなく、必要とされているかを見る言葉です。",
+          "onScreen": [
+            "PMF：Product-Market Fit",
+            "製品と市場の適合"
+          ],
+          "diagram": "製品 → 市場の需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "市場の需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "適合"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "PoC＝検証",
+          "narration": "検証、製品、市場との関係。三つは役割が違い、必ず同じ順に進むとは限りません。この違いを保存して整理しましょう。",
+          "onScreen": [
+            "PoC＝検証",
+            "MVP＝製品",
+            "PMF＝市場との適合"
+          ],
+          "diagram": "PoC：検証 → MVP：製品 → PMF：適合",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "PoC：検証",
+            "MVP：製品",
+            "PMF：適合"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PMFが表すのは？",
+        "options": [
+          "製品と市場の適合",
+          "小さな試作品の名前だけ",
+          "全社共通の固定工程"
+        ],
+        "correctIndex": 0,
+        "explanation": "PoCは検証、MVPは学ぶための製品、PMFは市場との適合という違いがあります。"
+      },
+      "caution": "PoC→MVP→PMFを全ての事業の固定工程として教えない。",
+      "references": [
+        {
+          "title": "Eric Ries: Lean Startup principles",
+          "url": "https://theleanstartup.com/principles",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "AWS: Development and architecting",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "YC: The real product market fit",
+          "url": "https://www.ycombinator.com/blog/the-real-product-market-fit/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      }
+    }
+  ]
+}

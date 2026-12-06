@@ -19,6 +19,7 @@ import { readFileSync, realpathSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import { GENRE, TRIAL, todayJst } from "./enriched-schema.mjs";
+import { readContentFormat } from "./jev.mjs";
 import { isSkipEntry, postedVideos } from "./history.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -228,7 +229,7 @@ export function renderMarkdown(history, { today, plannedStart = PLANNED_START })
   return lines.join("\n");
 }
 
-function main() {
+async function main() {
   const todayArg = process.argv.find((a) => a.startsWith("--today="));
   const startArg = process.argv.find((a) => a.startsWith("--start="));
   const today = todayArg ? todayArg.slice("--today=".length) : todayJst();
@@ -239,6 +240,11 @@ function main() {
   } catch (err) {
     console.error(`data/performance-history.json が読めません（${err.message}）。ファイルが壊れていないか確認してください。`);
     process.exit(1);
+  }
+  if (readContentFormat(join(__dirname, "..")) === "business") {
+    const { renderBusinessPdca } = await import("./business-pdca.mjs");
+    console.log(renderBusinessPdca(history, { today }));
+    return;
   }
   console.log(renderMarkdown(history, { today, plannedStart }));
 }

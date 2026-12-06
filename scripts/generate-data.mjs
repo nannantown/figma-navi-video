@@ -31,6 +31,7 @@ import {
 import { loadSnapshotForRun } from "./snapshot.mjs";
 import { loadHistory } from "./history.mjs";
 import { readContentFormat, seriesOf, resolveEpisodesPath, loadEpisodes, validateEpisodes, toJevVideoData, lessonFallback, loadLessonStock, stockPostOn, reelOnlyErrors } from "./jev.mjs";
+import { loadBusinessInputs, selectBusinessEpisode, toBusinessVideoData } from "./business.mjs";
 import { unmergedRoutineHint } from "./deliver-jev.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -109,7 +110,19 @@ function main() {
   if (allowStale && process.env.SNS_POST_ENABLED === "true") {
     throw new Error("ALLOW_STALE_DATE=1 is for dry runs only and cannot be combined with SNS_POST_ENABLED=true.");
   }
-  const series = seriesOf(readContentFormat(rootDir));
+  const format = readContentFormat(rootDir);
+  if (format === "business") {
+    const verification = process.env.DRY_RUN === "1";
+    if (allowStale && !verification) throw new Error("Business stale-date override requires DRY_RUN=1");
+    const { file, stock } = loadBusinessInputs(rootDir, process.env, verification);
+    const result = selectBusinessEpisode(file, stock, verification ? null : loadHistory(rootDir), { verification });
+    mkdirSync(outputDir, { recursive: true });
+    rmSync(join(outputDir, "skip.json"), { force: true });
+    writeFileSync(join(outputDir, "trending-data.json"), JSON.stringify(toBusinessVideoData(result.episode, result), null, 2));
+    console.log(`business ${result.episode.date}: ${result.episode.id} — ${result.episode.title}`);
+    return;
+  }
+  const series = seriesOf(format);
   if (series) return generateJevData(allowStale, series);
 
   if (!existsSync(enrichedPath)) {

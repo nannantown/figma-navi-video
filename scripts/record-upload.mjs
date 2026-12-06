@@ -73,6 +73,8 @@ export function buildPostEntry({ date, uploadResult, igResult, trendingData, cap
   // Genre trial #2 (Jev): the cards are slides, not tools. `tools` still holds
   // them (the card count drives the cover frame); the entry records the
   // episode (stage, kind, topic, sources) under `jev` instead of tools.
+  const business = trendingData?.meta?.mode === "business" ? trendingData.business || null : null;
+  if (business) enriched = { discovery: { method: "business-education", description: trendingData.episode.learningObjective, sources: business.references.map((r) => r.url) } };
   const jev = trendingData?.meta?.mode === "jev" ? trendingData.jev || null : null;
   if (jev) enriched = { discovery: { method: jev.kind, description: jev.topic, sources: jev.sources.map((x) => x.url) } };
   // render.json (pipeline.mjs): which look went out (lesson "reel" / "cards"), its real length and cover point.
@@ -90,7 +92,7 @@ export function buildPostEntry({ date, uploadResult, igResult, trendingData, cap
     titleTemplate: captions?.youtube?.titleTemplate || "standard",
     hashtags: captions?.youtube?.tags || [],
     languages: [],
-    projects: jev ? [trendingData.meta.headline] : tools.map((t) => t.name),
+    projects: (jev || business) ? [trendingData.meta.headline] : tools.map((t) => t.name),
     // Used by the routine to avoid featuring the same tool again within 30 days.
     tools: tools.map((t) => ({ name: t.name, slug: t.slug, phUrl: t.phUrl, website: t.website, pricing: t.pricing })),
     source: trendingData?.meta ? { mode: trendingData.meta.mode, label: trendingData.meta.sourceLabel } : null,
@@ -123,6 +125,7 @@ export function buildPostEntry({ date, uploadResult, igResult, trendingData, cap
         }
       : null,
   };
+  if (business) return { ...entry, tools: [], business };
   return jev ? { ...entry, tools: [], jev } : entry;
 }
 

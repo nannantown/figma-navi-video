@@ -1,0 +1,3995 @@
+{
+  "schemaVersion": "1.1.0",
+  "createdAt": "2026-12-06",
+  "status": "candidate_themes_not_publication_ready",
+  "publicationReady": false,
+  "audience": "ビジネスを体系的に学びたい社会人・デザイナー・エンジニア・クリエイター等（需要仮説）",
+  "orderingPrinciple": "ユーザー指定のBPO→D2C→B2B/B2C/D2C→BizDev→PdM→SaaS→MVP→PoC→PMF→3つの違いを最優先。専門語の完全履修を配信の前提にしない。",
+  "learnerPrerequisiteGate": false,
+  "teachingPrinciple": "何の略、普通の意味、身近な具体例、なぜ使う、注意1つ。初動で視聴者自身の事業設計課題を前面に出さない。",
+  "episodePolicy": "1回で1つの疑問を解く。必要な補助概念はその場で平易に言い換える。長い定義や比較は次の回に分け、履修ゲートを増やさない。",
+  "fieldPolicy": {
+    "id": "一意な動画候補ID。新順のbusiness-001…100。",
+    "topicId": "主用語ID。単独説明と比較・復習で同じ主概念が再登場する。",
+    "scriptId": "最初10本の新順台本ID。旧同名IDの台本と内容を取り違えない。",
+    "originId": "旧順から引き継いだ候補を追跡するだけ。配信や台本の連結キーにはしない。",
+    "supportingConceptsIDs": "著者が意識する関連概念。視聴者の事前履修を求めない。",
+    "prerequisitesIDs": "この導入順では空。全ての回を単独視聴できるようにする。",
+    "sourceURLs": "基本定義の確認出典。台本全体・実映像の公開承認とは別。"
+  },
+  "series": [
+    {
+      "id": "term",
+      "label": "用語をほどく"
+    },
+    {
+      "id": "compare",
+      "label": "似ている言葉の違い"
+    },
+    {
+      "id": "business-model-case",
+      "label": "会社の仕組みを分解する（当初は架空）"
+    },
+    {
+      "id": "numbers",
+      "label": "数字で理解する"
+    },
+    {
+      "id": "strategy",
+      "label": "戦略の仕組み"
+    },
+    {
+      "id": "quiz",
+      "label": "1問クイズ"
+    },
+    {
+      "id": "build-business",
+      "label": "架空の事業を育てる"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "bpo",
+      "primaryTermIds": [
+        "bpo"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "BPOって何？会社の仕事を外に任せる仕組み",
+      "hook": "給与計算を、外の専門会社がしている。これ、何？",
+      "learningObjective": "Business Process Outsourcingの3単語と意味をほどき、給与計算の架空例と分担・情報管理の注意を説明する。",
+      "introducesIDs": [
+        "bpo"
+      ],
+      "originId": null,
+      "day": 1,
+      "order": 1,
+      "id": "business-001",
+      "scriptId": "business-001",
+      "publicationReady": false,
+      "supportingConceptsIDs": [],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ibm.com/think/topics/business-process-outsourcing",
+        "https://www.adp.com/resources/articles-and-insights/articles/w/what-is-bpo"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "d2c",
+      "primaryTermIds": [
+        "d2c"
+      ],
+      "relatedTermIds": [
+        "b2c"
+      ],
+      "series": "term",
+      "title": "D2Cって何？作った会社から直接買う",
+      "hook": "作った会社のサイトで直接買う。これがD2C。",
+      "learningObjective": "Direct-to-Consumerを読み解き、作り手から消費者への直接販売を架空の店舗例で説明する。",
+      "introducesIDs": [
+        "d2c"
+      ],
+      "originId": null,
+      "day": 2,
+      "order": 2,
+      "id": "business-002",
+      "scriptId": "business-002",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "b2c"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+        "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+        "https://www.shopify.com/blog/what-is-direct-to-consumer"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "b2b",
+      "primaryTermIds": [
+        "b2b",
+        "b2c",
+        "d2c"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "B2B・B2C・D2C、どこが違う？",
+      "hook": "会社へ売る？個人へ売る？間にお店は入る？",
+      "learningObjective": "B2B/B2Cは取引相手、D2Cは直接販売の関係だと区別し、D2CがB2Cの一種であると説明する。",
+      "introducesIDs": [
+        "b2b",
+        "b2c"
+      ],
+      "originId": null,
+      "day": 3,
+      "order": 3,
+      "id": "business-003",
+      "scriptId": "business-003",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+        "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+        "https://www.shopify.com/blog/what-is-direct-to-consumer"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "bizdev",
+      "primaryTermIds": [
+        "bizdev"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "BizDevって、何をする仕事？",
+      "hook": "新しい売り先や、組む相手を探す人。",
+      "learningObjective": "Business Developmentの意味をほどき、架空店舗が新しい販路や提携を探す例で活動を説明する。",
+      "introducesIDs": [
+        "bizdev"
+      ],
+      "originId": null,
+      "day": 4,
+      "order": 4,
+      "id": "business-004",
+      "scriptId": "business-004",
+      "publicationReady": false,
+      "supportingConceptsIDs": [],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.salesforce.com/blog/sales/business-development/",
+        "https://www.uschamber.com/co/start/strategy/business-development-explained"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "pdm",
+      "primaryTermIds": [
+        "pdm"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "PdMって、何を決める人？",
+      "hook": "アプリの「次に何を直す？」は、誰が考える？",
+      "learningObjective": "Product Managerを読み解き、顧客の困りごとと事業の目標から優先順位をチームと考える役割を説明する。",
+      "introducesIDs": [
+        "pdm"
+      ],
+      "originId": null,
+      "day": 5,
+      "order": 5,
+      "id": "business-005",
+      "scriptId": "business-005",
+      "publicationReady": false,
+      "supportingConceptsIDs": [],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.atlassian.com/agile/product-management/product-manager"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "saas",
+      "primaryTermIds": [
+        "saas"
+      ],
+      "relatedTermIds": [
+        "subscription"
+      ],
+      "series": "term",
+      "title": "SaaSって何？ネットで使うソフト",
+      "hook": "ブラウザを開いて使うソフト。何が違う？",
+      "learningObjective": "Software as a Serviceをほどき、提供者のクラウド上のソフトを使う方式だと説明し、月額課金との同一視を避ける。",
+      "introducesIDs": [
+        "saas"
+      ],
+      "originId": null,
+      "day": 6,
+      "order": 6,
+      "id": "business-006",
+      "scriptId": "business-006",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+        "https://docs.stripe.com/billing/subscriptions/overview"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "mvp",
+      "primaryTermIds": [
+        "mvp"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "MVPって何？小さく届けて確かめる",
+      "hook": "全部作る前に、お客さんに試してもらえる？",
+      "learningObjective": "Minimum Viable Productをほどき、顧客から学ぶために必要な範囲を備えた製品の架空例を説明する。",
+      "introducesIDs": [
+        "mvp"
+      ],
+      "originId": null,
+      "day": 7,
+      "order": 7,
+      "id": "business-007",
+      "scriptId": "business-007",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://theleanstartup.com/principles"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "poc",
+      "primaryTermIds": [
+        "poc"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "PoCって何？まず実現できるか確かめる",
+      "hook": "この仕組み、本当に動かせる？",
+      "learningObjective": "Proof of Conceptをほどき、実現性等の限定した問いを確かめる架空実験と判断条件を説明する。",
+      "introducesIDs": [
+        "poc"
+      ],
+      "originId": null,
+      "day": 8,
+      "order": 8,
+      "id": "business-008",
+      "scriptId": "business-008",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "pmf",
+      "primaryTermIds": [
+        "pmf"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "PMFって何？欲しい人に合っている？",
+      "hook": "作れた。でも、必要として使い続けてもらえる？",
+      "learningObjective": "Product-Market Fitをほどき、需要・継続・購入等の反応を見ることと、万能の数値基準がないことを説明する。",
+      "introducesIDs": [
+        "pmf"
+      ],
+      "originId": null,
+      "day": 9,
+      "order": 9,
+      "id": "business-009",
+      "scriptId": "business-009",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "mvp"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ycombinator.com/blog/the-real-product-market-fit/"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "poc",
+      "primaryTermIds": [
+        "mvp",
+        "poc",
+        "pmf"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "MVP・PoC・PMFの違いを、1つの例で",
+      "hook": "動く？役に立つ？使い続けたい？",
+      "learningObjective": "架空アプリの例でPoCとMVPの検証目的、PMFという適合状態を分け、固定の必須工程順にしない。",
+      "introducesIDs": [],
+      "originId": null,
+      "day": 10,
+      "order": 10,
+      "id": "business-010",
+      "scriptId": "business-010",
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://theleanstartup.com/principles",
+        "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+        "https://www.ycombinator.com/blog/the-real-product-market-fit/"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "cac",
+      "primaryTermIds": [
+        "cac"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "CACって何？1人のお客さんを迎える費用",
+      "hook": "お客さん1人に来てもらうのに、いくら使った？",
+      "learningObjective": "Customer Acquisition Costをほどき、対象費用・期間・新規顧客の範囲を示した仮想例で計算する。",
+      "introducesIDs": [
+        "cac"
+      ],
+      "originId": null,
+      "day": 11,
+      "order": 11,
+      "id": "business-011",
+      "scriptId": null,
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "expense",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "ltv",
+      "primaryTermIds": [
+        "ltv"
+      ],
+      "relatedTermIds": [
+        "gross-margin"
+      ],
+      "series": "term",
+      "title": "LTVって何？1人のお客さんから得る価値",
+      "hook": "1回の買い物だけで、お客さんの価値は決まる？",
+      "learningObjective": "Lifetime Valueをほどき、期間・継続・購入頻度の仮定と、売上ベース/粗利ベースの違いを説明する。",
+      "introducesIDs": [
+        "ltv"
+      ],
+      "originId": null,
+      "day": 12,
+      "order": 12,
+      "id": "business-012",
+      "scriptId": null,
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "revenue",
+        "gross-margin"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "cac",
+      "primaryTermIds": [
+        "cac",
+        "ltv"
+      ],
+      "relatedTermIds": [
+        "gross-margin"
+      ],
+      "series": "compare",
+      "title": "CACとLTV、集める費用と得る価値",
+      "hook": "獲得に3,000円。高いかどうか、何と比べる？",
+      "learningObjective": "期間・対象顧客群・費用範囲を揃え、仮想のCACと粗利ベースLTVを比較し、万能の合格比率を置かない。",
+      "introducesIDs": [],
+      "originId": null,
+      "day": 13,
+      "order": 13,
+      "id": "business-013",
+      "scriptId": null,
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "expense",
+        "business-model",
+        "revenue",
+        "gross-margin"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "topicId": "profit",
+      "primaryTermIds": [
+        "revenue",
+        "expense",
+        "profit"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "会社の利益って何？売上が全部残るわけではない",
+      "hook": "10万円売れたら、10万円もうかった？",
+      "learningObjective": "同期間の仮想売上と費用から利益を計算し、売上・利益・入金を区別する。",
+      "introducesIDs": [
+        "revenue",
+        "expense",
+        "profit"
+      ],
+      "originId": null,
+      "day": 14,
+      "order": 14,
+      "id": "business-014",
+      "scriptId": null,
+      "publicationReady": false,
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+      ],
+      "requiresSourceCheckIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "teachingPattern": [
+        "何の略・英語名称",
+        "普通の言葉での意味",
+        "身近な具体例",
+        "なぜ使う・何が分かる",
+        "注意を1つ"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ]
+    },
+    {
+      "day": 15,
+      "id": "business-015",
+      "scriptId": null,
+      "topicId": "subscription",
+      "primaryTermIds": [
+        "subscription"
+      ],
+      "relatedTermIds": [
+        "saas"
+      ],
+      "series": "compare",
+      "title": "サブスクは「ソフト」の名前ではない",
+      "hook": "コーヒーの定期便もSaaS？",
+      "learningObjective": "Subscriptionが継続支払いの仕組みだと説明し、SaaSと独立に組み合わせられると判断する。",
+      "order": 15,
+      "introducesIDs": [
+        "subscription"
+      ],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://docs.stripe.com/billing/subscriptions/overview",
+        "https://csrc.nist.gov/glossary/term/Software_as_a_Service"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ],
+      "originId": "business-005",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": []
+    },
+    {
+      "day": 16,
+      "id": "business-016",
+      "scriptId": null,
+      "topicId": "gross-profit",
+      "primaryTermIds": [
+        "cogs",
+        "gross-profit",
+        "gross-margin"
+      ],
+      "relatedTermIds": [
+        "revenue",
+        "expense",
+        "profit"
+      ],
+      "series": "numbers",
+      "title": "粗利は、どこまで引いた利益？",
+      "hook": "粗利が出ていても赤字になるのはなぜ？",
+      "learningObjective": "同期間の純売上−売上原価で粗利を、粗利÷純売上で粗利率を計算し、残る費用を区別する。",
+      "order": 16,
+      "introducesIDs": [
+        "cogs",
+        "gross-profit",
+        "gross-margin"
+      ],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.sec.gov/files/income-statement-building-blocks.pdf",
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/"
+      ],
+      "durationTargetSeconds": [
+        30,
+        60
+      ],
+      "originId": "business-007",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": []
+    },
+    {
+      "day": 17,
+      "id": "business-017",
+      "scriptId": null,
+      "topicId": "saas",
+      "primaryTermIds": [
+        "saas"
+      ],
+      "relatedTermIds": [
+        "b2b",
+        "b2c",
+        "subscription"
+      ],
+      "series": "quiz",
+      "title": "B2B・SaaS・サブスクは同時に成立する？",
+      "hook": "この3つ、どれか1つだけを選ぶ必要はある？",
+      "learningObjective": "誰に・どう届け・どう課金するかの3軸で架空アプリを説明する。",
+      "order": 17,
+      "introducesIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+        "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+        "https://docs.stripe.com/billing/subscriptions/overview"
+      ],
+      "originId": "business-011",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": []
+    },
+    {
+      "day": 18,
+      "id": "business-018",
+      "scriptId": null,
+      "topicId": "value-proposition",
+      "primaryTermIds": [
+        "value-proposition",
+        "benefit",
+        "feature"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "機能と価値を言い換える",
+      "hook": "「PDFを書き出せる」は、顧客にとって何がうれしい？",
+      "learningObjective": "機能を顧客の便益に置き換え、相手・課題・価値が入った価値提案を作る。",
+      "order": 18,
+      "introducesIDs": [
+        "value-proposition",
+        "benefit",
+        "feature"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-012",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "value-proposition",
+        "benefit",
+        "feature"
+      ]
+    },
+    {
+      "day": 19,
+      "id": "business-019",
+      "scriptId": null,
+      "topicId": "customer-segment",
+      "primaryTermIds": [
+        "customer-segment"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "「みんな向け」は、誰向け？",
+      "hook": "全員に便利なアプリ。最初は誰に届ける？",
+      "learningObjective": "利用場面と課題で顧客を分け、最初に検証する1群を選ぶ。",
+      "order": 19,
+      "introducesIDs": [
+        "customer-segment"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-013",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "customer-segment"
+      ]
+    },
+    {
+      "day": 20,
+      "id": "business-020",
+      "scriptId": null,
+      "topicId": "needs",
+      "primaryTermIds": [
+        "needs",
+        "wants",
+        "customer-problem"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "ニーズとウォンツを分ける",
+      "hook": "お客さんが「ドリルが欲しい」と言ったら？",
+      "learningObjective": "求める手段と解決したい状態を分け、推測を事実と混ぜず質問を作る。",
+      "order": 20,
+      "introducesIDs": [
+        "needs",
+        "wants",
+        "customer-problem"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-014",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "needs",
+        "wants",
+        "customer-problem"
+      ]
+    },
+    {
+      "day": 21,
+      "id": "business-021",
+      "scriptId": null,
+      "topicId": "jtbd",
+      "primaryTermIds": [
+        "jtbd"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "人は何を終わらせたくて買う？",
+      "hook": "買われた理由は、機能一覧に書かれていないかも。",
+      "learningObjective": "Jobs to Be Doneを利用状況・達成したい進歩として捉え、仮説のジョブを1つ書く。",
+      "order": 21,
+      "introducesIDs": [
+        "jtbd"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-015",
+      "supportingConceptsIDs": [
+        "customer-problem"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "jtbd"
+      ]
+    },
+    {
+      "day": 22,
+      "id": "business-022",
+      "scriptId": null,
+      "topicId": "b2g",
+      "primaryTermIds": [
+        "b2g"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "企業に売るのと、行政に売るのは同じ？",
+      "hook": "役所もお客さん。ではB2C？",
+      "learningObjective": "B2Gの取引相手を示し、公共調達の条件を個別確認すべきと説明する。",
+      "order": 22,
+      "introducesIDs": [
+        "b2g"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-016",
+      "supportingConceptsIDs": [
+        "b2b"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "b2g"
+      ]
+    },
+    {
+      "day": 23,
+      "id": "business-023",
+      "scriptId": null,
+      "topicId": "c2c",
+      "primaryTermIds": [
+        "c2c",
+        "p2p"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "C2CとP2Pは、同じ見方？",
+      "hook": "個人同士で売買するアプリ。運営会社はどこにいる？",
+      "learningObjective": "取引当事者・運営者・ネットワーク構造を分けて描く。",
+      "order": 23,
+      "introducesIDs": [
+        "c2c",
+        "p2p"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-017",
+      "supportingConceptsIDs": [
+        "b2c"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "c2c",
+        "p2p"
+      ]
+    },
+    {
+      "day": 24,
+      "id": "business-024",
+      "scriptId": null,
+      "topicId": "marketplace",
+      "primaryTermIds": [
+        "marketplace",
+        "platform"
+      ],
+      "relatedTermIds": [
+        "b2b",
+        "b2c"
+      ],
+      "series": "business-model-case",
+      "title": "架空フリマの「売上」は誰のもの？",
+      "hook": "取引総額100万円は、運営会社の売上100万円？",
+      "learningObjective": "買い手・売り手・運営者の流れと対価を分け、取引総額と運営売上を混同しない。",
+      "order": 24,
+      "introducesIDs": [
+        "marketplace",
+        "platform"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+        "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide"
+      ],
+      "originId": "business-018",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "marketplace",
+        "platform"
+      ]
+    },
+    {
+      "day": 25,
+      "id": "business-025",
+      "scriptId": null,
+      "topicId": "wholesale",
+      "primaryTermIds": [
+        "manufacturer",
+        "wholesale",
+        "retail",
+        "value-chain"
+      ],
+      "relatedTermIds": [
+        "d2c"
+      ],
+      "series": "business-model-case",
+      "title": "メーカー・卸・小売を1枚でつなぐ",
+      "hook": "お店に届く前、商品は誰の手を通る？",
+      "learningObjective": "架空の商品流通を描き、各事業者の顧客と役割を説明する。",
+      "order": 25,
+      "introducesIDs": [
+        "manufacturer",
+        "wholesale",
+        "retail",
+        "value-chain"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+        "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+        "https://www.shopify.com/blog/what-is-direct-to-consumer"
+      ],
+      "originId": "business-019",
+      "supportingConceptsIDs": [
+        "business-model",
+        "b2b",
+        "b2c"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "manufacturer",
+        "wholesale",
+        "retail",
+        "value-chain"
+      ]
+    },
+    {
+      "day": 26,
+      "id": "business-026",
+      "scriptId": null,
+      "topicId": "fixed-cost",
+      "primaryTermIds": [
+        "fixed-cost",
+        "variable-cost"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "売れなくてもかかる費用、売れるほど増える費用",
+      "hook": "1個も売れない日にも、家賃はかかる。",
+      "learningObjective": "一定の活動範囲で固定費と変動費を分け、期間と範囲による違いを説明する。",
+      "order": 26,
+      "introducesIDs": [
+        "fixed-cost",
+        "variable-cost"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-021",
+      "supportingConceptsIDs": [
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "fixed-cost",
+        "variable-cost"
+      ]
+    },
+    {
+      "day": 27,
+      "id": "business-027",
+      "scriptId": null,
+      "topicId": "contribution-margin",
+      "primaryTermIds": [
+        "contribution-margin"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "1個売れると、固定費をいくら回収できる？",
+      "hook": "売価から変動費を引くと、何が見える？",
+      "learningObjective": "仮想の1個当たり限界利益を計算し、粗利と必ず同じではないと区別する。",
+      "order": 27,
+      "introducesIDs": [
+        "contribution-margin"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-022",
+      "supportingConceptsIDs": [
+        "revenue",
+        "variable-cost"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "contribution-margin"
+      ]
+    },
+    {
+      "day": 28,
+      "id": "business-028",
+      "scriptId": null,
+      "topicId": "break-even-point",
+      "primaryTermIds": [
+        "break-even-point"
+      ],
+      "relatedTermIds": [
+        "fixed-cost",
+        "variable-cost"
+      ],
+      "series": "numbers",
+      "title": "何個売れれば赤字を抜ける？",
+      "hook": "黒字のラインを、勘で決めていない？",
+      "learningObjective": "仮想の固定費と1個当たり限界利益から損益分岐数量を計算し、前提条件を挙げる。",
+      "order": 28,
+      "introducesIDs": [
+        "break-even-point"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-023",
+      "supportingConceptsIDs": [
+        "fixed-cost",
+        "contribution-margin"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "break-even-point",
+        "fixed-cost",
+        "variable-cost"
+      ]
+    },
+    {
+      "day": 29,
+      "id": "business-029",
+      "scriptId": null,
+      "topicId": "operating-profit",
+      "primaryTermIds": [
+        "operating-expenses",
+        "sga",
+        "operating-profit",
+        "net-income"
+      ],
+      "relatedTermIds": [
+        "gross-profit"
+      ],
+      "series": "compare",
+      "title": "粗利・営業利益・純利益の階段",
+      "hook": "同じ会社なのに、利益が3つ出てくるのはなぜ？",
+      "learningObjective": "控除する費用の範囲を順に示し、どの利益を比べているか言える。",
+      "order": 29,
+      "introducesIDs": [
+        "operating-expenses",
+        "sga",
+        "operating-profit",
+        "net-income"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+      ],
+      "originId": "business-024",
+      "supportingConceptsIDs": [
+        "expense",
+        "gross-profit"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "operating-expenses",
+        "sga",
+        "operating-profit",
+        "net-income"
+      ]
+    },
+    {
+      "day": 30,
+      "id": "business-030",
+      "scriptId": null,
+      "topicId": "cash-flow",
+      "primaryTermIds": [
+        "cash-flow",
+        "accounts-receivable",
+        "accounts-payable"
+      ],
+      "relatedTermIds": [
+        "profit"
+      ],
+      "series": "numbers",
+      "title": "黒字なのにお金が足りない？",
+      "hook": "売上は立った。でも振り込みは来月。",
+      "learningObjective": "仮想の売掛・買掛の時差を図にし、利益と資金繰りの違いを説明する。",
+      "order": 30,
+      "introducesIDs": [
+        "cash-flow",
+        "accounts-receivable",
+        "accounts-payable"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+      ],
+      "originId": "business-025",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cash-flow",
+        "accounts-receivable",
+        "accounts-payable"
+      ]
+    },
+    {
+      "day": 31,
+      "id": "business-031",
+      "scriptId": null,
+      "topicId": "balance-sheet",
+      "primaryTermIds": [
+        "assets",
+        "liabilities",
+        "equity",
+        "balance-sheet"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "BSは「今の持ち物と、その出どころ」",
+      "hook": "会社の貯金だけ見れば、安全と言える？",
+      "learningObjective": "資産・負債・純資産の関係を図で表し、BSが一時点の状態を示すと説明する。",
+      "order": 31,
+      "introducesIDs": [
+        "assets",
+        "liabilities",
+        "equity",
+        "balance-sheet"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-026",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "assets",
+        "liabilities",
+        "equity",
+        "balance-sheet"
+      ]
+    },
+    {
+      "day": 32,
+      "id": "business-032",
+      "scriptId": null,
+      "topicId": "income-statement",
+      "primaryTermIds": [
+        "income-statement",
+        "cash-flow-statement"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "PL・BS・CF、見る質問を変える",
+      "hook": "この会社、もうかる？払える？持っている？",
+      "learningObjective": "期間の成績・時点の状態・現金の動きを、それぞれの財務諸表に対応させる。",
+      "order": 32,
+      "introducesIDs": [
+        "income-statement",
+        "cash-flow-statement"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-027",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense",
+        "profit",
+        "cash-flow"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "income-statement",
+        "cash-flow-statement"
+      ]
+    },
+    {
+      "day": 33,
+      "id": "business-033",
+      "scriptId": null,
+      "topicId": "working-capital",
+      "primaryTermIds": [
+        "working-capital",
+        "inventory"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "売上が伸びるほど、お金が先に要ることもある",
+      "hook": "たくさん売れる予定なのに、資金が苦しい。",
+      "learningObjective": "在庫・売掛・買掛の仮想例から運転資本の増減と資金需要を説明する。",
+      "order": 33,
+      "introducesIDs": [
+        "working-capital",
+        "inventory"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-028",
+      "supportingConceptsIDs": [
+        "assets",
+        "liabilities"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "working-capital",
+        "inventory"
+      ]
+    },
+    {
+      "day": 34,
+      "id": "business-034",
+      "scriptId": null,
+      "topicId": "budget",
+      "primaryTermIds": [
+        "budget",
+        "variance-analysis"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "予算と実績、どこがずれた？",
+      "hook": "売上未達を、売上未達の一言で終わらせない。",
+      "learningObjective": "価格・数量・費用の差を分け、改善の仮説と単なる結果を区別する。",
+      "order": 34,
+      "introducesIDs": [
+        "budget",
+        "variance-analysis"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-029",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "budget",
+        "variance-analysis"
+      ]
+    },
+    {
+      "day": 35,
+      "id": "business-035",
+      "scriptId": null,
+      "topicId": "profit",
+      "primaryTermIds": [
+        "profit"
+      ],
+      "relatedTermIds": [
+        "cash-flow",
+        "gross-profit"
+      ],
+      "series": "quiz",
+      "title": "売上・粗利・利益・現金を見分ける",
+      "hook": "この100万円、売上？利益？入金？",
+      "learningObjective": "架空の4場面に合う指標を選び、理由を説明する。",
+      "order": 35,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies"
+      ],
+      "originId": "business-030",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cash-flow"
+      ]
+    },
+    {
+      "day": 36,
+      "id": "business-036",
+      "scriptId": null,
+      "topicId": "problem-interview",
+      "primaryTermIds": [
+        "hypothesis",
+        "customer-discovery",
+        "problem-interview"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "「欲しいですか？」の前に聞くこと",
+      "hook": "欲しいと言われたのに、使ってもらえない。",
+      "learningObjective": "誘導を避け、最近の行動・困りごと・代替手段を聞く質問を作る。",
+      "order": 36,
+      "introducesIDs": [
+        "hypothesis",
+        "customer-discovery",
+        "problem-interview"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-031",
+      "supportingConceptsIDs": [
+        "business-model",
+        "customer-problem"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "hypothesis",
+        "customer-discovery",
+        "problem-interview"
+      ]
+    },
+    {
+      "day": 37,
+      "id": "business-037",
+      "scriptId": null,
+      "topicId": "hypothesis",
+      "primaryTermIds": [
+        "hypothesis",
+        "experiment",
+        "validated-learning"
+      ],
+      "relatedTermIds": [],
+      "series": "build-business",
+      "title": "アイデアを、反証できる仮説にする",
+      "hook": "「需要がありそう」を、どう確かめる？",
+      "learningObjective": "対象者・行動・測定期間・判断条件を置き、架空の学習アプリの検証計画を作る。",
+      "order": 37,
+      "introducesIDs": [
+        "experiment",
+        "validated-learning"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-032",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "hypothesis",
+        "experiment",
+        "validated-learning"
+      ]
+    },
+    {
+      "day": 38,
+      "id": "business-038",
+      "scriptId": null,
+      "topicId": "prototype",
+      "primaryTermIds": [
+        "prototype",
+        "scope"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "プロトタイプは、何を確かめるために作る？",
+      "hook": "画面が動いたら、売れる証拠になる？",
+      "learningObjective": "見た目・操作・実現性・需要の問いを分け、必要な試作の範囲を選ぶ。",
+      "order": 38,
+      "introducesIDs": [
+        "prototype",
+        "scope"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-033",
+      "supportingConceptsIDs": [
+        "hypothesis",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "prototype",
+        "scope"
+      ]
+    },
+    {
+      "day": 39,
+      "id": "business-039",
+      "scriptId": null,
+      "topicId": "usability-test",
+      "primaryTermIds": [
+        "usability-test",
+        "ux",
+        "ui"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "使いやすさと、使いたさを分ける",
+      "hook": "迷わず使えた。でも使いたいとは限らない。",
+      "learningObjective": "操作上の課題と価値への需要を区別し、ユーザビリティテストの目的を決める。",
+      "order": 39,
+      "introducesIDs": [
+        "usability-test",
+        "ux",
+        "ui"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-034",
+      "supportingConceptsIDs": [
+        "prototype",
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "usability-test",
+        "ux",
+        "ui"
+      ]
+    },
+    {
+      "day": 40,
+      "id": "business-040",
+      "scriptId": null,
+      "topicId": "mvp",
+      "primaryTermIds": [
+        "mvp"
+      ],
+      "relatedTermIds": [
+        "hypothesis",
+        "experiment"
+      ],
+      "series": "build-business",
+      "title": "学習アプリを作る前の、小さな提供実験",
+      "hook": "アプリが完成しないと、学びは売れない？",
+      "learningObjective": "手作業の教材提供などMVP候補を挙げ、顧客から何を学ぶかを先に決める。",
+      "order": 40,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://theleanstartup.com/principles"
+      ],
+      "originId": "business-035",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "hypothesis",
+        "experiment"
+      ]
+    },
+    {
+      "day": 41,
+      "id": "business-041",
+      "scriptId": null,
+      "topicId": "psf",
+      "primaryTermIds": [
+        "psf"
+      ],
+      "relatedTermIds": [
+        "pmf"
+      ],
+      "series": "compare",
+      "title": "PSFとPMF、何がまだ確かでない？",
+      "hook": "課題を解決できた1人がいれば、市場に合った？",
+      "learningObjective": "課題と解決策の対応、さらに市場での持続的需要の違いを説明する。",
+      "order": 41,
+      "introducesIDs": [
+        "psf"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ycombinator.com/blog/the-real-product-market-fit/"
+      ],
+      "originId": "business-036",
+      "supportingConceptsIDs": [
+        "customer-problem"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "psf"
+      ]
+    },
+    {
+      "day": 42,
+      "id": "business-042",
+      "scriptId": null,
+      "topicId": "pivot",
+      "primaryTermIds": [
+        "build-measure-learn",
+        "lean-startup",
+        "pivot"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "ピボットは「思いつきの方向転換」？",
+      "hook": "うまくいかないから、全部変える？",
+      "learningObjective": "測定と学習から変える仮説を特定し、継続する部分と変更する部分を分ける。",
+      "order": 42,
+      "introducesIDs": [
+        "build-measure-learn",
+        "lean-startup",
+        "pivot"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-037",
+      "supportingConceptsIDs": [
+        "validated-learning",
+        "mvp",
+        "hypothesis"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "build-measure-learn",
+        "lean-startup",
+        "pivot"
+      ]
+    },
+    {
+      "day": 43,
+      "id": "business-043",
+      "scriptId": null,
+      "topicId": "product-roadmap",
+      "primaryTermIds": [
+        "product-strategy",
+        "product-roadmap",
+        "backlog"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "戦略・ロードマップ・バックログを分ける",
+      "hook": "機能一覧だけで、行き先は伝わる？",
+      "learningObjective": "目指す価値と選択・時間上の計画・作業候補を別々に整理する。",
+      "order": 43,
+      "introducesIDs": [
+        "product-strategy",
+        "product-roadmap",
+        "backlog"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-038",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "product-strategy",
+        "product-roadmap",
+        "backlog"
+      ]
+    },
+    {
+      "day": 44,
+      "id": "business-044",
+      "scriptId": null,
+      "topicId": "poc",
+      "primaryTermIds": [
+        "poc"
+      ],
+      "relatedTermIds": [
+        "mvp",
+        "usability-test"
+      ],
+      "series": "quiz",
+      "title": "PoC？MVP？使いやすさの検証？",
+      "hook": "この実験は、何の不確実さを減らしている？",
+      "learningObjective": "3つの架空実験を、目的の違いで選び分ける。",
+      "order": 44,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+        "https://theleanstartup.com/principles"
+      ],
+      "originId": "business-040",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "usability-test"
+      ]
+    },
+    {
+      "day": 45,
+      "id": "business-045",
+      "scriptId": null,
+      "topicId": "marketing",
+      "primaryTermIds": [
+        "marketing",
+        "segmentation",
+        "targeting"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "マーケティングは広告の前から始まる",
+      "hook": "広告を出す前に、決めることがある。",
+      "learningObjective": "顧客理解・提供価値・届け方を含む活動として説明し、対象者を絞る理由を述べる。",
+      "order": 45,
+      "introducesIDs": [
+        "marketing",
+        "segmentation",
+        "targeting"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-041",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "customer-segment"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "marketing",
+        "segmentation",
+        "targeting"
+      ]
+    },
+    {
+      "day": 46,
+      "id": "business-046",
+      "scriptId": null,
+      "topicId": "positioning",
+      "primaryTermIds": [
+        "positioning",
+        "stp"
+      ],
+      "relatedTermIds": [],
+      "series": "strategy",
+      "title": "「選ばれる理由」を、相手と比較で考える",
+      "hook": "良い商品なのに、違いが伝わらない。",
+      "learningObjective": "対象者と比較対象を明示し、架空アプリのポジショニングを1文で作る。",
+      "order": 46,
+      "introducesIDs": [
+        "positioning",
+        "stp"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-042",
+      "supportingConceptsIDs": [
+        "targeting",
+        "value-proposition",
+        "segmentation"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "positioning",
+        "stp"
+      ]
+    },
+    {
+      "day": 47,
+      "id": "business-047",
+      "scriptId": null,
+      "topicId": "brand",
+      "primaryTermIds": [
+        "brand",
+        "awareness"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "ブランドはロゴだけではない",
+      "hook": "名前は知っている。でも、何を期待している？",
+      "learningObjective": "見た目の識別と顧客の期待・連想を分け、認知だけでは選択を説明できないと述べる。",
+      "order": 47,
+      "introducesIDs": [
+        "brand",
+        "awareness"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-044",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "brand",
+        "awareness"
+      ]
+    },
+    {
+      "day": 48,
+      "id": "business-048",
+      "scriptId": null,
+      "topicId": "customer-journey",
+      "primaryTermIds": [
+        "customer-journey"
+      ],
+      "relatedTermIds": [],
+      "series": "build-business",
+      "title": "知る・試す・続けるまでの道を描く",
+      "hook": "投稿を見た次に、お客さんはどこで止まる？",
+      "learningObjective": "架空教材の利用前後の接点と困りごとを整理し、検証したい離脱点を選ぶ。",
+      "order": 48,
+      "introducesIDs": [
+        "customer-journey"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-045",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "customer-journey"
+      ]
+    },
+    {
+      "day": 49,
+      "id": "business-049",
+      "scriptId": null,
+      "topicId": "conversion",
+      "primaryTermIds": [
+        "lead",
+        "lead-generation",
+        "conversion",
+        "cta",
+        "landing-page"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "コンバージョンは「買う」だけ？",
+      "hook": "登録者100人。その100人は何をした？",
+      "learningObjective": "事業段階に応じた達成行動を定義し、登録・購入などを混同せず記録する。",
+      "order": 49,
+      "introducesIDs": [
+        "lead",
+        "lead-generation",
+        "conversion",
+        "cta",
+        "landing-page"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-046",
+      "supportingConceptsIDs": [
+        "marketing"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "lead",
+        "lead-generation",
+        "conversion",
+        "cta",
+        "landing-page"
+      ]
+    },
+    {
+      "day": 50,
+      "id": "business-050",
+      "scriptId": null,
+      "topicId": "seo",
+      "primaryTermIds": [
+        "seo",
+        "content-marketing"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "検索とSNS、届ける場面が違う",
+      "hook": "今すぐ探す人と、たまたま見る人。",
+      "learningObjective": "相手の行動と意図を仮説にして、検索・SNSの教材の見せ方を分ける。",
+      "order": 50,
+      "introducesIDs": [
+        "seo",
+        "content-marketing"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-047",
+      "supportingConceptsIDs": [
+        "marketing"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "seo",
+        "content-marketing"
+      ]
+    },
+    {
+      "day": 51,
+      "id": "business-051",
+      "scriptId": null,
+      "topicId": "inbound-marketing",
+      "primaryTermIds": [
+        "inbound-marketing",
+        "outbound-sales",
+        "sales-funnel"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "待つ営業と、届けに行く営業？",
+      "hook": "見つけてもらうだけで、必要な人に届く？",
+      "learningObjective": "顧客に見つけてもらう接点と直接働きかける接点の違い・組合せを説明する。",
+      "order": 51,
+      "introducesIDs": [
+        "inbound-marketing",
+        "outbound-sales",
+        "sales-funnel"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-048",
+      "supportingConceptsIDs": [
+        "marketing",
+        "lead"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "inbound-marketing",
+        "outbound-sales",
+        "sales-funnel"
+      ]
+    },
+    {
+      "day": 52,
+      "id": "business-052",
+      "scriptId": null,
+      "topicId": "plg",
+      "primaryTermIds": [
+        "plg",
+        "slg"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "製品で広がる成長、営業が支える成長",
+      "hook": "無料で触れるだけで、契約まで進む？",
+      "learningObjective": "製品体験と営業支援が獲得に担う役割を分け、二者択一にしない。",
+      "order": 52,
+      "introducesIDs": [
+        "plg",
+        "slg"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-049",
+      "supportingConceptsIDs": [
+        "mvp",
+        "marketing",
+        "sales-funnel"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "plg",
+        "slg"
+      ]
+    },
+    {
+      "day": 53,
+      "id": "business-053",
+      "scriptId": null,
+      "topicId": "sales-funnel",
+      "primaryTermIds": [
+        "sales-funnel",
+        "mql",
+        "sql",
+        "inside-sales",
+        "field-sales"
+      ],
+      "relatedTermIds": [
+        "b2b"
+      ],
+      "series": "business-model-case",
+      "title": "架空B2Bアプリの商談を追う",
+      "hook": "問い合わせが増えたのに、契約が増えない。",
+      "learningObjective": "リード・適格化・商談・契約の流れと、会社ごとに定義が異なる段階を示す。",
+      "order": 53,
+      "introducesIDs": [
+        "mql",
+        "sql",
+        "inside-sales",
+        "field-sales"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://help.shopify.com/en/manual/b2b/getting-started/terminology"
+      ],
+      "originId": "business-050",
+      "supportingConceptsIDs": [
+        "lead"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "sales-funnel",
+        "mql",
+        "sql",
+        "inside-sales",
+        "field-sales"
+      ]
+    },
+    {
+      "day": 54,
+      "id": "business-054",
+      "scriptId": null,
+      "topicId": "customer-success",
+      "primaryTermIds": [
+        "crm",
+        "customer-success",
+        "customer-support"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "サポートとサクセスは何を助ける？",
+      "hook": "困りごとを解決したら、顧客は成果を出せた？",
+      "learningObjective": "問い合わせ解決と顧客の成果支援を区別し、両者の協働を考える。",
+      "order": 54,
+      "introducesIDs": [
+        "crm",
+        "customer-success",
+        "customer-support"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-051",
+      "supportingConceptsIDs": [
+        "customer-journey",
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "crm",
+        "customer-success",
+        "customer-support"
+      ]
+    },
+    {
+      "day": 55,
+      "id": "business-055",
+      "scriptId": null,
+      "topicId": "upsell",
+      "primaryTermIds": [
+        "upsell",
+        "cross-sell",
+        "referral"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "単価を上げる前に、顧客の何を見る？",
+      "hook": "高いプランを勧めることが、いつも成功？",
+      "learningObjective": "上位提案・関連提案・紹介を分け、相手の便益を確かめて提案する。",
+      "order": 55,
+      "introducesIDs": [
+        "upsell",
+        "cross-sell",
+        "referral"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-052",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "upsell",
+        "cross-sell",
+        "referral"
+      ]
+    },
+    {
+      "day": 56,
+      "id": "business-056",
+      "scriptId": null,
+      "topicId": "abm",
+      "primaryTermIds": [
+        "abm"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "ABMは「みんなに広告」の逆？",
+      "hook": "会社単位で顧客を選ぶと、何を変える？",
+      "learningObjective": "対象企業を選ぶABMの考え方を説明し、個人向け大量配信と区別する。",
+      "order": 56,
+      "introducesIDs": [
+        "abm"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-053",
+      "supportingConceptsIDs": [
+        "b2b",
+        "targeting"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "abm"
+      ]
+    },
+    {
+      "day": 57,
+      "id": "business-057",
+      "scriptId": null,
+      "topicId": "freemium",
+      "primaryTermIds": [
+        "free-trial",
+        "freemium"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "無料体験とフリーミアムの違い",
+      "hook": "「無料」の終わりは、期限？機能？",
+      "learningObjective": "利用期間や機能・利用量の制限を分け、収益へつなぐ仮説を述べる。",
+      "order": 57,
+      "introducesIDs": [
+        "free-trial",
+        "freemium"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-054",
+      "supportingConceptsIDs": [
+        "subscription",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "free-trial",
+        "freemium"
+      ]
+    },
+    {
+      "day": 58,
+      "id": "business-058",
+      "scriptId": null,
+      "topicId": "marketing",
+      "primaryTermIds": [
+        "marketing"
+      ],
+      "relatedTermIds": [
+        "kpi"
+      ],
+      "series": "quiz",
+      "title": "認知・登録・契約、どの課題を直す？",
+      "hook": "再生数は伸びたのに、学習者が増えない。",
+      "learningObjective": "3段階の架空データから、次に調べるべき行動と仮説を選ぶ。",
+      "order": 58,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-055",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "marketing",
+        "kpi"
+      ]
+    },
+    {
+      "day": 59,
+      "id": "business-059",
+      "scriptId": null,
+      "topicId": "value-based-pricing",
+      "primaryTermIds": [
+        "value-based-pricing",
+        "cost-plus-pricing"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "原価から決める価格、価値から考える価格",
+      "hook": "安く作れたら、安く売るべき？",
+      "learningObjective": "原価・顧客の便益・支払意思・競合を分け、価格仮説の検証事項を挙げる。",
+      "order": 59,
+      "introducesIDs": [
+        "value-based-pricing",
+        "cost-plus-pricing"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-056",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "value-based-pricing",
+        "cost-plus-pricing"
+      ]
+    },
+    {
+      "day": 60,
+      "id": "business-060",
+      "scriptId": null,
+      "topicId": "usage-based-pricing",
+      "primaryTermIds": [
+        "usage-based-pricing",
+        "seat-based-pricing",
+        "tiered-pricing"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "月額・席数・利用量は組み合わせられる",
+      "hook": "月額なのに従量課金。それは矛盾？",
+      "learningObjective": "契約周期と価格単位を別軸で描き、架空SaaSの価格構造を説明する。",
+      "order": 60,
+      "introducesIDs": [
+        "usage-based-pricing",
+        "seat-based-pricing",
+        "tiered-pricing"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-057",
+      "supportingConceptsIDs": [
+        "business-model",
+        "subscription"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "usage-based-pricing",
+        "seat-based-pricing",
+        "tiered-pricing"
+      ]
+    },
+    {
+      "day": 61,
+      "id": "business-061",
+      "scriptId": null,
+      "topicId": "commission-model",
+      "primaryTermIds": [
+        "advertising-model",
+        "commission-model",
+        "licensing"
+      ],
+      "relatedTermIds": [],
+      "series": "business-model-case",
+      "title": "同じ無料アプリでも、誰がお金を払う？",
+      "hook": "使う人と、払う人は同じとは限らない。",
+      "learningObjective": "広告主・取引者・利用者の価値と対価の流れを分ける。",
+      "order": 61,
+      "introducesIDs": [
+        "advertising-model",
+        "commission-model",
+        "licensing"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-058",
+      "supportingConceptsIDs": [
+        "business-model",
+        "marketplace"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "advertising-model",
+        "commission-model",
+        "licensing"
+      ]
+    },
+    {
+      "day": 62,
+      "id": "business-062",
+      "scriptId": null,
+      "topicId": "kpi",
+      "primaryTermIds": [
+        "kpi",
+        "kgi",
+        "okr"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "KPI・KGI・OKRを混ぜない",
+      "hook": "指標が増えるほど、目標は明確になる？",
+      "learningObjective": "目標と進捗指標の違いを説明し、組織の定義を揃えてから設定する。",
+      "order": 62,
+      "introducesIDs": [
+        "kpi",
+        "kgi",
+        "okr"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-059",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "kpi",
+        "kgi",
+        "okr"
+      ]
+    },
+    {
+      "day": 63,
+      "id": "business-063",
+      "scriptId": null,
+      "topicId": "leading-indicator",
+      "primaryTermIds": [
+        "leading-indicator",
+        "lagging-indicator",
+        "vanity-metric"
+      ],
+      "relatedTermIds": [
+        "business-model"
+      ],
+      "series": "compare",
+      "title": "結果を待つ数字と、途中で見直す数字",
+      "hook": "売上が出る前に、何を見ればいい？",
+      "learningObjective": "先行・遅行指標の関係を仮説として置き、見栄えだけの数字を区別する。",
+      "order": 63,
+      "introducesIDs": [
+        "leading-indicator",
+        "lagging-indicator",
+        "vanity-metric"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.strategyzer.com/library/the-vocabulary-of-strategy-innovation-entrepreneurship"
+      ],
+      "originId": "business-060",
+      "supportingConceptsIDs": [
+        "kpi"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "leading-indicator",
+        "lagging-indicator",
+        "vanity-metric"
+      ]
+    },
+    {
+      "day": 64,
+      "id": "business-064",
+      "scriptId": null,
+      "topicId": "cvr",
+      "primaryTermIds": [
+        "cvr",
+        "ctr",
+        "cpc",
+        "cpa"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "率の分母を変えると、話が変わる",
+      "hook": "CVR10%。何人のうちの10%？",
+      "learningObjective": "表示・クリック・行動の仮想データで率と単価を計算し、分母と期間を明記する。",
+      "order": 64,
+      "introducesIDs": [
+        "cvr",
+        "ctr",
+        "cpc",
+        "cpa"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-061",
+      "supportingConceptsIDs": [
+        "conversion",
+        "marketing",
+        "expense"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cvr",
+        "ctr",
+        "cpc",
+        "cpa"
+      ]
+    },
+    {
+      "day": 65,
+      "id": "business-065",
+      "scriptId": null,
+      "topicId": "roas",
+      "primaryTermIds": [
+        "roas",
+        "roi"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "ROASが高くても、利益は残る？",
+      "hook": "広告売上が広告費の5倍。成功と決められる？",
+      "learningObjective": "売上ベースROASと利益を考えるROIを分け、原価・計測範囲・式を確認する。",
+      "order": 65,
+      "introducesIDs": [
+        "roas",
+        "roi"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-062",
+      "supportingConceptsIDs": [
+        "revenue",
+        "expense",
+        "profit"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "roas",
+        "roi"
+      ]
+    },
+    {
+      "day": 66,
+      "id": "business-066",
+      "scriptId": null,
+      "topicId": "cac",
+      "primaryTermIds": [
+        "cac"
+      ],
+      "relatedTermIds": [
+        "gross-margin"
+      ],
+      "series": "numbers",
+      "title": "CACは広告費だけでよい？",
+      "hook": "営業が3か月かけた契約、いつの獲得費に入れる？",
+      "learningObjective": "対象費用・新規顧客の定義・時間差を置き、集計条件の異なるCACを比べない。",
+      "order": 66,
+      "introducesIDs": [],
+      "verificationStatus": "core_definitions_source_checked_script_review_required",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies"
+      ],
+      "originId": "business-063",
+      "supportingConceptsIDs": [
+        "expense",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": []
+    },
+    {
+      "day": 67,
+      "id": "business-067",
+      "scriptId": null,
+      "topicId": "arpu",
+      "primaryTermIds": [
+        "aov",
+        "arpu",
+        "arppu",
+        "arpa"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "平均単価は、誰で割るかが大事",
+      "hook": "1人1,000円と聞いたら、何を確認する？",
+      "learningObjective": "注文・利用者・課金者・契約企業の分母を区別し、対象期間を揃える。",
+      "order": 67,
+      "introducesIDs": [
+        "aov",
+        "arpu",
+        "arppu",
+        "arpa"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-064",
+      "supportingConceptsIDs": [
+        "revenue",
+        "b2b"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "aov",
+        "arpu",
+        "arppu",
+        "arpa"
+      ]
+    },
+    {
+      "day": 68,
+      "id": "business-068",
+      "scriptId": null,
+      "topicId": "mrr",
+      "primaryTermIds": [
+        "recurring-revenue",
+        "mrr",
+        "arr"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "MRRとARRを、売上と混ぜない",
+      "hook": "今月の売上を12倍すればARR？",
+      "learningObjective": "継続収益と単発売上を区別し、MRR/ARRの定義・除外項目を確認して計算する。",
+      "order": 68,
+      "introducesIDs": [
+        "recurring-revenue",
+        "mrr",
+        "arr"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-065",
+      "supportingConceptsIDs": [
+        "subscription"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "recurring-revenue",
+        "mrr",
+        "arr"
+      ]
+    },
+    {
+      "day": 69,
+      "id": "business-069",
+      "scriptId": null,
+      "topicId": "retention-rate",
+      "primaryTermIds": [
+        "churn-rate",
+        "retention-rate"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "解約率と継続率は、いつも裏返し？",
+      "hook": "解約率5%なら、95%が残ったと言える？",
+      "learningObjective": "顧客数と売上、対象群と期間を揃え、単純な補数が使える条件を示す。",
+      "order": 69,
+      "introducesIDs": [
+        "churn-rate",
+        "retention-rate"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-066",
+      "supportingConceptsIDs": [
+        "subscription",
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "churn-rate",
+        "retention-rate"
+      ]
+    },
+    {
+      "day": 70,
+      "id": "business-070",
+      "scriptId": null,
+      "topicId": "cohort",
+      "primaryTermIds": [
+        "cohort",
+        "cohort-retention"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "全体平均では、新規顧客の変化が隠れる？",
+      "hook": "最近入った人ほど、早く離れていない？",
+      "learningObjective": "開始時期を揃えた仮想コホート表を読み、継続の違いと原因仮説を分ける。",
+      "order": 70,
+      "introducesIDs": [
+        "cohort",
+        "cohort-retention"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-067",
+      "supportingConceptsIDs": [
+        "retention-rate"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cohort",
+        "cohort-retention"
+      ]
+    },
+    {
+      "day": 71,
+      "id": "business-071",
+      "scriptId": null,
+      "topicId": "ltv",
+      "primaryTermIds": [
+        "ltv"
+      ],
+      "relatedTermIds": [
+        "gross-margin",
+        "retention-rate"
+      ],
+      "series": "numbers",
+      "title": "LTVの「生涯」は、どこまで見積もる？",
+      "hook": "1か月の継続率で、何年先まで言える？",
+      "learningObjective": "売上LTV・粗利LTVの違いを示し、期間・継続・頻度の仮定を変えて感度を説明する。",
+      "order": 71,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies"
+      ],
+      "originId": "business-068",
+      "supportingConceptsIDs": [
+        "revenue",
+        "gross-margin"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "retention-rate"
+      ]
+    },
+    {
+      "day": 72,
+      "id": "business-072",
+      "scriptId": null,
+      "topicId": "cac-payback",
+      "primaryTermIds": [
+        "ltv-cac-ratio",
+        "cac-payback",
+        "unit-economics"
+      ],
+      "relatedTermIds": [
+        "ltv",
+        "cac"
+      ],
+      "series": "numbers",
+      "title": "回収できるかと、いつ回収するかは別",
+      "hook": "LTVがCACより高い。それだけで資金は足りる？",
+      "learningObjective": "仮想の粗利ベースLTV/CACと回収期間を比べ、資金の時差と推計リスクを説明する。",
+      "order": 72,
+      "introducesIDs": [
+        "ltv-cac-ratio",
+        "cac-payback",
+        "unit-economics"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+        "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/"
+      ],
+      "originId": "business-069",
+      "supportingConceptsIDs": [
+        "ltv",
+        "cac",
+        "gross-margin"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "ltv-cac-ratio",
+        "cac-payback",
+        "unit-economics"
+      ]
+    },
+    {
+      "day": 73,
+      "id": "business-073",
+      "scriptId": null,
+      "topicId": "nrr",
+      "primaryTermIds": [
+        "nrr",
+        "grr"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "顧客が減っても、売上が伸びることがある？",
+      "hook": "継続売上110%。お客さんが110%残った？",
+      "learningObjective": "顧客数と継続売上、拡張を含むNRRと含まないGRRを区別する。",
+      "order": 73,
+      "introducesIDs": [
+        "nrr",
+        "grr"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-070",
+      "supportingConceptsIDs": [
+        "mrr",
+        "churn-rate"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "nrr",
+        "grr"
+      ]
+    },
+    {
+      "day": 74,
+      "id": "business-074",
+      "scriptId": null,
+      "topicId": "nps",
+      "primaryTermIds": [
+        "nps",
+        "csat"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "おすすめ度と満足度は同じ？",
+      "hook": "満足した人なら、誰かに勧める？",
+      "learningObjective": "質問・集計方法の異なる指標を分け、NPS等だけで将来売上を断定しない。",
+      "order": 74,
+      "introducesIDs": [
+        "nps",
+        "csat"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-071",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "nps",
+        "csat"
+      ]
+    },
+    {
+      "day": 75,
+      "id": "business-075",
+      "scriptId": null,
+      "topicId": "activation",
+      "primaryTermIds": [
+        "dau",
+        "mau",
+        "activation",
+        "north-star-metric"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "アクティブは、開いただけでよい？",
+      "hook": "アプリを開くことと、価値を得ることは同じ？",
+      "learningObjective": "事業で意味のある行動を定義し、アクティブ・活性化・中心指標の違いを述べる。",
+      "order": 75,
+      "introducesIDs": [
+        "dau",
+        "mau",
+        "activation",
+        "north-star-metric"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-072",
+      "supportingConceptsIDs": [
+        "kpi",
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "dau",
+        "mau",
+        "activation",
+        "north-star-metric"
+      ]
+    },
+    {
+      "day": 76,
+      "id": "business-076",
+      "scriptId": null,
+      "topicId": "ab-test",
+      "primaryTermIds": [
+        "ab-test",
+        "statistical-significance"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "A/Bテストは、勝った数字を選ぶだけ？",
+      "hook": "昨日より良かった。それは変更の効果？",
+      "learningObjective": "比較群・期間・指標を先に定め、偶然・偏り・実用上の差に注意すると説明する。",
+      "order": 76,
+      "introducesIDs": [
+        "ab-test",
+        "statistical-significance"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-073",
+      "supportingConceptsIDs": [
+        "experiment"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "ab-test",
+        "statistical-significance"
+      ]
+    },
+    {
+      "day": 77,
+      "id": "business-077",
+      "scriptId": null,
+      "topicId": "unit-economics",
+      "primaryTermIds": [
+        "unit-economics"
+      ],
+      "relatedTermIds": [
+        "cac",
+        "ltv",
+        "cvr"
+      ],
+      "series": "quiz",
+      "title": "数字の条件が違う比較を見抜く",
+      "hook": "CAC1万円対5千円。どちらが効率的？",
+      "learningObjective": "期間・費用・分母・粗利定義が不一致の例を見つけ、比較に必要な情報を挙げる。",
+      "order": 77,
+      "introducesIDs": [],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+        "https://www.ama.org/toolkits/ama-lifetime-value-calculator/"
+      ],
+      "originId": "business-074",
+      "supportingConceptsIDs": [
+        "ltv",
+        "cac"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "unit-economics",
+        "cvr"
+      ]
+    },
+    {
+      "day": 78,
+      "id": "business-078",
+      "scriptId": null,
+      "topicId": "tam",
+      "primaryTermIds": [
+        "tam",
+        "sam",
+        "som"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "TAM・SAM・SOM、狙える市場を分ける",
+      "hook": "市場が1兆円なら、1%は取れる？",
+      "learningObjective": "全体市場・提供可能市場・獲得可能市場を、単位・期間・積上げ仮定付きで分ける。",
+      "order": 78,
+      "introducesIDs": [
+        "tam",
+        "sam",
+        "som"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-075",
+      "supportingConceptsIDs": [
+        "customer-segment"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "tam",
+        "sam",
+        "som"
+      ]
+    },
+    {
+      "day": 79,
+      "id": "business-079",
+      "scriptId": null,
+      "topicId": "competitive-differentiation",
+      "primaryTermIds": [
+        "competitive-advantage",
+        "competitive-differentiation",
+        "tradeoff"
+      ],
+      "relatedTermIds": [],
+      "series": "strategy",
+      "title": "違いがあれば、選ばれる？",
+      "hook": "目立つ機能と、顧客に大事な違いは同じ？",
+      "learningObjective": "対象顧客の価値につながる差別化と、そのために捨てる選択を説明する。",
+      "order": 79,
+      "introducesIDs": [
+        "competitive-advantage",
+        "competitive-differentiation",
+        "tradeoff"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-076",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "competitive-advantage",
+        "competitive-differentiation",
+        "tradeoff"
+      ]
+    },
+    {
+      "day": 80,
+      "id": "business-080",
+      "scriptId": null,
+      "topicId": "focus-strategy",
+      "primaryTermIds": [
+        "cost-leadership",
+        "focus-strategy"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "安さで勝つか、絞って勝つか",
+      "hook": "全員に全部で勝とうとすると、何が起きる？",
+      "learningObjective": "競争の範囲と優位の源泉を分け、架空事業の戦略上の選択を述べる。",
+      "order": 80,
+      "introducesIDs": [
+        "cost-leadership",
+        "focus-strategy"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-077",
+      "supportingConceptsIDs": [
+        "competitive-advantage",
+        "targeting"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cost-leadership",
+        "focus-strategy"
+      ]
+    },
+    {
+      "day": 81,
+      "id": "business-081",
+      "scriptId": null,
+      "topicId": "switching-cost",
+      "primaryTermIds": [
+        "switching-cost",
+        "moat"
+      ],
+      "relatedTermIds": [],
+      "series": "strategy",
+      "title": "乗り換えにくさは、何から生まれる？",
+      "hook": "解約ボタンを隠せば、強い事業になる？",
+      "learningObjective": "データ移行・学習・連携等の負担と不当な妨害を区別し、顧客価値との関係を説明する。",
+      "order": 81,
+      "introducesIDs": [
+        "switching-cost",
+        "moat"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-078",
+      "supportingConceptsIDs": [
+        "customer-value",
+        "competitive-advantage"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "switching-cost",
+        "moat"
+      ]
+    },
+    {
+      "day": 82,
+      "id": "business-082",
+      "scriptId": null,
+      "topicId": "network-effect",
+      "primaryTermIds": [
+        "network-effect"
+      ],
+      "relatedTermIds": [],
+      "series": "strategy",
+      "title": "人が増えると、誰の価値が増える？",
+      "hook": "利用者が多いことと、ネットワーク効果は同じ？",
+      "learningObjective": "人数増加が他の利用者の便益へつながる因果の仮説を示す。",
+      "order": 82,
+      "introducesIDs": [
+        "network-effect"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-079",
+      "supportingConceptsIDs": [
+        "platform"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "network-effect"
+      ]
+    },
+    {
+      "day": 83,
+      "id": "business-083",
+      "scriptId": null,
+      "topicId": "economies-of-scale",
+      "primaryTermIds": [
+        "economies-of-scale",
+        "economies-of-scope"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "規模の経済と範囲の経済",
+      "hook": "たくさん作るのと、種類を増やすのは同じ強さ？",
+      "learningObjective": "生産量と事業・製品の共有資源の違いを説明し、万能なコスト低下としない。",
+      "order": 83,
+      "introducesIDs": [
+        "economies-of-scale",
+        "economies-of-scope"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-080",
+      "supportingConceptsIDs": [
+        "fixed-cost",
+        "variable-cost",
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "economies-of-scale",
+        "economies-of-scope"
+      ]
+    },
+    {
+      "day": 84,
+      "id": "business-084",
+      "scriptId": null,
+      "topicId": "swot",
+      "primaryTermIds": [
+        "swot",
+        "three-cs"
+      ],
+      "relatedTermIds": [],
+      "series": "strategy",
+      "title": "SWOTと3Cを、埋めて終わりにしない",
+      "hook": "強みの欄に「技術力」。誰に対して強い？",
+      "learningObjective": "内外・顧客・競合・自社の根拠を分け、次に確かめる戦略仮説を1つ選ぶ。",
+      "order": 84,
+      "introducesIDs": [
+        "swot",
+        "three-cs"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-081",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "swot",
+        "three-cs"
+      ]
+    },
+    {
+      "day": 85,
+      "id": "business-085",
+      "scriptId": null,
+      "topicId": "business-model-canvas",
+      "primaryTermIds": [
+        "business-model-canvas"
+      ],
+      "relatedTermIds": [
+        "customer-value",
+        "profit"
+      ],
+      "series": "build-business",
+      "title": "架空教材事業の「やらないこと」を決める",
+      "hook": "SNS・アプリ・法人研修を、同時に始める？",
+      "learningObjective": "顧客価値・資源・費用・検証結果をつなげ、次の1段階を選ぶ。",
+      "order": 85,
+      "introducesIDs": [
+        "business-model-canvas"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://openstax.org/books/principles-marketing/pages/1-1-marketing-and-the-marketing-process",
+        "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+      ],
+      "originId": "business-084",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "business-model-canvas"
+      ]
+    },
+    {
+      "day": 86,
+      "id": "business-086",
+      "scriptId": null,
+      "topicId": "supply-chain",
+      "primaryTermIds": [
+        "supply-chain",
+        "procurement",
+        "logistics"
+      ],
+      "relatedTermIds": [],
+      "series": "business-model-case",
+      "title": "架空店舗の供給をたどる",
+      "hook": "売れたのに届けられない。その前に何が起きた？",
+      "learningObjective": "調達・製造・物流・販売の関係と、各段階の制約を描く。",
+      "order": 86,
+      "introducesIDs": [
+        "supply-chain",
+        "procurement",
+        "logistics"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-085",
+      "supportingConceptsIDs": [
+        "value-chain"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "supply-chain",
+        "procurement",
+        "logistics"
+      ]
+    },
+    {
+      "day": 87,
+      "id": "business-087",
+      "scriptId": null,
+      "topicId": "sku",
+      "primaryTermIds": [
+        "sku",
+        "moq",
+        "lead-time"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "SKU・MOQ・リードタイムを分ける",
+      "hook": "色を1つ増やすと、在庫はどう増える？",
+      "learningObjective": "在庫管理単位・最低発注数量・所要時間を架空例で区別する。",
+      "order": 87,
+      "introducesIDs": [
+        "sku",
+        "moq",
+        "lead-time"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-086",
+      "supportingConceptsIDs": [
+        "inventory",
+        "procurement",
+        "supply-chain"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "sku",
+        "moq",
+        "lead-time"
+      ]
+    },
+    {
+      "day": 88,
+      "id": "business-088",
+      "scriptId": null,
+      "topicId": "inventory-turnover",
+      "primaryTermIds": [
+        "safety-stock",
+        "reorder-point",
+        "inventory-turnover"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "在庫が多い安心、少ない身軽さ",
+      "hook": "売り切れも余りすぎも避けたい。何を測る？",
+      "learningObjective": "仮想在庫の回転と納期を読み、欠品・保管・需要不確実性のトレードオフを述べる。",
+      "order": 88,
+      "introducesIDs": [
+        "safety-stock",
+        "reorder-point",
+        "inventory-turnover"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-087",
+      "supportingConceptsIDs": [
+        "inventory",
+        "lead-time",
+        "cogs"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "safety-stock",
+        "reorder-point",
+        "inventory-turnover"
+      ]
+    },
+    {
+      "day": 89,
+      "id": "business-089",
+      "scriptId": null,
+      "topicId": "bottleneck",
+      "primaryTermIds": [
+        "throughput",
+        "bottleneck",
+        "capacity"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "いちばん遅い工程を速くすると？",
+      "hook": "全員が忙しいのに、完成品が増えない。",
+      "learningObjective": "工程の処理能力を比べ、全体の制約と部分最適の違いを説明する。",
+      "order": 89,
+      "introducesIDs": [
+        "throughput",
+        "bottleneck",
+        "capacity"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-088",
+      "supportingConceptsIDs": [
+        "lead-time"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "throughput",
+        "bottleneck",
+        "capacity"
+      ]
+    },
+    {
+      "day": 90,
+      "id": "business-090",
+      "scriptId": null,
+      "topicId": "qa",
+      "primaryTermIds": [
+        "sop",
+        "qc",
+        "qa"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "品質を調べること、品質を作り込むこと",
+      "hook": "最後にチェックすれば、品質は守れる？",
+      "learningObjective": "標準手順・検査や管理・仕組みの保証を分け、誤りを防ぐ工程を考える。",
+      "order": 90,
+      "introducesIDs": [
+        "sop",
+        "qc",
+        "qa"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-089",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "sop",
+        "qc",
+        "qa"
+      ]
+    },
+    {
+      "day": 91,
+      "id": "business-091",
+      "scriptId": null,
+      "topicId": "bpo",
+      "primaryTermIds": [
+        "outsourcing",
+        "insourcing",
+        "bpo",
+        "erp",
+        "rpa"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "外注・内製・自動化は、何を選ぶ話？",
+      "hook": "面倒な作業は、全部自動化すればいい？",
+      "learningObjective": "責任・専門性・頻度・費用を考え、業務整理と委託やツール導入を区別する。",
+      "order": 91,
+      "introducesIDs": [
+        "outsourcing",
+        "insourcing",
+        "erp",
+        "rpa"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.ibm.com/think/topics/business-process-outsourcing",
+        "https://www.adp.com/resources/articles-and-insights/articles/w/what-is-bpo"
+      ],
+      "originId": "business-090",
+      "supportingConceptsIDs": [
+        "business-model",
+        "sop"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "outsourcing",
+        "insourcing",
+        "erp",
+        "rpa"
+      ]
+    },
+    {
+      "day": 92,
+      "id": "business-092",
+      "scriptId": null,
+      "topicId": "ceo",
+      "primaryTermIds": [
+        "ceo",
+        "coo",
+        "cfo",
+        "cto",
+        "cpo",
+        "bizdev"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "CEO・COO・CFO・CTOは何を担う？",
+      "hook": "肩書きだけで、その人の仕事はわかる？",
+      "learningObjective": "代表的な責任領域を分け、企業規模や組織で兼務・範囲が異なると説明する。",
+      "order": 92,
+      "introducesIDs": [
+        "ceo",
+        "coo",
+        "cfo",
+        "cto",
+        "cpo"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.salesforce.com/blog/sales/business-development/",
+        "https://www.uschamber.com/co/start/strategy/business-development-explained"
+      ],
+      "originId": "business-091",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "ceo",
+        "coo",
+        "cfo",
+        "cto",
+        "cpo"
+      ]
+    },
+    {
+      "day": 93,
+      "id": "business-093",
+      "scriptId": null,
+      "topicId": "pdm",
+      "primaryTermIds": [
+        "pdm",
+        "pjm",
+        "raci"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "PdMとPjM、何を決める人？",
+      "hook": "何を作るかと、どう完了させるか。誰が持つ？",
+      "learningObjective": "製品価値とプロジェクト遂行の責任を分け、役割は組織で合意すべきと述べる。",
+      "order": 93,
+      "introducesIDs": [
+        "pjm",
+        "raci"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.atlassian.com/agile/product-management/product-manager"
+      ],
+      "originId": "business-092",
+      "supportingConceptsIDs": [
+        "scope",
+        "stakeholder"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "pjm",
+        "raci"
+      ]
+    },
+    {
+      "day": 94,
+      "id": "business-094",
+      "scriptId": null,
+      "topicId": "organization-design",
+      "primaryTermIds": [
+        "organization-design",
+        "delegation",
+        "incentive"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "人を増やす前に、責任を設計する",
+      "hook": "仕事が増えたから採用。それで解決する？",
+      "learningObjective": "判断権・役割・評価の関係を整理し、人数だけではない課題仮説を示す。",
+      "order": 94,
+      "introducesIDs": [
+        "organization-design",
+        "delegation",
+        "incentive"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-093",
+      "supportingConceptsIDs": [
+        "business-model",
+        "stakeholder"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "organization-design",
+        "delegation",
+        "incentive"
+      ]
+    },
+    {
+      "day": 95,
+      "id": "business-095",
+      "scriptId": null,
+      "topicId": "debt-financing",
+      "primaryTermIds": [
+        "debt-financing",
+        "equity-financing",
+        "interest",
+        "bootstrapping"
+      ],
+      "relatedTermIds": [
+        "cash-flow"
+      ],
+      "series": "compare",
+      "title": "借りるお金と、出資してもらうお金",
+      "hook": "100万円調達。返す条件は同じ？",
+      "learningObjective": "返済・持分・経営参加などの違いを分け、架空事業の必要資金と条件を比較する。",
+      "order": 95,
+      "introducesIDs": [
+        "debt-financing",
+        "equity-financing",
+        "interest",
+        "bootstrapping"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-095",
+      "supportingConceptsIDs": [
+        "liabilities",
+        "equity",
+        "cash-flow"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "debt-financing",
+        "equity-financing",
+        "interest",
+        "bootstrapping",
+        "cash-flow"
+      ]
+    },
+    {
+      "day": 96,
+      "id": "business-096",
+      "scriptId": null,
+      "topicId": "vc",
+      "primaryTermIds": [
+        "vc",
+        "cvc",
+        "angel-investor"
+      ],
+      "relatedTermIds": [],
+      "series": "compare",
+      "title": "VC・CVC・エンジェルは同じ投資家？",
+      "hook": "お金を出してくれる相手、何を期待している？",
+      "learningObjective": "投資主体と目的・条件を区別し、成長事業と資金調達手段の適合を考える。",
+      "order": 96,
+      "introducesIDs": [
+        "vc",
+        "cvc",
+        "angel-investor"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-096",
+      "supportingConceptsIDs": [
+        "equity-financing"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "vc",
+        "cvc",
+        "angel-investor"
+      ]
+    },
+    {
+      "day": 97,
+      "id": "business-097",
+      "scriptId": null,
+      "topicId": "runway",
+      "primaryTermIds": [
+        "burn-rate",
+        "runway"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "赤字の額より、あと何か月動けるか",
+      "hook": "預金300万円。半年もつとすぐ言える？",
+      "learningObjective": "仮想の月次純資金流出からランウェイを計算し、変動と一時支出の仮定を示す。",
+      "order": 97,
+      "introducesIDs": [
+        "burn-rate",
+        "runway"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-097",
+      "supportingConceptsIDs": [
+        "cash-flow"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "burn-rate",
+        "runway"
+      ]
+    },
+    {
+      "day": 98,
+      "id": "business-098",
+      "scriptId": null,
+      "topicId": "dilution",
+      "primaryTermIds": [
+        "valuation",
+        "pre-money",
+        "post-money",
+        "dilution",
+        "cap-table"
+      ],
+      "relatedTermIds": [],
+      "series": "numbers",
+      "title": "出資を受けると、持ち分はどう変わる？",
+      "hook": "会社に資金が入るのに、持株比率が下がる？",
+      "learningObjective": "単純化した仮想例で投資前後評価と新株・持分を計算し、特殊条件を除いた例と明示する。",
+      "order": 98,
+      "introducesIDs": [
+        "valuation",
+        "pre-money",
+        "post-money",
+        "dilution",
+        "cap-table"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-098",
+      "supportingConceptsIDs": [
+        "equity-financing"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "valuation",
+        "pre-money",
+        "post-money",
+        "dilution",
+        "cap-table"
+      ]
+    },
+    {
+      "day": 99,
+      "id": "business-099",
+      "scriptId": null,
+      "topicId": "contract",
+      "primaryTermIds": [
+        "contract",
+        "nda",
+        "intellectual-property",
+        "copyright",
+        "trademark",
+        "personal-information",
+        "privacy-policy"
+      ],
+      "relatedTermIds": [],
+      "series": "term",
+      "title": "事業を始めるときの、約束と権利と情報",
+      "hook": "教材を集めてアプリにする前に、何を確かめる？",
+      "learningObjective": "契約・権利・個人情報の確認項目を分け、国や利用形態ごとに公式情報と専門家へ確認する。",
+      "order": 99,
+      "introducesIDs": [
+        "contract",
+        "nda",
+        "intellectual-property",
+        "copyright",
+        "trademark",
+        "personal-information",
+        "privacy-policy"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [],
+      "originId": "business-099",
+      "supportingConceptsIDs": [
+        "business-model"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "contract",
+        "nda",
+        "intellectual-property",
+        "copyright",
+        "trademark",
+        "personal-information",
+        "privacy-policy"
+      ]
+    },
+    {
+      "day": 100,
+      "id": "business-100",
+      "scriptId": null,
+      "topicId": "business-model",
+      "primaryTermIds": [
+        "business-model"
+      ],
+      "relatedTermIds": [
+        "customer-value",
+        "cash-flow",
+        "kpi",
+        "mvp",
+        "contract"
+      ],
+      "series": "build-business",
+      "title": "100本の用語で、次の事業実験を組む",
+      "hook": "言葉を覚えた次に、どんな判断ができる？",
+      "learningObjective": "顧客・価値・対価・費用・測定・リスクをつなげた1枚の検証計画を作る。",
+      "order": 100,
+      "introducesIDs": [
+        "business-model"
+      ],
+      "verificationStatus": "draft_topic_unverified",
+      "publicationReady": false,
+      "examplePolicy": "普通の言葉と身近な具体例から説明。社名・数字・ケースは原則架空と明示。実在例は一次資料を別途確認。",
+      "sourceURLs": [
+        "https://www.strategyzer.com/library/the-vocabulary-of-strategy-innovation-entrepreneurship",
+        "https://openstax.org/books/principles-marketing/pages/1-1-marketing-and-the-marketing-process",
+        "https://theleanstartup.com/principles"
+      ],
+      "originId": "business-100",
+      "supportingConceptsIDs": [
+        "customer-value"
+      ],
+      "prerequisitesIDs": [],
+      "requiredPriorLessons": [],
+      "selfContainedIntro": true,
+      "requiresSourceCheckIDs": [
+        "cash-flow",
+        "kpi",
+        "contract"
+      ]
+    }
+  ],
+  "note": "For routine research planning only. Each episode needs primary-source fact checking and editorial review before entering the business content contract. This list is never used as automatic stock."
+}

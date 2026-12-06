@@ -19,15 +19,16 @@ on:
         type: boolean
         default: false
       sample:
-        description: "検証モードで使うサンプル（lesson = AI 仕事術 / news = AI ニュース 1 本解説 / jev-intro = Jev 説明回 / jev-usecase = Jev 使用例回 / pickup = 新作AIツール）"
+        description: "検証モードで使うサンプル（business = ビジネス教育 / lesson = AI 仕事術 / news = AI ニュース 1 本解説 / jev-intro = Jev 説明回 / jev-usecase = Jev 使用例回 / pickup = 新作AIツール）"
         type: choice
         options:
+          - business
           - lesson
           - news
           - jev-intro
           - jev-usecase
           - pickup
-        default: lesson
+        default: business
       lesson_look:
         description: "検証だけ: lesson の見た目（reel / cards）。本番は data/content-format.json に従う"
         type: choice
@@ -214,12 +215,13 @@ jobs:
           DRY_RUN: ${{ env.VERIFY_RUN }}
           AIVIS_READY: ${{ steps.aivis-wait.outcome }}
           LESSON_LOOK: ${{ env.VERIFY_RUN == '1' && (inputs.lesson_look || 'reel') || '' }}
-          # Production follows data/content-format.json ("lesson" since the owner
+          # Production follows data/content-format.json ("business" since the 2026-12-06 owner decision; formerly "lesson" since the owner
           # decision of 2026-10-22; "news" 2026-10-13..10-22; "jev" 2026-09-23..10-13).
           # Verification renders the chosen sample: a lesson, a news episode, a Jev
           # episode (intro / use case) or the pickup sample against its feed-shaped snapshot.
-          CONTENT_FORMAT: ${{ env.VERIFY_RUN == '1' && (inputs.sample == 'pickup' && 'pickup' || (inputs.sample == 'lesson' || inputs.sample == '') && 'lesson' || inputs.sample == 'news' && 'news' || 'jev') || '' }}
-          JEV_EPISODES_PATH: ${{ env.VERIFY_RUN == '1' && inputs.sample != 'pickup' && ((inputs.sample == 'lesson' || inputs.sample == '') && 'data/samples/ai-lesson-episodes.sample.json' || inputs.sample == 'news' && 'data/samples/ai-news-episodes.sample.json' || format('data/samples/jev-episodes.{0}.sample.json', inputs.sample == 'jev-usecase' && 'usecase' || 'intro')) || '' }}
+          BUSINESS_EPISODES_PATH: ${{ env.VERIFY_RUN == '1' && (inputs.sample == 'business' || inputs.sample == '') && 'data/samples/business-episodes.sample.json' || '' }}
+          CONTENT_FORMAT: ${{ env.VERIFY_RUN == '1' && ((inputs.sample == 'business' || inputs.sample == '') && 'business' || inputs.sample == 'pickup' && 'pickup' || inputs.sample == 'lesson' && 'lesson' || inputs.sample == 'news' && 'news' || 'jev') || '' }}
+          JEV_EPISODES_PATH: ${{ env.VERIFY_RUN == '1' && inputs.sample != 'pickup' && inputs.sample != 'business' && inputs.sample != '' && ((inputs.sample == 'lesson' || inputs.sample == '') && 'data/samples/ai-lesson-episodes.sample.json' || inputs.sample == 'news' && 'data/samples/ai-news-episodes.sample.json' || format('data/samples/jev-episodes.{0}.sample.json', inputs.sample == 'jev-usecase' && 'usecase' || 'intro')) || '' }}
           ENRICHED_PATH: ${{ env.VERIFY_RUN == '1' && 'data/samples/enriched-ai-tools.pickup.sample.json' || '' }}
           PH_SNAPSHOT_PATH: ${{ env.VERIFY_RUN == '1' && 'data/samples/product-hunt-daily.pickup.sample.json' || '' }}
           ALLOW_STALE_DATE: ${{ env.VERIFY_RUN }}
@@ -316,6 +318,7 @@ jobs:
             output/trending-data.json
             output/render.json
             output/reel-props.json
+            output/business-props.json
             output/audio-durations.json
             output/subtitles.json
             output/skip.json
