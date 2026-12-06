@@ -69,6 +69,7 @@ export function resolveRecordDate({ argv = process.argv, env = process.env, now 
 
 /** History entry for a posted day. Either platform result is enough. */
 export function buildPostEntry({ date, uploadResult, igResult, trendingData, captions, audioDurations, enriched, render = null }) {
+  render = render ?? trendingData?.render ?? null;
   const tools = trendingData?.tools || [];
   // Genre trial #2 (Jev): the cards are slides, not tools. `tools` still holds
   // them (the card count drives the cover frame); the entry records the

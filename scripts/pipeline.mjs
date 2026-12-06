@@ -20,7 +20,7 @@ import { loadHistory } from "./history.mjs";
 import { mayCharacterOn, readLessonLook } from "./jev.mjs";
 import { reelScenes, voiceScenes, reelSeconds, reelCoverOffsetMs, REEL_RATES, REEL_FPS, REEL_COMPOSITION_ID } from "./reel.mjs";
 import { renderWithFallback } from "./render-fallback.mjs";
-import { voiceBusiness, BUSINESS_FPS } from "./business-audio.mjs";
+import { voiceBusinessProgram, businessCoverCue, BUSINESS_FPS } from "./business-audio.mjs";
 import { requireMorioki, VOICE_BUDGET_MS } from "./morioki-voice.mjs";
 import {
   ENDING_EXTRA_FRAMES,
@@ -141,7 +141,15 @@ async function main() {
   if (!result) result = renderCards(dateStr);
   const { outputFile, seconds } = result;
   // record-upload.mjs keeps the look, length and Reels cover point with the day.
-  writeFileSync(join(outputDir, "render.json"), JSON.stringify({ look: result.look, seconds: +seconds.toFixed(2), coverOffsetMs: result.coverOffsetMs }));
+  const render = { look: result.look, seconds: +seconds.toFixed(2), coverOffsetMs: result.coverOffsetMs };
+  writeFileSync(join(outputDir, "render.json"), JSON.stringify(render));
+  if (data.meta.mode === "business") {
+    // Receipts already archive trending-data.json. Keep the measured full
+    // program length and effective cover cue with it, even if the history push
+    // or the separate render.json never reaches a recovery checkout.
+    data.render = render;
+    writeFileSync(join(outputDir, "trending-data.json"), JSON.stringify(data, null, 2));
+  }
 
   // Step 5: Post to SNS
   if (snsEnabled) {
@@ -255,7 +263,7 @@ async function renderBusiness(data, dateStr) {
   const rawFile = `output/business-${dateStr}.raw.mp4`;
   const coverFile = `output/aitools-${dateStr}-cover.jpg`;
   for (const path of [propsPath, join(rootDir, outputFile), join(rootDir, rawFile), join(rootDir, coverFile)]) rmSync(path, { force: true });
-  const props = await voiceBusiness(data.episode, { root: rootDir });
+  const props = await voiceBusinessProgram(data.episode, { root: rootDir, programSpec: data.programSpec ?? null });
   writeFileSync(propsPath, JSON.stringify(props));
   writeFileSync(join(outputDir, "audio-durations.json"), JSON.stringify(Object.fromEntries(props.scenes.map((s) => [s.id, s.durationSeconds]))));
   writeFileSync(join(outputDir, "subtitles.json"), JSON.stringify(Object.fromEntries(props.scenes.map((s) => [s.id, s.words]))));
@@ -266,10 +274,10 @@ async function renderBusiness(data, dateStr) {
     rmSync(join(rootDir, outputFile), { force: true });
     throw new Error(`business video is ${seconds} s; no publication above 59 seconds`);
   }
-  const frame = Math.min(45, props.scenes[0].frames - 1);
+  const { frame, offsetMs } = businessCoverCue(props);
   await runGroup(`npx remotion still BusinessEducation "${coverFile}" --frame=${frame} --props="${propsPath}"`, REEL_STILL_KILL_MS);
   console.log(`business: measured mp4 ${seconds.toFixed(3)} s, same video for YouTube and Instagram`);
-  return { look: "business", outputFile, seconds, coverOffsetMs: Math.round(frame / BUSINESS_FPS * 1000) };
+  return { look: "business", outputFile, seconds, coverOffsetMs: offsetMs };
 }
 
 /**

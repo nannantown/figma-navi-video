@@ -1,9 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join } from "node:path";
 import { receiptStore, receiptName, publishOnce, restoreResults, assertKnownOrUnattempted, withReceipts, sourceDate, clearLocalResults } from "./posting-receipts.mjs";
+import { buildPostEntry } from "./record-upload.mjs";
 
 const DATE = "2026-12-02";
 function fixture(t) {
@@ -177,4 +178,62 @@ test("source dates are explicit; stale local result files are cleared before gua
   assert.throws(() => readFileSync(join(f.root, "output/upload-result.json")), /ENOENT/);
   restoreResults(f.root, { instagram: { status: "succeeded", result: { mediaId: "today" } } });
   assert.equal(JSON.parse(readFileSync(join(f.root, "output/instagram-result.json"))).mediaId, "today");
+});
+
+test("receipt recovery replaces rerender offset zero with the original measured cover and duration", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  const original = { meta: { mode: "business", headline: "Original lesson" }, business: { references: [] }, episode: { learningObjective: "Original objective" }, render: { look: "business", seconds: 56.77, coverOffsetMs: 3500 } };
+  writeFileSync(join(output, "render.json"), JSON.stringify({ look: "business", seconds: 57.2, coverOffsetMs: 0 }));
+  writeFileSync(join(output, "trending-data.json"), JSON.stringify({ ...original, render: { look: "business", seconds: 57.2, coverOffsetMs: 0 } }));
+  restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "original-video" }, context: { "trending-data.json": original } } });
+  const render = JSON.parse(readFileSync(join(output, "render.json"), "utf8"));
+  assert.deepEqual(render, original.render);
+  const entry = buildPostEntry({ date: DATE, uploadResult: { videoId: "original-video" }, trendingData: JSON.parse(readFileSync(join(output, "trending-data.json"), "utf8")), render });
+  assert.equal(entry.coverOffsetMs, 3500); assert.equal(entry.durationSeconds, 57);
+});
+
+test("legacy body-only archive discards the new render and uses only its original audio context", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  writeFileSync(join(output, "render.json"), JSON.stringify({ look: "business", seconds: 58, coverOffsetMs: 0 }));
+  writeFileSync(join(output, "audio-durations.json"), JSON.stringify({ hook: 50 }));
+  restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "legacy-video" }, context: { "trending-data.json": { meta: { mode: "legacy" } }, "audio-durations.json": { hook: 4.8 } } } });
+  assert.equal(existsSync(join(output, "render.json")), false);
+  const entry = buildPostEntry({ date: DATE, uploadResult: { videoId: "legacy-video" }, trendingData: JSON.parse(readFileSync(join(output, "trending-data.json"))), audioDurations: JSON.parse(readFileSync(join(output, "audio-durations.json"))) });
+  assert.equal(entry.durationSeconds, 5); assert.equal(entry.coverOffsetMs, null);
+});
+
+test("fresh publication preserves its current render and body context", async (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  const render = { look: "cards", seconds: 50, coverOffsetMs: 1500 };
+  const data = { lesson: { id: "fresh" } };
+  writeFileSync(join(output, "render.json"), JSON.stringify(render));
+  writeFileSync(join(output, "trending-data.json"), JSON.stringify(data));
+  await publishOnce({ ...options(f, "youtube"), publish: async () => ({ videoId: "fresh-video" }) });
+  assert.deepEqual(JSON.parse(readFileSync(join(output, "render.json"))), render);
+  assert.deepEqual(JSON.parse(readFileSync(join(output, "trending-data.json"))), data);
+});
+
+test("malformed stored render summaries fail before restoring an ID or replacing local context", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  for (const render of [null, [], { look: "unknown", seconds: 50, coverOffsetMs: 3500 }, { look: "business", seconds: 60, coverOffsetMs: 3500 }, { look: "business", seconds: 50, coverOffsetMs: -1 }, { look: "business", seconds: 2, coverOffsetMs: 3500 }]) {
+    assert.throws(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "must-not-restore" }, context: { "trending-data.json": { render } } } }), /Invalid archived render summary/);
+    assert.equal(existsSync(join(output, "upload-result.json")), false);
+  }
+});
+
+test("an archive without source context cannot borrow a new program's embedded render", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  writeFileSync(join(output, "trending-data.json"), JSON.stringify({ render: { look: "business", seconds: 57, coverOffsetMs: 0 } }));
+  assert.throws(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "unknown-context" } } }), /no original render context/);
+  assert.equal(existsSync(join(output, "upload-result.json")), false);
+});
+
+test("successful receipt contexts with conflicting cover cues fail before any restore", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  const context = (ms, seconds = 56.77) => ({ "trending-data.json": { render: { look: "business", seconds, coverOffsetMs: ms } } });
+  assert.throws(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "yt" }, context: context(3500) }, instagram: { status: "succeeded", result: { mediaId: "ig" }, context: context(0) } }), /Conflicting archived cover cues/);
+  assert.equal(existsSync(join(output, "upload-result.json")), false);
+  assert.equal(existsSync(join(output, "instagram-result.json")), false);
+  // Duration rounding is not an identity change when both saved cues agree.
+  assert.doesNotThrow(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "yt" }, context: context(3500, 56.77) }, instagram: { status: "succeeded", result: { mediaId: "ig" }, context: context(3500, 56.78) } }));
 });

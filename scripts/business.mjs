@@ -4,6 +4,7 @@ import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { dirname, isAbsolute, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { todayJst } from "./enriched-schema.mjs";
+import { BUSINESS_PROGRAM } from "./business-program.mjs";
 
 export const BUSINESS_GENRE = "business-education";
 export const BUSINESS_TRIAL = 6;
@@ -33,6 +34,12 @@ export function businessNarrationHash(episode) {
   const narration = (Array.isArray(episode?.scenes) ? episode.scenes : []).map((s) => s?.narration ?? "").join("").normalize("NFKC").replace(/[\s、。・,.!?！？]/gu, "");
   return createHash("sha256").update(narration).digest("hex");
 }
+
+/** SHA-256 of the exact canonical JSON spec; visual version is part of it. */
+export function businessPresentation(spec = BUSINESS_PROGRAM) {
+  return { version: spec.version, hash: createHash("sha256").update(JSON.stringify(spec)).digest("hex") };
+}
+const presentationKey = (value) => value ? `${value.version}:${value.hash}` : "legacy-business-no-program";
 
 export function validateBusinessEpisode(ep, { today = todayJst(), requireDate = true } = {}) {
   const errors = [];
@@ -64,6 +71,7 @@ export function validateBusinessEpisode(ep, { today = todayJst(), requireDate = 
   }
   const narration = scenes.map((s) => s?.narration ?? "").join("\n");
   need(Array.from(narration).length <= 780, "narration too long; split the topic before rendering");
+  need(!narration.includes(BUSINESS_PROGRAM.outro.narration), "shared channel closing belongs in the program, never in the lesson script");
   need(!/(?:必ず|絶対に)(?:儲か|成功|稼げ)|元本保証/u.test(narration), "unsupported guaranteed financial outcomes are forbidden");
   const shown = scenes.flatMap((s) => Array.isArray(s?.onScreen) ? s.onScreen : []).join("\n");
   for (const n of Array.isArray(ep.englishNames) ? ep.englishNames : []) need(scenes.some((s) => businessNameShown(s, n)), `full English name must appear together on one scene: ${n?.text}`);
@@ -123,7 +131,9 @@ export function selectBusinessEpisode(file, stock, history, { today = todayJst()
     if (!same) throw new Error("today's posted business content changed or is unavailable; use the archived Instagram retry");
     const errors = validateBusinessEpisode(same, { today });
     if (errors.length) throw new Error(errors.join("\n"));
-    return { episode: same, fallback: posted.business.fallback };
+    const presentation = posted.business.presentation;
+    if (presentation && presentationKey(presentation) !== presentationKey(businessPresentation())) throw new Error("today's business presentation changed; recover the archived original video and captions");
+    return { episode: same, fallback: posted.business.fallback, programSpec: presentation ? BUSINESS_PROGRAM : null };
   }
   if (verification) {
     const episode = (file?.episodes?.at(-1) ?? stock?.episodes?.[0]);
@@ -153,8 +163,14 @@ export function selectBusinessEpisode(file, stock, history, { today = todayJst()
   return { episode: dated, fallback: true };
 }
 
-export function toBusinessVideoData(episode, { fallback = false } = {}) {
-  return { meta: { mode: "business", genre: BUSINESS_GENRE, trial: BUSINESS_TRIAL, date: episode.date, headline: episode.title, sourceLabel: "確認済みの一次資料", titleTag: "ビジネス基礎" }, tools: [], business: { id: episode.id, topicKey: episode.topic_key, primaryTermIds: episode.primaryTermIds, classificationAxis: episode.classificationAxis, references: episode.references, fingerprint: businessFingerprint(episode), narrationHash: businessNarrationHash(episode), fallback }, episode };
+export function toBusinessVideoData(episode, { fallback = false, programSpec = BUSINESS_PROGRAM } = {}) {
+  return {
+    meta: { mode: "business", genre: BUSINESS_GENRE, trial: BUSINESS_TRIAL, date: episode.date, headline: episode.title, sourceLabel: "確認済みの一次資料", titleTag: "ビジネス基礎" },
+    tools: [],
+    business: { id: episode.id, topicKey: episode.topic_key, primaryTermIds: episode.primaryTermIds, classificationAxis: episode.classificationAxis, references: episode.references, fingerprint: businessFingerprint(episode), narrationHash: businessNarrationHash(episode), fallback, ...(programSpec ? { presentation: businessPresentation(programSpec) } : {}) },
+    episode,
+    ...(programSpec ? { programSpec: structuredClone(programSpec) } : {}),
+  };
 }
 
 /** Both platforms on one day must keep the identity of the first live post. */
@@ -165,13 +181,26 @@ export function assertBusinessPostIdentity(data, { history, receipts = {}, date 
   if (!Array.isArray(history?.videos)) throw new Error("live business publication history is unavailable; do not publish from a stale or missing record");
   const fingerprint = data?.business?.fingerprint;
   if (data?.meta?.mode !== "business" || data.meta.genre !== BUSINESS_GENRE || data.meta.date !== date || data.episode?.date !== date || !fingerprint || fingerprint !== businessFingerprint(data.episode) || data.business.id !== data.episode.id || data.business.topicKey !== data.episode.topic_key || data.business.narrationHash !== businessNarrationHash(data.episode)) throw new Error("business publication identity is invalid; use the archived retry");
+  const presentation = data.programSpec ? businessPresentation(data.programSpec) : null;
+  if (presentationKey(data.business.presentation) !== presentationKey(presentation)) throw new Error("business presentation hash does not match its shared copy and visual version");
   for (const prior of history.videos) {
     if (prior.date >= date || prior.genre !== BUSINESS_GENRE || !(prior.videoId || prior.instagram?.mediaId)) continue;
     if (!prior.business?.id || !prior.business.topicKey || !prior.business.narrationHash) throw new Error("a prior business publication has unknown content identity; reconcile its record first");
     if (prior.business.id === data.episode.id || prior.business.topicKey === data.episode.topic_key || prior.business.narrationHash === businessNarrationHash(data.episode)) throw new Error(`business content already aired on ${prior.date}; live history overrides the stale checkout`);
   }
   if (existing && (existing.genre !== BUSINESS_GENRE || existing.business?.fingerprint !== fingerprint)) throw new Error("different content already aired today; never pair a new business video with the other platform's old lesson");
+  if (existing && presentationKey(existing.business?.presentation) !== presentationKey(presentation)) throw new Error("different business presentation already aired today; use the original archived video");
   if (contexts.some((c) => c?.meta?.mode !== "business" || c.business?.fingerprint !== fingerprint)) throw new Error("saved publication receipt belongs to different or unknown content; use the archived retry");
+  if (contexts.some((c) => presentationKey(c.business?.presentation) !== presentationKey(presentation))) throw new Error("saved receipt has another business presentation; preserve the archived original");
+  // A known YouTube post skips both uploads and must still restore its original
+  // context. Only an Instagram-only success can add a newly rendered YouTube.
+  const addsYouTube = !(existing?.videoId || receipts.youtube?.result?.videoId) && Boolean(existing?.instagram?.mediaId || receipts.instagram?.result?.mediaId);
+  if (addsYouTube) {
+    const cue = data.render?.coverOffsetMs;
+    const differs = (saved) => Number.isInteger(cue) && Number.isInteger(saved) && cue !== saved;
+    if (existing && differs(existing.coverOffsetMs)) throw new Error("business cover cue differs from the saved publication; use its original archived video");
+    if (contexts.some((c) => differs(c?.render?.coverOffsetMs))) throw new Error("business cover cue differs from the saved receipt; use its original archived video");
+  }
 }
 
 export function buildBusinessCaptions(data, { today = todayJst() } = {}) {

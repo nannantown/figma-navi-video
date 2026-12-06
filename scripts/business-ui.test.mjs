@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { businessFrames, businessCaptionPages, businessCaptionAt, businessTextWidth, businessContainment, defaultBusinessProps } from "../src/business-data.ts";
+import { businessFrames, businessVideoFrames, businessCaptionPages, businessCaptionAt, businessTextWidth, businessContainment, defaultBusinessProps } from "../src/business-data.ts";
+import { BUSINESS_PROGRAM } from "../src/business-program.mjs";
 
 test("reviewed Studio example has a complete bounded timeline without requiring missing narration files", () => {
   assert.equal(businessFrames(defaultBusinessProps.scenes), 1530);
@@ -20,6 +21,19 @@ test("overlap, missing timing, truncated speech and an overlong encoded-video bu
   assert.throws(() => businessFrames([{ ...scene, frames: NaN }]));
   assert.throws(() => businessFrames([{ ...scene, frames: 1768 }]));
   assert.throws(() => businessFrames([scene, { ...scene, from: 90 }]));
+});
+
+test("shared intro and complete measured closing count toward the same encoded budget", () => {
+  const program = { ...BUSINESS_PROGRAM, hash: "measured-fixture", outro: { ...BUSINESS_PROGRAM.outro, frames: 197, durationSeconds: 6.0865, audioPath: null, words: [] } };
+  const measured = { ...defaultBusinessProps, scenes: [{ ...defaultBusinessProps.scenes[0], frames: 155, durationSeconds: 5.041667 }], program };
+  assert.equal(businessVideoFrames(defaultBusinessProps), 1530);
+  assert.equal(businessVideoFrames(measured), 412);
+  assert.equal(measured.program.intro.frames, 60);
+  const invalid = structuredClone(measured);
+  invalid.program.outro.frames = 180;
+  assert.throws(() => businessVideoFrames(invalid), /timing/);
+  const overlong = { ...defaultBusinessProps, program };
+  assert.throws(() => businessVideoFrames(overlong), /budget/);
 });
 
 test("long narration is paged with every character retained, including a long English formal name", () => {

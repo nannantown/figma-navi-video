@@ -1,4 +1,5 @@
 import React from "react";
+import { BusinessLessonDesign } from "./BusinessLessonDesign";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import {
   BUSINESS_FPS, BUSINESS_SAFE, businessFrames, businessCaptionAt, businessCaptionPages,
@@ -182,7 +183,7 @@ const BusinessFrame: React.FC<{ episode: BusinessEducationProps["episode"]; scen
   </AbsoluteFill>;
 };
 
-export const BusinessEducation: React.FC<BusinessEducationProps> = ({ episode, scenes }) => {
+const LegacyBusinessEducation: React.FC<BusinessEducationProps> = ({ episode, scenes }) => {
   businessFrames(scenes);
   if (episode.scenes.length !== scenes.length || new Set(episode.scenes.map((s) => s.id)).size !== scenes.length) throw new Error("Business script and measured scene IDs do not match");
   return <AbsoluteFill>{scenes.map((timed, index) => {
@@ -195,3 +196,8 @@ export const BusinessEducation: React.FC<BusinessEducationProps> = ({ episode, s
     </Sequence>;
   })}</AbsoluteFill>;
 };
+
+// Old archived props retain their original presentation; new shared program copy
+// belongs to the saved render, not to a retry that only fills a missing platform.
+export const BusinessEducation: React.FC<BusinessEducationProps> = (props) =>
+  props.program ? <BusinessLessonDesign {...props} /> : <LegacyBusinessEducation {...props} />;
