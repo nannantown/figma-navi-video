@@ -19,7 +19,7 @@ const program = () => ({ ...businessPresentation(), intro: clone(BUSINESS_PROGRA
 const history = (data) => ({ videos: [{ date: today, genre: "business-education", videoId: "known-video", coverOffsetMs: data.programSpec ? 3500 : 1500, business: data.business }] });
 
 test("one canonical presentation has a silent two-second opener and a versioned full closing", () => {
-  assert.equal(BUSINESS_PROGRAM_VERSION, "business-program-v1-word-focus");
+  assert.equal(BUSINESS_PROGRAM_VERSION, "business-program-v2-speech-paced");
   assert.equal(BUSINESS_PROGRAM.intro.frames, 60);
   assert.deepEqual(BUSINESS_PROGRAM.intro.lines, ["英語と図で学ぶ", "ビジネスの基礎"]);
   assert.equal(Object.hasOwn(BUSINESS_PROGRAM.intro, "narration"), false);
@@ -30,6 +30,26 @@ test("one canonical presentation has a silent two-second opener and a versioned 
   assert.match(businessPresentation().hash, /^[a-f0-9]{64}$/);
   const changed = clone(BUSINESS_PROGRAM); changed.outro.narration += "次も。";
   assert.notEqual(businessPresentation(changed).hash, businessPresentation().hash);
+  const otherTiming = clone(BUSINESS_PROGRAM); otherTiming.bodyTiming.tailSeconds = 0.2;
+  assert.notEqual(businessPresentation(otherTiming).hash, businessPresentation().hash);
+});
+
+test("new lesson panels finish with their full audio instead of a silent seven-second hold", async () => {
+  const root = mkdtempSync(join(tmpdir(), "program-paced-"));
+  const ep = episode();
+  const synthesize = async (text) => ({ audio: Buffer.from("mock-mp3"), words: [{ text, offset: 0, duration: 0.5 }] });
+  const measure = (path) => path.includes("business-program") ? 6 : path.endsWith("english.mp3") ? 2.9 : 1;
+  try {
+    const out = await voiceBusinessProgram(ep, { root, synthesize, measure });
+    for (const scene of out.scenes) {
+      assert.ok(scene.frames / 30 >= scene.durationSeconds, "never cut a spoken ending");
+      assert.ok(scene.frames / 30 - scene.durationSeconds <= 0.12 + 1 / 30, "no fixed reading-only silence");
+    }
+    assert.equal(out.scenes.find((s) => s.id === "english").frames, 91);
+    const legacy = await voiceBusinessProgram(ep, { root, synthesize, measure, programSpec: null });
+    assert.equal(legacy.scenes.find((s) => s.id === "english").frames, 210);
+    assert.ok(legacy.scenes.every((s) => s.frames >= 90));
+  } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
 test("program timing never truncates the measured narration or changes the 60-frame opener", () => {

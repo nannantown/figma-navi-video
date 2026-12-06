@@ -14,8 +14,9 @@ export const BUSINESS_RATES = ["+15%", "+25%", "+35%"];
 export const businessFrames = (scenes) => scenes.reduce((n, s) => n + s.frames, 0);
 const probe = (path) => Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], { encoding: "utf8", timeout: 10_000 }));
 
-export async function voiceBusiness(episode, { root, synthesize, measure = probe, deadline = Date.now() + VOICE_BUDGET_MS, rates = BUSINESS_RATES, maxFrames = BUSINESS_MAX_FRAMES } = {}) {
+export async function voiceBusiness(episode, { root, synthesize, measure = probe, deadline = Date.now() + VOICE_BUDGET_MS, rates = BUSINESS_RATES, maxFrames = BUSINESS_MAX_FRAMES, timing = null } = {}) {
   if (!Number.isInteger(maxFrames) || maxFrames < 1 || maxFrames > BUSINESS_MAX_FRAMES) throw new Error("Finite business narration frame budget required");
+  if (timing != null && (timing.mode !== "speech" || !Number.isFinite(timing.tailSeconds) || timing.tailSeconds < 0 || timing.tailSeconds > 0.5)) throw new Error("Invalid business speech timing");
   const dir = join(root, "public/audio/business");
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -37,9 +38,10 @@ export async function voiceBusiness(episode, { root, synthesize, measure = probe
         if (!(Number.isFinite(durationSeconds) && durationSeconds > 0 && durationSeconds < 59)) throw new Error(`invalid measured audio duration for ${scene.id}`);
         const subtitles = speech.restoreWords(words).map((w) => ({ text: w.text, start: w.offset, end: w.offset + w.duration }));
         if (!subtitles.length || subtitles.some((w) => !w.text || !Number.isFinite(w.start) || !Number.isFinite(w.end) || w.start < 0 || w.end <= w.start || w.end > durationSeconds + 0.2)) throw new Error(`invalid subtitle timings for ${scene.id}`);
-        // Formal names get a dedicated reading interval, not an arbitrary fast flash.
-        const namePanel = episode.englishNames.some((n) => businessNameShown(scene, n));
-        const frames = Math.max(namePanel ? 210 : 90, Math.ceil((durationSeconds + 0.12) * BUSINESS_FPS));
+        // New lessons advance with the complete audio instead of waiting on a
+        // fixed reading panel. Missing timing preserves legacy archive behavior.
+        const minimum = timing ? 1 : episode.englishNames.some((n) => businessNameShown(scene, n)) ? 210 : 90;
+        const frames = Math.max(minimum, Math.ceil((durationSeconds + (timing?.tailSeconds ?? 0.12)) * BUSINESS_FPS));
         scenes.push({ id: scene.id, from, frames, durationSeconds, audioPath, words: subtitles });
         from += frames;
       }
@@ -78,7 +80,7 @@ export async function voiceBusinessProgram(episode, { root, programSpec = BUSINE
       outro: { narration: programSpec.outro.narration, lines: [...programSpec.outro.lines], actions: [...programSpec.outro.actions], frames: Math.max(90, Math.ceil((durationSeconds + programSpec.outro.tailSeconds) * BUSINESS_FPS)), durationSeconds, audioPath, words: subtitles },
     };
     const extra = programExtraFrames(program);
-    const body = await voiceBusiness(episode, { root, synthesize, measure, deadline, rates, maxFrames: BUSINESS_MAX_FRAMES - extra });
+    const body = await voiceBusiness(episode, { root, synthesize, measure, deadline, rates, maxFrames: BUSINESS_MAX_FRAMES - extra, timing: programSpec.bodyTiming });
     const durationInFrames = body.durationInFrames + extra;
     console.log(`morioki program: silent intro ${program.intro.frames}f + body ${body.durationInFrames}f + closing ${program.outro.frames}f = ${(durationInFrames / BUSINESS_FPS).toFixed(2)} s`);
     return { ...body, program, durationInFrames };

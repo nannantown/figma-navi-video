@@ -1,8 +1,9 @@
 /** One copy source for the Node narration pipeline and the React presentation. */
-export const BUSINESS_PROGRAM_VERSION = "business-program-v1-word-focus";
+export const BUSINESS_PROGRAM_VERSION = "business-program-v2-speech-paced";
 export const BUSINESS_INTRO_FRAMES = 60;
 export const BUSINESS_PROGRAM = Object.freeze({
   version: BUSINESS_PROGRAM_VERSION,
+  bodyTiming: Object.freeze({ mode: "speech", tailSeconds: 0.12 }),
   intro: Object.freeze({
     lines: Object.freeze(["英語と図で学ぶ", "ビジネスの基礎"]),
     frames: BUSINESS_INTRO_FRAMES,
