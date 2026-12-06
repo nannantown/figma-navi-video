@@ -132,17 +132,50 @@ export function receiptStore(rootDir, date, { env = process.env, exec = execFile
 export function clearLocalResults(rootDir) {
   for (const file of ["upload-result.json", "instagram-result.json"]) rmSync(join(rootDir, "output", file), { force: true });
 }
-export function restoreResults(rootDir, state) {
+function writeLocalResult(rootDir, platform, result) {
   mkdirSync(join(rootDir, "output"), { recursive: true });
-  for (const platform of PLATFORMS) {
-    if (state[platform]?.status === "succeeded") {
-      for (const [name, value] of Object.entries(state[platform].context || {})) {
-        if (!["trending-data.json", "captions.json", "audio-durations.json"].includes(name)) throw new Error("Invalid publication context file");
-        writeFileSync(join(rootDir, "output", name), JSON.stringify(value, null, 2));
+  writeFileSync(join(rootDir, "output", platform === "youtube" ? "upload-result.json" : "instagram-result.json"), JSON.stringify(result, null, 2));
+}
+function archivedRender(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value) || !["business", "reel", "cards"].includes(value.look) || !Number.isFinite(value.seconds) || value.seconds <= 0 || value.seconds > (value.look === "cards" ? 59.5 : 59) || !Number.isInteger(value.coverOffsetMs) || value.coverOffsetMs < 0 || value.coverOffsetMs >= value.seconds * 1000) {
+    throw new Error("Invalid archived render summary; recover the original publication metadata");
+  }
+  return { look: value.look, seconds: value.seconds, coverOffsetMs: value.coverOffsetMs };
+}
+export function restoreResults(rootDir, state) {
+  const known = PLATFORMS.filter((p) => state[p]?.status === "succeeded");
+  if (!known.length) return;
+  const files = ["trending-data.json", "captions.json", "audio-durations.json"];
+  let data, hasData = false;
+  // Validate the complete archived context before replacing any local files.
+  for (const platform of known) {
+    const context = state[platform].context;
+    if (context != null && (typeof context !== "object" || Array.isArray(context))) throw new Error("Invalid publication context");
+    for (const [name, value] of Object.entries(context || {})) {
+      if (!files.includes(name)) throw new Error("Invalid publication context file");
+      if (name === "trending-data.json") {
+        if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Invalid archived publication data");
+        if (Object.hasOwn(value, "render")) archivedRender(value.render);
+        data = value; hasData = true;
       }
-      writeFileSync(join(rootDir, "output", platform === "youtube" ? "upload-result.json" : "instagram-result.json"), JSON.stringify(state[platform].result, null, 2));
     }
   }
+  const output = join(rootDir, "output");
+  if (!hasData) {
+    let current;
+    try { current = JSON.parse(readFileSync(join(output, "trending-data.json"), "utf8")); }
+    catch (error) { if (error.code !== "ENOENT") throw error; }
+    if (current && Object.hasOwn(current, "render")) throw new Error("Archived publication has no original render context; do not reuse the newly rendered metadata");
+  }
+  mkdirSync(output, { recursive: true });
+  // Missing legacy metadata means unknown, never the new daily render. Fresh
+  // publication writes only its ID through writeLocalResult below.
+  for (const name of [...files, "render.json"]) rmSync(join(output, name), { force: true });
+  for (const platform of known) {
+    for (const [name, value] of Object.entries(state[platform].context || {})) writeFileSync(join(output, name), JSON.stringify(value, null, 2));
+    writeLocalResult(rootDir, platform, state[platform].result);
+  }
+  if (hasData && Object.hasOwn(data, "render")) writeFileSync(join(output, "render.json"), JSON.stringify(archivedRender(data.render), null, 2));
 }
 export function assertKnownOrUnattempted(state, date, posted = {}) {
   const unknown = PLATFORMS.filter((platform) => state[platform]?.status === "unknown" && !posted[platform]);
@@ -175,7 +208,7 @@ export async function publishOnce({ rootDir, date, platform, publish, store = re
   }
   const receipt = validateReceipt({ schemaVersion: 1, date, platform, kind: "result", result }, date, platform, "result");
   let localError;
-  try { restoreResults(rootDir, { [platform]: { status: "succeeded", result: receipt.result } }); }
+  try { writeLocalResult(rootDir, platform, receipt.result); }
   catch (error) { localError = error; }
   store.finish(platform, receipt.result); // Still persist remotely if the local file failed.
   if (localError) throw localError;
