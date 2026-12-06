@@ -27,7 +27,7 @@ npm run typecheck
 
 ## 映像と声
 
-`BusinessEducation` compositionが専用の図解を描く。声はmoriokiノーマル固定、旧声へのfallbackはしない。4分の共通音声予算内で1.15→1.25→1.35倍を試し、実音声のffprobe計測からsceneを組む。正式名の場面は少なくとも7秒、各sceneは少なくとも3秒を確保する。
+`BusinessEducation` compositionが専用の図解を描く。声はmoriokiノーマル固定、旧声へのfallbackはしない。4分の共通音声予算内で1.15→1.25→1.35倍を試し、実音声のffprobe計測からsceneを組む。2026-12-06のオーナー訂正で、正式名7秒・各場面3秒という固定の待ち時間を廃止。新しい番組は音声ファイルの実尺＋0.12秒（フレーム切り上げで最大約0.153秒）の追加余白だけで次へ進む。単語の意味は次の場面でも再掲し、読むためだけの無音画面を挟まない。音声内部の自然な余韻は切らず、声を速めて間を詰める方法も使わない。
 
 compositionは1767frames/30fps（58.9秒）以内。AAC末尾の余裕を取り、完成MP4もffprobeで **59秒以内** を必須にする。声・字幕・尺・描画が成立しなければ投稿前に停止し、旧AI仕事術の動画へ置き換えない。新programのカバーは本編の問いが読める位置（2秒openingの60frames＋本編45frames＝全体frame105 / 3,500ms）。still、IG thumb_offset、YTカバー、履歴に同じcueを使う。明示したoperator offsetは0も含め尊重し、動画内の値か検査する。legacyは従来frame45 / 1,500msのまま。
 
@@ -44,6 +44,8 @@ compositionは1767frames/30fps（58.9秒）以内。AAC末尾の余裕を取り�
 - ローカル参考測定（Engine 1.1.0-dev）：締め音声6.0865秒、末尾余白込み197frames。BPO本文の1.15倍の旧測定1526framesでは全体59.433秒なので上限超え。本文1.25倍の実測1444framesなら全体1701frames＝56.700秒。これはproduction cpu-1.3.0の確認を代替しない。毎回の計測・MP4 59秒検査は引き続き必須。
 
 `business.presentation` にvisual versionと共通specのSHA-256（`JSON.stringify(spec)`）を保存する。同じ日の既知post/receiptと案内文やvisual versionが違えば、新しい動画を片側の媒体へ追加しない。`program`のないlegacy archiveは旧composition・旧尺・旧cueを保つ。旧captionを復元する際に新programを後付けしない。変更前のpresentationを復元できない場合は、新案内を推測せず元のarchiveを使う。
+
+音声に合わせる版は `business-program-v2-speech-paced`。`bodyTiming` もhashに含むため、従来版と同じ日の別媒体へ混ぜない。保存済みの旧動画・旧propsはその実測timelineをそのまま使い、回復時に新しい尺を後付けしない。programなしの旧描画を作る時だけ、従来の7秒・3秒の計算を維持する。
 
 
 ## 毎朝と回復
