@@ -192,6 +192,15 @@ export function assertBusinessPostIdentity(data, { history, receipts = {}, date 
   if (existing && presentationKey(existing.business?.presentation) !== presentationKey(presentation)) throw new Error("different business presentation already aired today; use the original archived video");
   if (contexts.some((c) => c?.meta?.mode !== "business" || c.business?.fingerprint !== fingerprint)) throw new Error("saved publication receipt belongs to different or unknown content; use the archived retry");
   if (contexts.some((c) => presentationKey(c.business?.presentation) !== presentationKey(presentation))) throw new Error("saved receipt has another business presentation; preserve the archived original");
+  // A known YouTube post skips both uploads and must still restore its original
+  // context. Only an Instagram-only success can add a newly rendered YouTube.
+  const addsYouTube = !(existing?.videoId || receipts.youtube?.result?.videoId) && Boolean(existing?.instagram?.mediaId || receipts.instagram?.result?.mediaId);
+  if (addsYouTube) {
+    const cue = data.render?.coverOffsetMs;
+    const differs = (saved) => Number.isInteger(cue) && Number.isInteger(saved) && cue !== saved;
+    if (existing && differs(existing.coverOffsetMs)) throw new Error("business cover cue differs from the saved publication; use its original archived video");
+    if (contexts.some((c) => differs(c?.render?.coverOffsetMs))) throw new Error("business cover cue differs from the saved receipt; use its original archived video");
+  }
 }
 
 export function buildBusinessCaptions(data, { today = todayJst() } = {}) {

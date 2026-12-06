@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { BUSINESS_PROGRAM, BUSINESS_PROGRAM_VERSION, programExtraFrames } from "../src/business-program.mjs";
@@ -8,6 +8,8 @@ import { voiceBusinessProgram, businessCoverCue, BUSINESS_MAX_FRAMES } from "./b
 import { assertBusinessPostIdentity, businessFingerprint, businessPresentation, toBusinessVideoData, selectBusinessEpisode, validateBusinessEpisode } from "./business.mjs";
 import { mergeVideoEntry } from "./history.mjs";
 import { buildPostEntry } from "./record-upload.mjs";
+import { clearLocalResults, restoreResults, withReceipts } from "./posting-receipts.mjs";
+import { postedOn, postPlan } from "./posted-guard.mjs";
 
 const stock = JSON.parse(readFileSync(new URL("../data/business-stock.json", import.meta.url), "utf8"));
 const clone = (v) => structuredClone(v);
@@ -99,6 +101,50 @@ test("presentation version/hash prevents either platform from receiving differen
   const tampered = clone(data); tampered.programSpec.outro.narration += "別の文。";
   assert.throws(() => assertBusinessPostIdentity(tampered, { history: { videos: [] }, date: today }), /hash does not match/);
   assert.throws(() => assertBusinessPostIdentity(data, { history: { videos: [] }, receipts: { instagram: { status: "succeeded", context: { "trending-data.json": legacy } } }, date: today }), /another business presentation/);
+});
+
+test("an Instagram-only success cannot receive a differently covered YouTube rerender", () => {
+  const original = toBusinessVideoData(episode());
+  original.render = { look: "business", seconds: 56.77, coverOffsetMs: 3500 };
+  const incoming = clone(original); incoming.render.coverOffsetMs = 0;
+  const known = { videos: [{ date: today, genre: "business-education", instagram: { mediaId: "known-ig" }, coverOffsetMs: 3500, business: original.business }] };
+  assert.throws(() => assertBusinessPostIdentity(incoming, { history: known, date: today }), /cover cue differs/);
+  assert.throws(() => assertBusinessPostIdentity(incoming, { history: { videos: [] }, receipts: { instagram: { status: "succeeded", result: { mediaId: "known-ig" }, context: { "trending-data.json": original } } }, date: today }), /cover cue differs/);
+  assert.doesNotThrow(() => assertBusinessPostIdentity(original, { history: known, date: today }));
+  // Legacy archived data may lack a measured cue; do not invent one to compare.
+  delete incoming.render;
+  assert.doesNotThrow(() => assertBusinessPostIdentity(incoming, { history: known, date: today }));
+});
+
+test("a known YouTube success skips uploads and restores its original cue despite a new offset zero", () => {
+  const original = toBusinessVideoData(episode());
+  original.render = { look: "business", seconds: 56.77, coverOffsetMs: 3500 };
+  const incoming = clone(original); incoming.render.coverOffsetMs = 0;
+  const yt = { status: "succeeded", result: { videoId: "known-video" }, context: { "trending-data.json": original } };
+  const ig = { status: "succeeded", result: { mediaId: "known-ig" }, context: { "trending-data.json": original } };
+  const igHistory = { videos: [{ ...history(original).videos[0], videoId: null, instagram: { mediaId: "known-ig" } }] };
+  for (const [known, receipts] of [
+    [history(original), { youtube: yt }],
+    [{ videos: [] }, { youtube: yt }],
+    [{ videos: [] }, { youtube: yt, instagram: ig }],
+    [igHistory, { youtube: yt }],
+    [history(original), { instagram: ig }],
+  ]) {
+    const root = mkdtempSync(join(tmpdir(), "program-recover-")), output = join(root, "output");
+    try {
+      mkdirSync(output);
+      writeFileSync(join(output, "render.json"), JSON.stringify(incoming.render));
+      writeFileSync(join(output, "trending-data.json"), JSON.stringify(incoming));
+      clearLocalResults(root);
+      assert.doesNotThrow(() => assertBusinessPostIdentity(incoming, { history: known, receipts, date: today }));
+      const plan = postPlan(withReceipts(postedOn(known, today), receipts));
+      assert.equal(plan.youtube, false); assert.equal(plan.instagram, false);
+      restoreResults(root, receipts);
+      assert.deepEqual(JSON.parse(readFileSync(join(output, "render.json"))), original.render);
+      const entry = buildPostEntry({ date: today, uploadResult: { videoId: "known-video" }, trendingData: JSON.parse(readFileSync(join(output, "trending-data.json"))), render: JSON.parse(readFileSync(join(output, "render.json"))) });
+      assert.equal(entry.coverOffsetMs, 3500);
+    } finally { rmSync(root, { recursive: true, force: true }); }
+  }
 });
 
 test("legacy archived caption recovery never stamps on a new program or cover point", () => {

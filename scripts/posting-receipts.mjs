@@ -146,7 +146,7 @@ export function restoreResults(rootDir, state) {
   const known = PLATFORMS.filter((p) => state[p]?.status === "succeeded");
   if (!known.length) return;
   const files = ["trending-data.json", "captions.json", "audio-durations.json"];
-  let data, hasData = false;
+  let data, hasData = false, savedCue;
   // Validate the complete archived context before replacing any local files.
   for (const platform of known) {
     const context = state[platform].context;
@@ -155,7 +155,11 @@ export function restoreResults(rootDir, state) {
       if (!files.includes(name)) throw new Error("Invalid publication context file");
       if (name === "trending-data.json") {
         if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Invalid archived publication data");
-        if (Object.hasOwn(value, "render")) archivedRender(value.render);
+        if (Object.hasOwn(value, "render")) {
+          const render = archivedRender(value.render);
+          if (savedCue !== undefined && savedCue !== render.coverOffsetMs) throw new Error("Conflicting archived cover cues; reconcile the original publications");
+          savedCue = render.coverOffsetMs;
+        }
         data = value; hasData = true;
       }
     }

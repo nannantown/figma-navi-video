@@ -227,3 +227,13 @@ test("an archive without source context cannot borrow a new program's embedded r
   assert.throws(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "unknown-context" } } }), /no original render context/);
   assert.equal(existsSync(join(output, "upload-result.json")), false);
 });
+
+test("successful receipt contexts with conflicting cover cues fail before any restore", (t) => {
+  const f = fixture(t), output = join(f.root, "output");
+  const context = (ms, seconds = 56.77) => ({ "trending-data.json": { render: { look: "business", seconds, coverOffsetMs: ms } } });
+  assert.throws(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "yt" }, context: context(3500) }, instagram: { status: "succeeded", result: { mediaId: "ig" }, context: context(0) } }), /Conflicting archived cover cues/);
+  assert.equal(existsSync(join(output, "upload-result.json")), false);
+  assert.equal(existsSync(join(output, "instagram-result.json")), false);
+  // Duration rounding is not an identity change when both saved cues agree.
+  assert.doesNotThrow(() => restoreResults(f.root, { youtube: { status: "succeeded", result: { videoId: "yt" }, context: context(3500, 56.77) }, instagram: { status: "succeeded", result: { mediaId: "ig" }, context: context(3500, 56.78) } }));
+});
