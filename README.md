@@ -1,3 +1,17 @@
+# AI Ground — ビジネスをやさしく
+
+2026-12-06のオーナー決定でビジネス教育へ全面転換。初回はBPO、続いてD2C、B2B/B2Cとの関係、BizDev、PdM、SaaS等を普通の言葉と具体例で説明する。Instagram @ai_ground_school / YouTube @ai_ground_daily に同じ動画を出す。プロフィールの実設定はこのコード変更に含めない。
+
+- 現在の仕様: [docs/business-format.md](docs/business-format.md)
+- 朝の入口: [docs/routine-prompt.md](docs/routine-prompt.md)
+- 原稿: `data/business-episodes.json` / 確認済み予備教材: `data/business-stock.json`
+- 投稿なし検証: `npm run dry-run:business`（morioki Engine・ffmpegが必要）
+- 検査: `npm run validate:business-stock` / `npm test` / `npm run typecheck`
+
+最初の実公開日をS/Fとする。未確認の候補用語を自動公開しない。旧AI形式の仕様は履歴・戻し方のため下に残す。
+
+---
+
 # figma-navi-video
 
 毎朝の縦型ショート動画「**新作AIツール N選**」（2〜5 本、使える新作が 5 本以上ある日は 5選）を作り、YouTube Shorts と Instagram Reels に投稿する。出典は Product Hunt の公式フィードで、扱うのは直近 48 時間以内に公開されたツールだけ。順位・票数は名乗らない（2026-09-15 オーナー決定）。sns-hub の**ジャンル試行 #1: AI ツール TOP5（Product Hunt）**（2026-09-18 開始予定、最初の判定 2026-10-02、以降 14 日ごと）。

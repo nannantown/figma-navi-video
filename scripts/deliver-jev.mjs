@@ -8,7 +8,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 import { todayJst } from "./enriched-schema.mjs";
-import { SERIES, cliSeries, validateEpisodes, airedCheck } from "./jev.mjs";
+import { BUSINESS_SERIES, validateBusinessLedger } from "./business.mjs";
+import { SERIES, cliSeries, readContentFormat, validateEpisodes, airedCheck } from "./jev.mjs";
 import { readingProblem } from "./tts-reading.mjs";
 
 export const REPO = "nannantown/figma-navi-video";
@@ -32,7 +33,7 @@ const READINGS_PATH = "data/tts-readings.json";
 // added (main's entries unchanged), at most 5, each a plain word (letters/digits/kanji, 12 chars max)
 // that appears in today's episode, never a core word of the channel or a series label.
 export const MAX_NEW_READINGS = 5;
-const CORE_WORDS = ["AI", "Jev", "TypeSafe", "無料", "有料", "料金", "円", "保存", "フォロー", "出典", "概算", "発表", "公式"];
+const CORE_WORDS = ["BPO", "D2C", "B2B", "B2C", "BizDev", "PdM", "SaaS", "ビジネス", "事業", "AI", "Jev", "TypeSafe", "無料", "有料", "料金", "円", "保存", "フォロー", "出典", "概算", "発表", "公式"];
 const seriesLabels = () => Object.values(SERIES).flatMap((s) => [...Object.values(s.kindLabel ?? {}), s.bigLabel ?? ""]).filter(Boolean);
 export function readingsChangeProblems({ readings, onMain, episode }) {
   const problems = [];
@@ -53,7 +54,7 @@ export function readingsChangeProblems({ readings, onMain, episode }) {
 }
 
 /** Inject gh/time in tests. All gh requests here are GET, including --prepare. */
-export function deliverJev({ expected, history = null, pr, head, prepare = false, run = cliRun, now = () => new Date(), log = console.log, checkAired = airedCheck, series = SERIES.jev }) {
+export function deliverJev({ expected, history = null, pr, head, prepare = false, run = cliRun, now = () => new Date(), log = console.log, checkAired = airedCheck, series = SERIES.jev, validate = validateEpisodes }) {
   const EPISODES_PATH = series.episodesPath;
   if (!Number.isSafeInteger(pr) || pr < 1 || !/^[a-f0-9]{40}$/.test(head || "")) throw new Error("Require --pr=<number> and --head=<full validated commit SHA>");
   const date = todayJst(now());
@@ -61,7 +62,7 @@ export function deliverJev({ expected, history = null, pr, head, prepare = false
     if (todayJst(now()) !== date) throw new Error(`JST date changed from ${date}; stop, fetch current main and research the new day's episode`);
   };
   if (expected?.episodes?.at(-1)?.date !== date) throw new Error(`Only today's (${date}) latest episode can be delivered; no past or future delivery`);
-  const checked = validateEpisodes(expected, { date, today: date, history, checkAired, series });
+  const checked = validate(expected, { date, today: date, history, checkAired, series });
   if (checked.errors.length) throw new Error(`Today's ledger is invalid:\n${checked.errors.join("\n")}`);
 
   const info = apiJson(run, `pulls/${pr}`);
@@ -118,22 +119,25 @@ export function unmergedRoutineHint(date, errors, lsRemote = (ref) => execFileSy
  */
 export function readMainHistory({ run = cliRun } = {}) {
   try {
-    return remoteLedger(run, "data/performance-history.json");
+    const history = remoteLedger(run, "data/performance-history.json");
+    if (!history || typeof history !== "object" || Array.isArray(history) || !Array.isArray(history.videos)) throw new Error("history must be an object with a videos array");
+    return history;
   } catch (err) {
     throw new Error(`could not read main's data/performance-history.json (${String(err?.message || err).split("\n")[0]}) — stopped: the delivery check needs this morning's post record; retry, and do not merge until it reads`);
   }
 }
 
 function cli(args) {
-  if (args.some((a) => !/^(--prepare|--pr=\d+|--head=[a-f0-9]{40}|--series=(?:lesson|jev|news))$/.test(a))) throw new Error("Usage: node scripts/deliver-jev.mjs --pr=<number> --head=<SHA> [--prepare] [--series=lesson|jev|news] (read-only; no --merge)");
+  if (args.some((a) => !/^(--prepare|--pr=\d+|--head=[a-f0-9]{40}|--series=(?:business|lesson|jev|news))$/.test(a))) throw new Error("Usage: node scripts/deliver-jev.mjs --pr=<number> --head=<SHA> [--prepare] [--series=business|lesson|jev|news] (read-only; no --merge)");
   // The ledger of the committed format (lesson / news / jev), unless --series says otherwise.
-  const series = cliSeries(args, root);
+  const business = args.includes("--series=business") || (!args.some((a) => a.startsWith("--series=")) && readContentFormat(root) === "business");
+  const series = business ? BUSINESS_SERIES : cliSeries(args, root);
   const pr = Number(args.find((a) => a.startsWith("--pr="))?.slice(5));
   const head = args.find((a) => a.startsWith("--head="))?.slice(7);
   if (!/^[a-f0-9]{40}$/.test(head || "")) throw new Error("Require --head=<full validated commit SHA>");
   const expected = JSON.parse(execFileSync("git", ["show", `${head}:${series.episodesPath}`], { cwd: root, encoding: "utf8", timeout: 10_000 }));
   const history = readMainHistory();
-  deliverJev({ expected, history, pr, head, prepare: args.includes("--prepare"), series });
+  deliverJev({ expected, history, pr, head, prepare: args.includes("--prepare"), series, ...(business ? { validate: validateBusinessLedger } : {}) });
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {

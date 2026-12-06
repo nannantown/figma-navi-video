@@ -92,7 +92,12 @@ const isEmptyValue = (v) =>
 export function mergeVideoEntry(existing, next) {
   if (!existing) return next;
   const merged = { ...existing };
+  // Publication IDs belong to the content that actually aired. A rerun after a
+  // format switch or an archive-only retry must not relabel that existing post.
+  const posted = Boolean(existing.videoId || existing.instagram?.mediaId);
+  const contentFields = new Set(["genre", "trial", "title", "titleTemplate", "hashtags", "languages", "projects", "tools", "source", "durationSeconds", "coverOffsetMs", "look", "discovery", "jev", "business"]);
   for (const [key, value] of Object.entries(next)) {
+    if (posted && contentFields.has(key)) continue;
     if (isEmptyValue(value)) continue; // never overwrite something with nothing
     // 0 here means "this run did not measure it" (durationSeconds comes out 0
     // when the recovery run has no audio-durations.json), never a real zero.
@@ -127,7 +132,8 @@ export function upsertVideo(history, entry, { now = new Date(), keepDays = HISTO
   const existing = merge ? (base.videos || []).find((v) => v && v.date === entry.date) : null;
   const videos = (base.videos || []).filter((v) => v.date !== entry.date);
   videos.push(merge ? mergeVideoEntry(existing, entry) : entry);
-  // A lesson posted from the stock (jev.fallback) is not in the ledger: its record is
-  // the only memory that it aired, so it is never trimmed (no lesson twice).
-  return { ...base, videos: videos.filter((v) => v.date >= limit || v.jev?.fallback === true) };
+  // A lesson posted from stock is not in its ledger. Business selection also
+  // requires actual publication evidence (a written ledger is not evidence),
+  // so retain every live business identity, including routine-ledger posts.
+  return { ...base, videos: videos.filter((v) => v.date >= limit || v.jev?.fallback === true || (v.business && (v.videoId || v.instagram?.mediaId))) };
 }

@@ -1,3 +1,18 @@
+# 現在の試行 #6：ビジネス教育
+
+2026-12-06 オーナーが全面転換を決定。IG @ai_ground_school と YT @ai_ground_daily は同じbusiness動画。#5「AI仕事術の見せ方試行」は新形式の初回実投稿の前日で終了し、下の旧台帳は記録として残す。
+
+| アカウント | 試行 | 内容 | S/F | 判定 |
+|---|---|---|---|---|
+| IG @ai_ground_school | #6 | BPO等の意味を普通の言葉と具体例で説明するビジネス教育 | 最初のbusiness実投稿日で確定 | 14日ごとにオーナーが保存・シェア・回答・フォロワー増を見る |
+| YT @ai_ground_daily | #6 | 同じ動画 | 同上 | views・視聴指標・登録者増をIGと別に見る |
+
+現在の配信の少なさは新教材の需要を否定する証拠ではない。旧Product Huntの閾値や旧AI仕事術の投稿を合算して新形式を判定しない。候補用語・100テーマは企画用で公開承認済み教材ではない。出典と内容を確認したstock/原稿だけ使う。仕様と戻し方は [business-format.md](business-format.md)。
+
+---
+
+# 以下は旧試行台帳の記録（#5まで）
+
 # ジャンル実験（日次 PDCA の上位層）— figma-navi-video の 2 アカウント
 
 > **正本**: sns-hub [`docs/strategy/genre-experiment.md`](https://github.com/nannantown/sns-hub/blob/main/docs/strategy/genre-experiment.md)（2026-09-14 オーナー決定「AI系 IG 以外の 5 アカウントはジャンル/型を変えながら試す。コーヒーは販促維持」）。このファイルは、このリポの 2 アカウント分の**写し**。朝ルーチンは sns-hub を読めないので、**ジャンル実験についてはこの写しに従う**（正本との食い違いを見つけて直すのは横断 PDCA と人間の仕事）。

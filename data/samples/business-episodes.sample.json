@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "episodes": [
+    {
+      "id": "business-001",
+      "topic_key": "business-001-bpo",
+      "title": "BPOって何？会社の仕事を外に任せる仕組み",
+      "primaryTermIds": [
+        "bpo"
+      ],
+      "learningObjective": "BPOの略語の意味と、給与計算などの具体例を普通の言葉で説明できる",
+      "englishNames": [
+        {
+          "text": "BPO = Business Process Outsourcing",
+          "meaning": "業務プロセスの外部委託"
+        }
+      ],
+      "classificationAxis": "会社の業務プロセスをどう担うか",
+      "fictionalExample": true,
+      "fictionalNote": "給与計算の例は説明用の架空ケースです。実際の分担は契約によって異なります。",
+      "scenes": [
+        {
+          "id": "hook",
+          "title": "BPOって何？",
+          "narration": "ビー・ピー・オーって何？会社の仕事を、外の専門会社に任せる仕組みです。",
+          "onScreen": [
+            "BPOって何？",
+            "会社の仕事を、外の専門会社へ"
+          ],
+          "diagram": "自社から外部の専門会社へ、仕事を渡す一本の矢印。最初からBPOと問いを表示する。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "自社の業務",
+            "外部の専門会社"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "業務を委託"
+            }
+          ]
+        },
+        {
+          "id": "english",
+          "title": "何の略？",
+          "narration": "ビジネス・プロセス・アウトソーシングの略です。",
+          "onScreen": [
+            "Business Process Outsourcing"
+          ],
+          "diagram": "英語の正式名称を、意味が分かれる3単語で縦に表示。",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "Business",
+            "Process",
+            "Outsourcing"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "words",
+          "title": "単語を分けると、",
+          "narration": "ビジネスは業務、プロセスは一連の仕事の流れ、アウトソーシングは外部に任せること。",
+          "onScreen": [
+            "Business＝業務",
+            "Process＝仕事の流れ",
+            "Outsourcing＝外部委託"
+          ],
+          "diagram": "3単語と日本語の意味を、同じ行で対応させる。",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Business：業務",
+            "Process：仕事の流れ",
+            "Outsourcing：外部委託"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "example",
+          "title": "例えば、毎月の給与計算。",
+          "narration": "例えば、毎月の給与計算。勤務の情報を受け取った専門会社が、給与の計算や明細の作成を担当する、といったケースです。",
+          "onScreen": [
+            "自社：勤務の情報を確認",
+            "専門会社：給与計算・明細作成",
+            "説明用の架空ケース"
+          ],
+          "diagram": "自社の勤務情報→専門会社の給与計算→明細という流れ。会社ごとの分担の一例として表示。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "勤務の情報",
+            "専門会社が給与計算",
+            "明細を作成"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "業務の運用を任せる。",
+          "narration": "業務の運用を任せる、というイメージ。経理や問い合わせ対応でも使われます。",
+          "onScreen": [
+            "給与計算",
+            "経理",
+            "問い合わせ対応"
+          ],
+          "diagram": "BPOの活用例として3つの業務を並べる。すべてを同時に委託するという意味にはしない。",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "給与計算",
+            "経理",
+            "問い合わせ対応"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "why",
+          "title": "何のために？",
+          "narration": "専門家の力を借りて、本業に時間を使いやすくするためです。ただし、任せる範囲や情報の扱いは決める必要があります。",
+          "onScreen": [
+            "専門家の力を借りる",
+            "本業へ時間を使う",
+            "分担と情報管理は必要"
+          ],
+          "diagram": "狙いと注意を同じ画面に置き、必ず安くなる、管理不要とは主張しない。",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "狙い：本業へ時間を使う",
+            "注意：分担・情報管理"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "recap",
+          "title": "仕事の流れを、専門会社へ。",
+          "narration": "会社の仕事の流れを、外の専門会社に任せる。これがビー・ピー・オーです。保存して、あとで見返してみてください。",
+          "onScreen": [
+            "BPO＝業務プロセスの外部委託",
+            "保存して、あとで見返す"
+          ],
+          "diagram": "最初の自社→専門会社の図へ戻り、英語正式名と日本語の意味を短く再掲。",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "自社の業務プロセス",
+            "外部の専門会社"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "BPO"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "BPOの例として当てはまるのは？",
+        "options": [
+          "毎月の給与計算の業務を専門会社へ委託する",
+          "給与明細の色を変える",
+          "自社の商品名を変える"
+        ],
+        "correctIndex": 0,
+        "explanation": "会社の業務プロセスを外部の専門会社に任せる例です。実際に任せる範囲は契約によって異なります。"
+      },
+      "caution": "BPOを人材派遣や全ての単発発注と同義にしない。費用削減を保証しない。分担と情報管理は必要。",
+      "references": [
+        {
+          "title": "IBM: Business process outsourcing",
+          "url": "https://www.ibm.com/think/topics/business-process-outsourcing",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名、外部への業務プロセス委託、対象業務、狙いと管理。"
+        },
+        {
+          "title": "ADP: Business process outsourcing guide",
+          "url": "https://www.adp.com/resources/articles-and-insights/articles/w/what-is-bpo",
+          "checkedOn": "2026-12-06",
+          "claimScope": "給与計算・経理・顧客対応などの例と、専門会社による業務運用。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-06"
+    }
+  ]
+}

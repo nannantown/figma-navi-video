@@ -1,3 +1,9 @@
+# 現在の扱い（2026-12-06）
+
+ビジネス教育へ全面転換。実アカウントはInstagram **@ai_ground_school**、YouTube **@ai_ground_daily** を維持する。以下の旧IG @ai_ground_daily は作り直し前の記録。表示名・写真・プロフィール文をこの作業で自動変更していない。ビジネス向けの未適用文案は [account-business-copy.md](account-business-copy.md)、現在の内容方針は [strategy.md](strategy.md)。
+
+---
+
 # アカウント一式（名前・@・プロフィール写真・案内役）
 
 **【決定版】名前: AI Ground／@: `ai_ground_daily`／プロフィール写真: 先輩のメイの顔／案内役: メイ（2026-09-30〜10-01 オーナー決定、@ は 2026-10-02 に確定）**

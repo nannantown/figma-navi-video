@@ -1,7 +1,7 @@
 {
   "name": "figma-navi-video",
   "version": "1.0.0",
-  "description": "Daily vertical video for YouTube Shorts + Instagram Reels: AI 仕事術 (genre trial #4, data/content-format.json = lesson), AI ニュース (trial #3, news), Jev の毎朝ニュース (trial #2, jev) or 新作AIツール N選 from the Product Hunt feed (trial #1, format = pickup)",
+  "description": "Daily business education for makers: measured morioki videos for Instagram Reels and YouTube Shorts",
   "main": "index.js",
   "scripts": {
     "start": "npx remotion studio",
@@ -27,7 +27,10 @@
     "validate:jev": "node scripts/jev.mjs validate --series=jev",
     "validate:news": "node scripts/jev.mjs validate --series=news",
     "validate:lesson": "node scripts/jev.mjs validate --series=lesson",
-    "validate:stock": "node scripts/jev.mjs validate-stock"
+    "validate:stock": "node scripts/jev.mjs validate-stock",
+    "dry-run:business": "CONTENT_FORMAT=business DRY_RUN=1 BUSINESS_EPISODES_PATH=data/samples/business-episodes.sample.json ALLOW_STALE_DATE=1 node scripts/pipeline.mjs",
+    "validate:business": "node scripts/business.mjs validate",
+    "validate:business-stock": "node scripts/business.mjs validate-stock"
   },
   "keywords": [],
   "author": "",

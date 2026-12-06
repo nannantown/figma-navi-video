@@ -55,7 +55,7 @@ export const JEV_TRIAL = 2;
 export const JEV_LAUNCH_DATE = "2026-09-15"; // early access + seed announcement
 export const EPISODES_PATH = "data/jev-episodes.json";
 export const FORMAT_PATH = "data/content-format.json";
-export const FORMATS = ["lesson", "news", "jev", "pickup"];
+export const FORMATS = ["business", "lesson", "news", "jev", "pickup"];
 // Genre trial #4 (owner 2026-10-22): one AI tip a day for office workers who
 // just started with ChatGPT and the like — 困りごと → 頼み方 → 答えの例 → 注意.
 export const LESSON_GENRE = "ai-lesson";
