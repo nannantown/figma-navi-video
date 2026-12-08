@@ -1,4 +1,155 @@
 {
   "schemaVersion": 1,
-  "episodes": []
+  "episodes": [
+    {
+      "id": "business-003",
+      "topic_key": "business-003-b2b-b2c-d2c",
+      "title": "B2B・B2C・D2Cの違いを図で整理",
+      "primaryTermIds": [
+        "b2b",
+        "b2c",
+        "d2c"
+      ],
+      "learningObjective": "売る相手と、販売する経路を分ける",
+      "englishNames": [
+        {
+          "text": "B2B = Business-to-Business",
+          "meaning": "会社などの事業者どうしの取引"
+        },
+        {
+          "text": "B2C = Business-to-Consumer",
+          "meaning": "事業者から消費者への取引"
+        },
+        {
+          "text": "D2C = Direct-to-Consumer",
+          "meaning": "作り手から消費者へ直接販売"
+        }
+      ],
+      "classificationAxis": "顧客の種類と販売経路",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "B2B・B2C・D2C",
+          "narration": "ビー・トゥー・ビー、ビー・トゥー・シー、ディー・トゥー・シー。まずは、売る相手を見てみましょう。",
+          "onScreen": [
+            "B2B・B2C・D2C",
+            "誰に売る？"
+          ],
+          "diagram": "B2B → B2C → D2C",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "B2B",
+            "B2C",
+            "D2C"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "B2B：Business-to-Business",
+          "narration": "ビジネス・トゥー・ビジネスは、会社などの事業者どうし。ビジネス・トゥー・コンシューマーは、事業者から消費者へ、という意味です。",
+          "onScreen": [
+            "B2B：Business-to-Business",
+            "B2C：Business-to-Consumer"
+          ],
+          "diagram": "B2B：事業者どうし → B2C：消費者へ",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "B2B：事業者どうし",
+            "B2C：消費者へ"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "会社のオフィス用→B2B",
+          "narration": "例えば、家具を会社のオフィスへ売るならビー・トゥー・ビー。個人の家で使うために売るなら、ビー・トゥー・シーです。",
+          "onScreen": [
+            "会社のオフィス用→B2B",
+            "個人の家用→B2C",
+            "説明用の架空例"
+          ],
+          "diagram": "会社が買う家具 → 個人が買う家具",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "会社が買う家具",
+            "個人が買う家具"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "D2C：Direct-to-Consumer",
+          "narration": "ディー・トゥー・シーは、ダイレクト・トゥー・コンシューマー。作り手が消費者へ直接売るので、ビー・トゥー・シーの中に含まれます。",
+          "onScreen": [
+            "D2C：Direct-to-Consumer",
+            "B2Cの中にD2C"
+          ],
+          "diagram": "B2C：消費者へ → D2C：作り手から直接",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "B2C：消費者へ",
+            "D2C：作り手から直接"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "含む"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "誰に売る？",
+          "narration": "事業者向けか、消費者向けか。そして、作り手が直接売るか。この二つを分けると、違いを整理できます。",
+          "onScreen": [
+            "誰に売る？",
+            "どの経路で売る？",
+            "保存して見返す"
+          ],
+          "diagram": "顧客の種類 → 販売の経路",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "顧客の種類",
+            "販売の経路"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "D2CとB2Cの関係は？",
+        "options": [
+          "必ずどちらか一つ",
+          "D2CはB2Cの中に含まれる",
+          "どちらも法人向け"
+        ],
+        "correctIndex": 1,
+        "explanation": "D2Cは消費者への取引の中で、作り手が直接販売するという特徴を持ちます。"
+      },
+      "caution": "D2CとB2Cは排他的ではない。D2CはB2C内の直接販売。",
+      "references": [
+        {
+          "title": "Shopify: B2B terminology",
+          "url": "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "Shopify: Business to consumer",
+          "url": "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-09"
+    }
+  ]
 }
