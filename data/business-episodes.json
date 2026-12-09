@@ -1,4 +1,166 @@
 {
   "schemaVersion": 1,
-  "episodes": []
+  "episodes": [
+    {
+      "id": "business-004",
+      "topic_key": "business-004-bizdev",
+      "title": "BizDevって何をする仕事？",
+      "primaryTermIds": [
+        "bizdev"
+      ],
+      "learningObjective": "事業開発",
+      "englishNames": [
+        {
+          "text": "BizDev = Business Development",
+          "meaning": "事業開発"
+        }
+      ],
+      "classificationAxis": "事業を成長させる活動・役割",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "BizDevって何をする？",
+          "narration": "ビズデブって、何をする人？事業が伸びる、新しい道をつくる仕事です。",
+          "onScreen": [
+            "BizDevって何をする？",
+            "事業が伸びる道をつくる"
+          ],
+          "diagram": "今の事業 → 新しい成長の道",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "今の事業",
+            "新しい成長の道"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "機会をつくる"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Business Development",
+          "narration": "ビジネス・デベロップメント、事業開発のこと。ビジネスは事業、デベロップメントは開発や発展、という意味です。",
+          "onScreen": [
+            "Business Development",
+            "Business＝事業",
+            "Development＝開発・発展"
+          ],
+          "diagram": "Business：事業 → Development：開発・発展",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Business：事業",
+            "Development：開発・発展"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリの会社。お店へ一軒ずつ売るだけでなく、お店を支援する別の会社と組み、多くのお店へ届ける道を探します。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "支援会社と提携→お店へ"
+          ],
+          "diagram": "予約アプリ会社 → お店の支援会社 → お店",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約アプリ会社",
+            "お店の支援会社",
+            "お店"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "提携の例"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "label": "届ける"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "新しい顧客・市場・提携",
+          "narration": "誰が新しいお客さんになるか、どの市場へ進むか、誰と組むか。調べて、交渉して、試しながら機会をつくります。",
+          "onScreen": [
+            "新しい顧客・市場・提携",
+            "調べる→交渉する→試す"
+          ],
+          "diagram": "調べる → 交渉する → 試す",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "調べる",
+            "交渉する",
+            "試す"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "会社によって役割は違う",
+          "narration": "担当する範囲は会社によって違います。まずは、事業が伸びる機会をつくる仕事、と覚えてみてください。",
+          "onScreen": [
+            "会社によって役割は違う",
+            "事業が伸びる機会をつくる"
+          ],
+          "diagram": "新しい顧客 → 新しい市場 → 提携",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "新しい顧客",
+            "新しい市場",
+            "提携"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "BizDevの仕事の例は？",
+        "options": [
+          "新しい提携先と事業の機会をつくる",
+          "必ずプログラムだけを書く",
+          "すべての会社で同じ仕事をする"
+        ],
+        "correctIndex": 0,
+        "explanation": "顧客・市場・関係や提携から成長機会をつくる活動です。役割の範囲は会社で異なります。"
+      },
+      "caution": "業務範囲は会社や成長段階で異なる。営業や企画との境界を固定しない。",
+      "references": [
+        {
+          "title": "Salesforce: Business development",
+          "url": "https://www.salesforce.com/blog/sales/business-development/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "US Chamber of Commerce: Business development",
+          "url": "https://www.uschamber.com/co/start/strategy/business-development-explained",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-10"
+    }
+  ]
 }
