@@ -2,60 +2,6 @@
   "schemaVersion": 1,
   "videos": [
     {
-      "videoId": "U8uYujhq89o",
-      "videoUrl": "https://youtube.com/shorts/U8uYujhq89o",
-      "date": "2026-09-09",
-      "title": "【デザインニュース】Smashing 9/8 が紹介、FigmaLint が Figma コンポーネントを AI で 3 軸自動診断｜2026/09/09 #Shorts",
-      "titleTemplate": "standard",
-      "hashtags": [
-        "デザイン",
-        "Figma",
-        "UI",
-        "UX",
-        "デザイナー",
-        "デザイン勉強",
-        "AIデザイン",
-        "Design",
-        "Shorts"
-      ],
-      "languages": [],
-      "projects": [
-        "Figma Navi",
-        "Figma Navi",
-        "Figma Navi"
-      ],
-      "durationSeconds": 45,
-      "discovery": {
-        "method": "news-en",
-        "description": "Smashing Magazine 9/8 の新プラグイン紹介記事から FigmaLint (Southleft / TJ Pitre) を一次取得。AI が Figma コンポーネントを 3 軸 (デザインシステム準拠・アクセシビリティ・開発引き渡し準備) で自動診断する無料 beta、Figma Community で公開中、GitHub open source。Smashing のプラグイン紹介経路として news-en で拾い、駆け出しの『応募前セルフレビュー』痛点起点で翻訳。過去14日 TOP tier の official-src (9/7) / expert-blog (9/8) が 2 日ガード抵触、figma-community (9/3+9/6) が 7 日 2 回ガード抵触で凍結、残る候補の news-en (n=3, avg 0.67) を Exploit。9/2 official-src Figma 生成プラグイン公開が 2 views の勝ちパターンをプラグインニュースで踏襲狙い。freshness_hours = 24 (Smashing 発 9/8 → 投稿 9/9)、168 NG ライン超余裕。柱② プラグイン/エコシステム (target 20%) を補強、Figmaナビ差別化『ルール入力対応』に軽く並列接続、強い CTA は避ける。NG回避: (a) 機能説明メインを避け『応募前レビュー』学習者痛点起点、(b) AI=補助輪フレーム維持 (診断側は AI、判断は自分)、(c) 『仕事を奪う』系 NG 非該当、(d) 出典 4 ソースで multi-source confirm。",
-        "sources": [
-          "https://www.smashingmagazine.com/2026/09/",
-          "https://www.figma.com/community/plugin/1521241390290871981/figmalint",
-          "https://github.com/southleft/figmalint",
-          "https://southleft.com/insights/design-systems/designing-for-developers-introducing-figmalint/"
-        ],
-        "query": "FigmaLint Southleft TJ Pitre AI Figma plugin design system compliance accessibility developer readiness Smashing September 2026",
-        "freshness_hours": 24
-      },
-      "stats": {
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "updatedAt": "2026-09-23T01:30:54.443Z"
-      },
-      "instagram": {
-        "mediaId": "17991240810041045",
-        "permalink": "https://www.instagram.com/reel/DdDEO4TAlXu/",
-        "views": 3,
-        "reach": 3,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "updatedAt": "2026-09-23T01:30:54.444Z"
-      }
-    },
-    {
       "videoId": "VD0jhcK7qWk",
       "videoUrl": "https://youtube.com/shorts/VD0jhcK7qWk",
       "date": "2026-09-10",
@@ -5035,7 +4981,17 @@
         "comments": 0,
         "updatedAt": null
       },
-      "instagram": null,
+      "instagram": {
+        "mediaId": "18172306393484034",
+        "permalink": null,
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saved": null,
+        "updatedAt": null
+      },
       "business": {
         "id": "business-003",
         "topicKey": "business-003-b2b-b2c-d2c",
