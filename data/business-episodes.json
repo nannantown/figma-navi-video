@@ -161,6 +161,158 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-10"
+    },
+    {
+      "id": "business-005",
+      "topic_key": "business-005-pdm",
+      "title": "PdMって何？何を作るかを考える役割",
+      "primaryTermIds": [
+        "pdm"
+      ],
+      "learningObjective": "プロダクトマネージャー",
+      "englishNames": [
+        {
+          "text": "PdM = Product Manager",
+          "meaning": "プロダクトマネージャー"
+        }
+      ],
+      "classificationAxis": "製品づくりの役割",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PdMって何？",
+          "narration": "ピー・ディー・エムって何？誰のために、何を優先して作るかを考える役割です。",
+          "onScreen": [
+            "PdMって何？",
+            "誰のために、何を作る？"
+          ],
+          "diagram": "誰の困りごと？ → 何を優先する？",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "誰の困りごと？",
+            "何を優先する？"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "Product Manager",
+          "narration": "プロダクト・マネージャーのこと。プロダクトは製品やサービス。日本では、ピー・ディー・エムと表記することがあります。",
+          "onScreen": [
+            "Product Manager",
+            "Product＝製品・サービス",
+            "Manager＝方向や優先順位を担う役割"
+          ],
+          "diagram": "Product：製品・サービス → Manager：役割を担う人",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Product：製品・サービス",
+            "Manager：役割を担う人"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリ。利用者から、予約変更が難しいと分かったら、何に困っているかを調べ、改善の優先順位を考えます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "予約変更が難しい→調べる"
+          ],
+          "diagram": "利用者の困りごと → 調査 → 改善の優先順位",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "利用者の困りごと",
+            "調査",
+            "改善の優先順位"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "開発・デザイン・事業と協力",
+          "narration": "開発やデザイン、事業の仲間と、何を作り、どう良くなったかを確かめる。全てを一人で決めて作る、という意味ではありません。",
+          "onScreen": [
+            "開発・デザイン・事業と協力",
+            "作る→結果を確かめる"
+          ],
+          "diagram": "仲間と決める → 作る → 結果を確かめる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "仲間と決める",
+            "作る",
+            "結果を確かめる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "困りごとと製品をつなぐ",
+          "narration": "責任の範囲は会社によって違います。顧客の困りごとと、製品で目指すことをつなぐ役割、と考えると入りやすくなります。",
+          "onScreen": [
+            "困りごとと製品をつなぐ",
+            "保存して見返す"
+          ],
+          "diagram": "顧客の困りごと → 製品で目指すこと",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "顧客の困りごと",
+            "製品で目指すこと"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "PdM"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PdMが考える問いの例は？",
+        "options": [
+          "誰の困りごとを、何から解決するか",
+          "必ず一人で全部を作れるか",
+          "ロゴの色だけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "顧客の課題や事業の目的を踏まえ、仲間と優先順位や結果を考える役割です。"
+      },
+      "caution": "PdMは日本実務の表記。英語で唯一の公式略称とは言わない。会社で権限と範囲が異なる。",
+      "references": [
+        {
+          "title": "Atlassian: Product manager",
+          "url": "https://www.atlassian.com/agile/product-management/product-manager",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-11"
     }
   ]
 }
