@@ -313,6 +313,144 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-11"
+    },
+    {
+      "id": "business-006",
+      "topic_key": "business-006-saas",
+      "title": "SaaSって何？ソフトをサービスとして使う",
+      "primaryTermIds": [
+        "saas"
+      ],
+      "learningObjective": "サービスとして提供されるソフトウェア",
+      "englishNames": [
+        {
+          "text": "SaaS = Software as a Service",
+          "meaning": "サービスとして提供されるソフトウェア"
+        }
+      ],
+      "classificationAxis": "ソフトウェアの提供方式",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "SaaSって何？",
+          "narration": "サースって何？ソフトウェアを、サービスとして使う形です。",
+          "onScreen": [
+            "SaaSって何？",
+            "ソフトウェアをサービスとして使う"
+          ],
+          "diagram": "提供者のクラウド → 利用者の端末",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "提供者のクラウド",
+            "利用者の端末"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "アプリを利用"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Software as a Service",
+          "narration": "ソフトウェア・アズ・ア・サービスの略。アズ・ア・サービスは、サービスとして、という意味です。",
+          "onScreen": [
+            "Software as a Service",
+            "Software＝ソフトウェア",
+            "as a Service＝サービスとして"
+          ],
+          "diagram": "Software → as a Service",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Software",
+            "as a Service"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の会計アプリ",
+          "narration": "例えば、ブラウザで使う会計アプリ。提供する会社がクラウド上で動かし、利用者はネットワーク経由で機能を使います。",
+          "onScreen": [
+            "架空の会計アプリ",
+            "クラウド上のアプリを利用"
+          ],
+          "diagram": "会社がクラウドで運用 → ブラウザで会計機能を使う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "会社がクラウドで運用",
+            "ブラウザで会計機能を使う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "利用"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "提供者が基盤を運用",
+          "narration": "利用者は、サーバーの運用まで全て自分で行う必要はありません。ただし、使える機能やデータの扱いは、サービスの条件によります。",
+          "onScreen": [
+            "提供者が基盤を運用",
+            "機能・データの条件を確認"
+          ],
+          "diagram": "提供者が運用する範囲 → 利用者が使う機能",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "提供者が運用する範囲",
+            "利用者が使う機能"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "SaaS＝提供の形",
+          "narration": "月額という料金の名前ではなく、ソフトの提供の形です。サースと課金方法は、分けて覚えましょう。",
+          "onScreen": [
+            "SaaS＝提供の形",
+            "月額など＝課金の形"
+          ],
+          "diagram": "ソフトの提供 → 料金の取り方",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "ソフトの提供",
+            "料金の取り方"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "SaaSは何を表す？",
+        "options": [
+          "ソフトウェアの提供方式",
+          "必ず月額だけの料金",
+          "必ず法人だけの取引"
+        ],
+        "correctIndex": 0,
+        "explanation": "提供者がクラウド上で運用するソフトウェアを使う形です。課金方式とは別の軸です。"
+      },
+      "caution": "月額課金と同義にしない。クラウド上の提供者のアプリを利用する方式。",
+      "references": [
+        {
+          "title": "NIST: Software as a Service",
+          "url": "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-12"
     }
   ]
 }
