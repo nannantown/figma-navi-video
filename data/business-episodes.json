@@ -451,6 +451,158 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-12"
+    },
+    {
+      "id": "business-007",
+      "topic_key": "business-007-mvp",
+      "title": "MVPって何？小さく作って顧客から学ぶ",
+      "primaryTermIds": [
+        "mvp"
+      ],
+      "learningObjective": "学ぶために必要な最小限の製品",
+      "englishNames": [
+        {
+          "text": "MVP = Minimum Viable Product",
+          "meaning": "学ぶために必要な最小限の製品"
+        }
+      ],
+      "classificationAxis": "製品と仮説検証",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "MVPって何？",
+          "narration": "エム・ブイ・ピーって何？顧客から学ぶために、必要な範囲で小さく作る製品です。",
+          "onScreen": [
+            "MVPって何？",
+            "小さく作って、顧客から学ぶ"
+          ],
+          "diagram": "小さな製品 → 顧客の利用 → 学び",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "小さな製品",
+            "顧客の利用",
+            "学び"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Minimum Viable Product",
+          "narration": "ミニマム・バイアブル・プロダクトの略。ミニマムは最小限、バイアブルは成立し得る、プロダクトは製品です。",
+          "onScreen": [
+            "Minimum Viable Product",
+            "最小限の、成立し得る製品"
+          ],
+          "diagram": "Minimum：最小限 → Viable：成立し得る → Product：製品",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Minimum：最小限",
+            "Viable：成立し得る",
+            "Product：製品"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリを作る時。最初から全機能をそろえず、予約を受け付ける機能を用意して、お店に使ってもらいます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "最小限の予約受付"
+          ],
+          "diagram": "予約受付を作る → お店が使う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約受付を作る",
+            "お店が使う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "試す"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "何を確かめたい？",
+          "narration": "使ってもらえるか、どこで困るか。確かめたいことが分かる範囲を決めて、次の改善につなげます。",
+          "onScreen": [
+            "何を確かめたい？",
+            "利用を見て改善する"
+          ],
+          "diagram": "顧客の利用 → 分かったこと → 次の改善",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "顧客の利用",
+            "分かったこと",
+            "次の改善"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "機能の少なさより、何を学ぶか",
+          "narration": "ただ機能を減らせばよい、という意味ではありません。顧客から学ぶための、最小限の製品。それがエム・ブイ・ピーです。",
+          "onScreen": [
+            "機能の少なさより、何を学ぶか",
+            "保存して見返す"
+          ],
+          "diagram": "最小限の製品 → 顧客から学ぶ",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "最小限の製品",
+            "顧客から学ぶ"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "MVPで大切なのは？",
+        "options": [
+          "顧客から何を学ぶか",
+          "できるだけ低品質にすること",
+          "機能を減らすことだけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "必要な学習を得られる範囲を考えます。低品質を目的にはしません。"
+      },
+      "caution": "低品質や機能の少なさ自体を目的にしない。顧客から学ぶために必要な範囲を考える。",
+      "references": [
+        {
+          "title": "Eric Ries: Lean Startup principles",
+          "url": "https://theleanstartup.com/principles",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-13"
     }
   ]
 }
