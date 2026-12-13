@@ -451,6 +451,147 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-12"
+    },
+    {
+      "id": "business-008",
+      "topic_key": "business-008-poc",
+      "title": "PoCって何？まず実現できるか確かめる",
+      "primaryTermIds": [
+        "poc"
+      ],
+      "learningObjective": "考えた仕組みや仮説の実現性などを検証する",
+      "englishNames": [
+        {
+          "text": "PoC = Proof of Concept",
+          "meaning": "考えた仕組みや仮説の実現性などを検証する"
+        }
+      ],
+      "classificationAxis": "仮説検証",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PoCって何？",
+          "narration": "ピー・オー・シーって何？考えた仕組みが実現できるか、まず小さく確かめる検証です。",
+          "onScreen": [
+            "PoCって何？",
+            "考えた仕組みを小さく確かめる"
+          ],
+          "diagram": "考えた仕組み → 小さく検証",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "考えた仕組み",
+            "小さく検証"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Proof of Concept",
+          "narration": "プルーフ・オブ・コンセプトの略。プルーフは立証、コンセプトは概念や構想です。",
+          "onScreen": [
+            "Proof of Concept",
+            "Proof＝立証",
+            "Concept＝概念・構想"
+          ],
+          "diagram": "Proof：立証 → Concept：概念・構想",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Proof：立証",
+            "Concept：概念・構想"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のアプリ",
+          "narration": "例えば、紙の予約表を写真から読み取るアプリ。作り込む前に、数種類の写真で、必要な情報を読み取れるか確かめます。",
+          "onScreen": [
+            "架空のアプリ",
+            "写真→予約情報を読み取れる？"
+          ],
+          "diagram": "予約表の写真 → 読み取りを試す → 結果を確認",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "予約表の写真",
+            "読み取りを試す",
+            "結果を確認"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "条件と確かめ方を先に決める",
+          "narration": "ここでは、どんな条件で、何ができたら次へ進むかを先に決めます。できた例だけでなく、うまくいかない条件も見ます。",
+          "onScreen": [
+            "条件と確かめ方を先に決める",
+            "うまくいかない場合も確認"
+          ],
+          "diagram": "できた条件 → できなかった条件",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "できた条件",
+            "できなかった条件"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "この例だけでは、継続需要までは未確認",
+          "narration": "この写真の例だけでは、お客さんが使い続けるかまでは分かりません。確かめたい構想を小さく検証する。それが、ピー・オー・シーの考え方です。",
+          "onScreen": [
+            "この例だけでは、継続需要までは未確認",
+            "保存して見返す"
+          ],
+          "diagram": "構想を確かめる → この例では継続需要は未確認",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "構想を確かめる",
+            "この例では継続需要は未確認"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "このPoCの例で確かめるのは？",
+        "options": [
+          "必要な予約情報を写真から読めるか",
+          "全ての顧客が必ず買うか",
+          "必ず利益が出るか"
+        ],
+        "correctIndex": 0,
+        "explanation": "この例は読み取りの実現性を検証します。需要や利益が実証されたという意味ではありません。"
+      },
+      "caution": "この回は技術的な実現性検証の例。PoCを技術のみの概念や固定工程に限定しない。",
+      "references": [
+        {
+          "title": "AWS: Development and architecting",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-14"
     }
   ]
 }
