@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { backupWindow, backupDecision, countOnTimeRuns, checkBackup } from "./backup-gate.mjs";
 
-for (const [slot, opening] of [[510, "23:00"], [495, "22:45"]]) {
+for (const [slot, opening] of [[510, "22:45"], [495, "22:45"]]) {
   test(`broadcast-day boundaries at slot ${slot}`, () => {
     for (const [when, day] of [
       ["2026-12-02T09:01:00+09:00", "2026-12-02"],
@@ -35,7 +35,7 @@ test("only the broadcast window's on-time runs count, across all pages", () => {
   const window = backupWindow(new Date("2026-12-03T08:29:00+09:00"), 510);
   const onTime = (created_at) => ({ display_title: "Daily Coffee Video (on time)", created_at });
   const pages = [
-    { workflow_runs: [onTime(window.until), onTime("2026-12-01T22:59:59Z")] },
+    { workflow_runs: [onTime(window.until), onTime("2026-12-01T22:44:59Z")] },
     { workflow_runs: [{ display_title: "Daily Coffee Video", created_at: window.since }, onTime(window.since)] },
   ];
   assert.equal(countOnTimeRuns(pages, window), 1);
@@ -62,4 +62,18 @@ test("an expired backup queries the missed day's runs before deciding red or gre
 
 test("a failed history query stops the backup instead of guessing", () => {
   assert.throws(() => checkBackup({ env: { GITHUB_REPOSITORY: "test/repo" }, exec: () => { throw new Error("network down"); } }), /network down/);
+});
+
+test("new backup recognizes both the old and new clock, and a stale backup cannot post tomorrow early", () => {
+  const window = backupWindow(new Date("2026-12-13T09:03:00+09:00"));
+  assert.equal(window.day, "2026-12-13");
+  for (const at of ["08:15", "08:30"]) {
+    assert.equal(countOnTimeRuns([{ workflow_runs: [{ display_title: "Daily (on time)", created_at: `2026-12-13T${at}:00+09:00` }] }], window), 1);
+  }
+  assert.equal(backupDecision(window, 0).skip, false);
+  const stale = backupWindow(new Date("2026-12-14T08:29:00+09:00"));
+  assert.equal(stale.day, "2026-12-13");
+  assert.equal(countOnTimeRuns([{workflow_runs: [{display_title: "Daily (on time)", created_at: "2026-12-14T08:15:00+09:00"}]}], stale), 0);
+  assert.deepEqual([backupDecision(stale, 0).skip, backupDecision(stale, 0).red], [true, true]);
+  assert.throws(() => checkBackup({ env: { GITHUB_REPOSITORY: "test/repo" }, exec: () => { throw Error("unavailable"); } }), /unavailable/);
 });

@@ -132,7 +132,7 @@ jobs:
           FORCE: ${{ inputs.force }}
           IG_AUTO_RETRY: ${{ vars.IG_AUTO_RETRY }}
           IG_AUTO_RETRY_SKIP: ${{ vars.IG_AUTO_RETRY_SKIP }}
-        run: node scripts/ig-auto-retry.mjs gate --records=data/performance-history.json --post-time=08:15 --last-slot="52 11 * * *" --force="$FORCE" ${INPUT_DATE:+"--date=$INPUT_DATE"}
+        run: node scripts/ig-auto-retry.mjs gate --records=data/performance-history.json --post-time=08:30 --safety-time=08:15 --last-slot="52 11 * * *" --force="$FORCE" ${INPUT_DATE:+"--date=$INPUT_DATE"}
 
       - name: Install dependencies
         if: steps.gate.outputs.go == 'true'
@@ -187,7 +187,7 @@ jobs:
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           DATE: ${{ steps.gate.outputs.stamp }}
-        run: node scripts/ig-auto-retry.mjs check --file="output/aitools-${DATE}.mp4" --captions=output/captions.json --stamp="$DATE" --post-time=08:15
+        run: node scripts/ig-auto-retry.mjs check --file="output/aitools-${DATE}.mp4" --captions=output/captions.json --stamp="$DATE" --post-time=08:30 --safety-time=08:15
 
       - name: Count this automatic attempt (before the upload — a crash still counts; a spent day stops here)
         id: count
