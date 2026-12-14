@@ -451,6 +451,153 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-12"
+    },
+    {
+      "id": "business-009",
+      "topic_key": "business-009-pmf",
+      "title": "PMFって何？製品が市場の需要に合うこと",
+      "primaryTermIds": [
+        "pmf"
+      ],
+      "learningObjective": "製品と市場の需要が適合すること",
+      "englishNames": [
+        {
+          "text": "PMF = Product-Market Fit",
+          "meaning": "製品と市場の需要が適合すること"
+        }
+      ],
+      "classificationAxis": "製品と市場の関係",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "PMFって何？",
+          "narration": "ピー・エム・エフって何？作った製品が、市場の強い需要に合っていることです。",
+          "onScreen": [
+            "PMFって何？",
+            "製品と市場の需要が合う"
+          ],
+          "diagram": "製品 → 市場の需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "市場の需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "適合"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "Product-Market Fit",
+          "narration": "プロダクト・マーケット・フィットの略。プロダクトは製品、マーケットは市場、フィットは合う、という意味です。",
+          "onScreen": [
+            "Product-Market Fit",
+            "製品・市場・適合"
+          ],
+          "diagram": "Product：製品 → Market：市場 → Fit：適合",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "Product：製品",
+            "Market：市場",
+            "Fit：適合"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "例えば、予約アプリを使ったお店が、何度も戻り、仕事に使い、料金を払う。そうした行動から、必要とされているかを調べます。",
+          "onScreen": [
+            "架空の予約アプリ",
+            "繰り返し使われる？"
+          ],
+          "diagram": "使う → 戻って使う → 料金を払う",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "使う",
+            "戻って使う",
+            "料金を払う"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "注目と、継続する需要を分ける",
+          "narration": "一度たくさん見られただけでは、使い続ける価値までは分かりません。誰に、どんな需要が続いているかを見ます。",
+          "onScreen": [
+            "注目と、継続する需要を分ける"
+          ],
+          "diagram": "一度の注目 → 継続する需要",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "一度の注目",
+            "継続する需要"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "万能の達成数値はない",
+          "narration": "何人なら達成、と一律に決まるものではありません。製品と市場の需要が合っているか。ピー・エム・エフは、その関係を表す言葉です。",
+          "onScreen": [
+            "万能の達成数値はない",
+            "製品と市場の関係"
+          ],
+          "diagram": "製品 → 強い需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "強い需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "PMF"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PMFを見る時に確かめたいのは？",
+        "options": [
+          "対象顧客の強い需要が続いているか",
+          "一度だけ大量に見られたか",
+          "機能の数だけ"
+        ],
+        "correctIndex": 0,
+        "explanation": "継続利用などを含む証拠を見ます。一つの行動や数値で全事業を判定するわけではありません。"
+      },
+      "caution": "一度のバズや一つの数値で普遍的に判定しない。",
+      "references": [
+        {
+          "title": "YC: The real product market fit",
+          "url": "https://www.ycombinator.com/blog/the-real-product-market-fit/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-15"
     }
   ]
 }
