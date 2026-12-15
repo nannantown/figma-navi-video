@@ -598,6 +598,173 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-15"
+    },
+    {
+      "id": "business-010",
+      "topic_key": "business-010-mvp-poc-pmf",
+      "title": "MVP・PoC・PMF、何が違う？",
+      "primaryTermIds": [
+        "mvp",
+        "poc",
+        "pmf"
+      ],
+      "learningObjective": "製品・検証・市場との適合を分けて見る",
+      "englishNames": [
+        {
+          "text": "MVP = Minimum Viable Product",
+          "meaning": "顧客から学ぶための最小限の製品"
+        },
+        {
+          "text": "PoC = Proof of Concept",
+          "meaning": "構想を確かめる検証"
+        },
+        {
+          "text": "PMF = Product-Market Fit",
+          "meaning": "製品と市場の適合"
+        }
+      ],
+      "classificationAxis": "概念の役割の違い",
+      "fictionalExample": true,
+      "fictionalNote": "例は説明用の架空ケースです。結果や需要を保証するものではありません。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "MVP・PoC・PMF",
+          "narration": "エム・ブイ・ピー、ピー・オー・シー、ピー・エム・エフ。三つとも同じ試作品の名前、ではありません。",
+          "onScreen": [
+            "MVP・PoC・PMF",
+            "何を表す言葉？"
+          ],
+          "diagram": "MVP → PoC → PMF",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "MVP",
+            "PoC",
+            "PMF"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "PoC：Proof of Concept",
+          "narration": "ピー・オー・シーは、構想を確かめる検証。例えば、写真から予約情報を読み取れるか、小さく試します。",
+          "onScreen": [
+            "PoC：Proof of Concept",
+            "構想を確かめる検証"
+          ],
+          "diagram": "構想 → 検証",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "構想",
+            "検証"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "MVP：Minimum Viable Product",
+          "narration": "エム・ブイ・ピーは、顧客から学ぶための最小限の製品。必要な機能を用意して、使われ方から学びます。",
+          "onScreen": [
+            "MVP：Minimum Viable Product",
+            "顧客から学ぶための製品",
+            "説明用の架空例"
+          ],
+          "diagram": "最小限の製品 → 顧客から学ぶ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "最小限の製品",
+            "顧客から学ぶ"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "PMF：Product-Market Fit",
+          "narration": "ピー・エム・エフは、製品と市場の需要が合っていること。作れたかだけでなく、必要とされているかを見る言葉です。",
+          "onScreen": [
+            "PMF：Product-Market Fit",
+            "製品と市場の適合"
+          ],
+          "diagram": "製品 → 市場の需要",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "製品",
+            "市場の需要"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "適合"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "PoC＝検証",
+          "narration": "検証、製品、市場との関係。三つは役割が違い、必ず同じ順に進むとは限りません。この違いを保存して整理しましょう。",
+          "onScreen": [
+            "PoC＝検証",
+            "MVP＝製品",
+            "PMF＝市場との適合"
+          ],
+          "diagram": "PoC：検証 → MVP：製品 → PMF：適合",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "PoC：検証",
+            "MVP：製品",
+            "PMF：適合"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "PMFが表すのは？",
+        "options": [
+          "製品と市場の適合",
+          "小さな試作品の名前だけ",
+          "全社共通の固定工程"
+        ],
+        "correctIndex": 0,
+        "explanation": "PoCは検証、MVPは学ぶための製品、PMFは市場との適合という違いがあります。"
+      },
+      "caution": "PoC→MVP→PMFを全ての事業の固定工程として教えない。",
+      "references": [
+        {
+          "title": "Eric Ries: Lean Startup principles",
+          "url": "https://theleanstartup.com/principles",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "AWS: Development and architecting",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-architecting.html",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        },
+        {
+          "title": "YC: The real product market fit",
+          "url": "https://www.ycombinator.com/blog/the-real-product-market-fit/",
+          "checkedOn": "2026-12-06",
+          "claimScope": "正式名・基本定義・適用範囲。架空例と図の構成は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-06",
+        "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-16"
     }
   ]
 }
