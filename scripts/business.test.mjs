@@ -16,12 +16,14 @@ const root = new URL("../", import.meta.url).pathname;
 const stock = JSON.parse(readFileSync(new URL("../data/business-stock.json", import.meta.url), "utf8"));
 const clone = (v) => structuredClone(v);
 const today = "2026-12-07", yesterday = "2026-12-06";
+// Stock may be reviewed after the fixture date; validate it as of its latest checkedOn.
+const stockToday = stock.episodes.reduce((latest, e) => e.editorialReview.checkedOn > latest ? e.editorialReview.checkedOn : latest, today);
 const episode = () => ({ ...clone(stock.episodes[0]), date: today });
 const posted = (e, extra = {}) => ({ date: e.date, genre: BUSINESS_GENRE, videoId: "known-youtube", business: toBusinessVideoData(e, { fallback: true }).business, ...extra });
 
 test("only reviewed business stock passes the separate content contract", () => {
   assert.ok(stock.episodes.length >= 10);
-  for (const e of stock.episodes) assert.deepEqual(validateBusinessEpisode(e, { today, requireDate: false }), [], e.id);
+  for (const e of stock.episodes) assert.deepEqual(validateBusinessEpisode(e, { today: stockToday, requireDate: false }), [], e.id);
   assert.equal(new Set(stock.episodes.map((e) => e.id)).size, stock.episodes.length);
   assert.equal(new Set(stock.episodes.map((e) => e.topic_key)).size, stock.episodes.length);
 });
@@ -166,8 +168,8 @@ test("every active lesson has platform-safe captions and explicit non-proposal s
     assert.equal(raw.editorialReview.status, "reviewed");
     assert.equal(Object.hasOwn(raw, "publicationReady"), false);
     assert.equal(Object.hasOwn(raw, "status"), false);
-    const e = { ...raw, date: today };
-    const c = buildBusinessCaptions(toBusinessVideoData(e), { today });
+    const e = { ...raw, date: stockToday };
+    const c = buildBusinessCaptions(toBusinessVideoData(e), { today: stockToday });
     assert.ok(c.youtube.title.length <= 100, e.id);
     assert.ok(Buffer.byteLength(c.youtube.description) <= 5000, e.id);
     assert.ok([...c.instagram].length <= 2200, e.id);
