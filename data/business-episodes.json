@@ -765,6 +765,151 @@
         "note": "BPOから始める平易な入口。全10本の基本概念・一次資料を独立レビューし修正確認済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-16"
+    },
+    {
+      "id": "business-011",
+      "topic_key": "business-011-cac",
+      "title": "CACって何？1人のお客さんを迎える費用",
+      "primaryTermIds": [
+        "cac"
+      ],
+      "learningObjective": "新しいお客さんを1人迎えるための費用",
+      "englishNames": [
+        {
+          "text": "CAC = Customer Acquisition Cost",
+          "meaning": "新しいお客さんを1人迎えるための費用"
+        }
+      ],
+      "classificationAxis": "顧客獲得にかかる費用",
+      "fictionalExample": true,
+      "fictionalNote": "金額や人数は説明のための架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "お客さんを迎える費用",
+          "narration": "新しいお客さんを増やすには、広告などに費用がかかります。1人に来てもらうのに平均していくらかかったかを表すのが、シー・エー・シーです。",
+          "onScreen": [
+            "新規顧客1人あたりの費用"
+          ],
+          "diagram": "獲得費用を新規顧客数で割る",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "獲得費用",
+            "新規顧客数",
+            "CAC"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "÷新規顧客数"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "名前の意味",
+          "narration": "カスタマーはお客さん、アクイジションは獲得、コストは費用。つまり、新しいお客さんに来てもらうための費用です。",
+          "onScreen": [
+            "CAC = Customer Acquisition Cost",
+            "お客さん・獲得・費用"
+          ],
+          "diagram": "正式名の言葉の意味",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "Customer",
+            "Acquisition",
+            "Cost"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の例",
+          "narration": "架空の例です。1か月の広告などの獲得費用が30万円で、新しいお客さんが100人なら、1人あたり3,000円になります。",
+          "onScreen": [
+            "架空の例",
+            "30万円 ÷ 100人 = 3,000円"
+          ],
+          "diagram": "費用を人数で割る",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "30万円",
+            "100人",
+            "3,000円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "÷100人"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "比べる前に",
+          "narration": "比べるときは、同じ期間で見てください。広告だけの費用か、人件費も入れた費用か。新しいお客さんの数え方も、同じにしましょう。",
+          "onScreen": [
+            "期間・費用範囲・顧客の定義"
+          ],
+          "diagram": "そろえる前提",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "期間",
+            "費用範囲",
+            "顧客の定義"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "シー・エー・シーは、新しいお客さんに1人来てもらうための費用です。広告だけか、人件費も入れたかも、一緒に見てください。",
+          "onScreen": [
+            "CAC = 獲得費用 ÷ 新規顧客数"
+          ],
+          "diagram": "計算のまとめ",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "獲得費用",
+            "新規顧客数",
+            "CAC"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "÷新規顧客数"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "同じ1か月の獲得費用が30万円、新規顧客が100人ならCACはいくら？",
+        "options": [
+          "300円",
+          "3,000円",
+          "30,000円"
+        ],
+        "correctIndex": 1,
+        "explanation": "30万円を100人で割ると、1人あたり3,000円です。"
+      },
+      "caution": "期間、含める費用、新規顧客の数え方をそろえる。費用の範囲が違えば数字も変わる。",
+      "references": [
+        {
+          "title": "AMA: Customer Acquisition Cost Calculator",
+          "url": "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+          "checkedOn": "2026-12-15",
+          "claimScope": "正式名、同期間の獲得費用を新規顧客数で割る式、費用範囲と顧客定義をそろえる注意。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-17"
     }
   ]
 }
