@@ -910,6 +910,154 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-17"
+    },
+    {
+      "id": "business-012",
+      "topic_key": "business-012-ltv",
+      "title": "LTVって何？1人のお客さんから得る価値",
+      "primaryTermIds": [
+        "ltv"
+      ],
+      "learningObjective": "お客さんとの付き合い全体で得る価値",
+      "englishNames": [
+        {
+          "text": "LTV = Lifetime Value",
+          "meaning": "お客さんとの付き合い全体で得る価値"
+        }
+      ],
+      "classificationAxis": "顧客との関係全体の価値",
+      "fictionalExample": true,
+      "fictionalNote": "金額や人数は説明のための架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "一回だけでは見えない",
+          "narration": "何度も買ってくれるお客さんは、最初の買い物だけ見ても、全体は分かりません。お客さん1人が、付き合い全体で平均いくら買ってくれるか。その価値を表すのが、エル・ティー・ブイです。",
+          "onScreen": [
+            "付き合い全体で得る価値"
+          ],
+          "diagram": "続く買い物をまとめて見る",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "初回",
+            "継続",
+            "全体の価値"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "名前の意味",
+          "narration": "ライフタイムは、ここではお客さんとの付き合い全体の期間。バリューは価値です。つまり、一回きりではなく、付き合い全体で見る数字です。",
+          "onScreen": [
+            "LTV = Lifetime Value",
+            "付き合い全体・価値"
+          ],
+          "diagram": "名前の意味",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "Lifetime",
+            "Value"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の例",
+          "narration": "数字は作った例です。月1,000円の買い物が平均10か月続くなら、売上で見ると1万円。売上のうち、仕入れなどを引いた残り（粗利）の割合、粗利率が50パーセントなら、粗利で見ると5,000円です。",
+          "onScreen": [
+            "架空の例",
+            "売上 1,000×10か月=10,000円",
+            "粗利 10,000×50%=5,000円"
+          ],
+          "diagram": "売上と粗利の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "月1,000円",
+            "売上10,000円",
+            "粗利5,000円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "×10か月"
+            },
+            {
+              "from": 1,
+              "to": 2,
+              "label": "×50%"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "何を価値とする？",
+          "narration": "売上で見た数字と、粗利で見た数字は別物です。どちらで計算したか、はっきり言いましょう。何か月続くと見込むかでも、結果は変わります。",
+          "onScreen": [
+            "売上で見る・粗利で見る",
+            "続く期間の見込み"
+          ],
+          "diagram": "計算の前提を確認",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "売上で見る",
+            "粗利で見る",
+            "続く期間"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "エル・ティー・ブイは、お客さんとの付き合い全体で得る価値です。何回買うか、どれくらい続くか、売上と粗利のどちらで見るかも確かめてください。",
+          "onScreen": [
+            "LTV：関係全体で得る価値"
+          ],
+          "diagram": "関係全体を見る",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "買う回数",
+            "続く期間",
+            "売上か粗利か"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "月1,000円の購入が平均10か月続き、粗利率が50%なら、粗利で見たLTVは？",
+        "options": [
+          "1,000円",
+          "10,000円",
+          "5,000円"
+        ],
+        "correctIndex": 2,
+        "explanation": "売上は1,000円×10か月で10,000円。その50%の粗利は5,000円です。"
+      },
+      "caution": "売上で見た数字か粗利で見た数字かをはっきりさせる。続く期間の見込みによって数字は変わる。",
+      "references": [
+        {
+          "title": "AMA: Customer Lifetime Value Guide & Calculator",
+          "url": "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+          "checkedOn": "2026-12-15",
+          "claimScope": "正式名、顧客との関係全体を見る考え方、売上ベースと粗利（貢献）ベースの区別、頻度と継続期間の入力。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-18"
     }
   ]
 }
