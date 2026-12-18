@@ -1058,6 +1058,153 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-18"
+    },
+    {
+      "id": "business-013",
+      "topic_key": "business-013-cac-ltv",
+      "title": "CACとLTV、集める費用と得る価値",
+      "primaryTermIds": [
+        "cac",
+        "ltv"
+      ],
+      "learningObjective": "獲得費用と関係全体の価値の比較",
+      "englishNames": [
+        {
+          "text": "CAC = Customer Acquisition Cost",
+          "meaning": "新しいお客さんを1人迎えるための費用"
+        },
+        {
+          "text": "LTV = Lifetime Value",
+          "meaning": "お客さんとの付き合い全体で得る価値"
+        }
+      ],
+      "classificationAxis": "獲得費用と関係全体の価値の比較",
+      "fictionalExample": true,
+      "fictionalNote": "金額や人数は説明のための架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "3,000円は高い？",
+          "narration": "お客さんを1人集めるのに3,000円。高いかどうかは、それだけでは判断しにくいですね。付き合い全体で得る価値と並べてみましょう。",
+          "onScreen": [
+            "架空の例",
+            "獲得費用3,000円は高い？"
+          ],
+          "diagram": "費用と価値を比較",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "獲得費用",
+            "関係全体の価値"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "二つの名前",
+          "narration": "シー・エー・シーはお客さんを集める費用、エル・ティー・ブイは付き合い全体の価値です。",
+          "onScreen": [
+            "CAC = Customer Acquisition Cost",
+            "LTV = Lifetime Value"
+          ],
+          "diagram": "二つの指標",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "CAC：獲得費用",
+            "LTV：関係全体の価値"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の例",
+          "narration": "たとえば、架空のお店でシー・エー・シーが3,000円、粗利で見たエル・ティー・ブイが5,000円なら、その差は2,000円です。",
+          "onScreen": [
+            "架空の例",
+            "粗利で見たLTV 5,000円 − CAC 3,000円",
+            "= 差 2,000円"
+          ],
+          "diagram": "価値から獲得費用を引く",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "粗利LTV 5,000円",
+            "CAC 3,000円",
+            "差 2,000円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−3,000円"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "差だけでは決まらない",
+          "narration": "この差には、ほかの費用や、元が取れるまでの時間は入っていません。比べるときは、同じ時期に集めた、似たお客さん同士で見てください。集める期間と、付き合いが続く期間は、長さが別々です。",
+          "onScreen": [
+            "ほかの費用・元が取れるまでの時間",
+            "同じ時期に集めたお客さんで比べる"
+          ],
+          "diagram": "比較するときの確認",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "同じ時期に集めたお客さん",
+            "付き合いの期間",
+            "ほかの費用",
+            "元が取れるまでの時間"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "集める費用と、付き合い全体で得る価値を、並べて考えてください。エル・ティー・ブイがシー・エー・シーの何倍あれば安心か、という決まった目安はありません。会社やお店の事情も見て決めます。",
+          "onScreen": [
+            "費用と価値を並べる",
+            "決まった目安はない"
+          ],
+          "diagram": "比較のまとめ",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "CAC",
+            "LTV",
+            "会社やお店の事情"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "CACが3,000円、粗利で見たLTVが5,000円のとき、差について正しい説明は？",
+        "options": [
+          "差は2,000円だが、ほかの費用や元が取れるまでの時間は別に考える",
+          "差は2,000円なので、必ず利益が確定する",
+          "差は8,000円である"
+        ],
+        "correctIndex": 0,
+        "explanation": "5,000円から3,000円を引くと2,000円です。ほかの費用や、元が取れるまでの時間も確認します。"
+      },
+      "caution": "同じ時期に集めた同じ種類のお客さんで比べる。ほかの費用や元が取れるまでの時間は別に考え、決まった目安はない。",
+      "references": [
+        {
+          "title": "AMA: Customer Acquisition Cost Calculator",
+          "url": "https://www.ama.org/toolkits/ama-customer-acquisition-cost-calculator/",
+          "checkedOn": "2026-12-15",
+          "claimScope": "正式名、同期間の獲得費用を新規顧客数で割る式、費用範囲と顧客定義をそろえる注意。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "AMA: Customer Lifetime Value Guide & Calculator",
+          "url": "https://www.ama.org/toolkits/ama-lifetime-value-calculator/",
+          "checkedOn": "2026-12-15",
+          "claimScope": "正式名、付き合い全体で得る価値、売上と粗利（貢献）の区別、LTVとCACの比較・元が取れるまでの時間への言及。差の読み方、同じ時期に集めたお客さんで比べる注意、決まった目安がないという判断は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-19"
     }
   ]
 }
