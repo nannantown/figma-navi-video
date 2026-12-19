@@ -1205,6 +1205,169 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-19"
+    },
+    {
+      "id": "business-014",
+      "topic_key": "business-014-profit",
+      "title": "会社の利益って何？売上が全部残るわけではない",
+      "primaryTermIds": [
+        "revenue",
+        "expense",
+        "profit"
+      ],
+      "learningObjective": "同じ期間の売上からすべての費用を引いた純利益",
+      "englishNames": [
+        {
+          "text": "Revenue",
+          "meaning": "売上"
+        },
+        {
+          "text": "Expenses",
+          "meaning": "費用"
+        },
+        {
+          "text": "Profit",
+          "meaning": "利益"
+        }
+      ],
+      "classificationAxis": "売上と費用の差",
+      "fictionalExample": true,
+      "fictionalNote": "金額は架空の店の1か月の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "売上と利益",
+          "narration": "お店の売上が100万円でも、そのまま全部が残るわけではありません。売れた商品の原価や、家賃などの費用がかかるからです。",
+          "onScreen": [
+            "架空の例",
+            "売上100万円は全部残る？"
+          ],
+          "diagram": "売上と費用を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "売上",
+            "費用"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "英語では",
+          "narration": "売上はレベニュー、費用はエクスペンシズ、利益はプロフィット。同じ期間の売上から、すべての費用を引いた利益を、純利益と呼びます。",
+          "onScreen": [
+            "Revenue＝売上",
+            "Expenses＝費用",
+            "Profit＝利益"
+          ],
+          "diagram": "売上から費用を引く",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上",
+            "すべての費用",
+            "純利益"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−すべての費用"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の店",
+          "narration": "架空のお店で、1か月の売上が100万円。売れた商品の原価、家賃、税金など、すべての費用が80万円なら、純利益は20万円です。",
+          "onScreen": [
+            "架空の例",
+            "100万円−80万円＝20万円"
+          ],
+          "diagram": "1か月の売上と費用",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上100万円",
+            "すべての費用80万円",
+            "純利益20万円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−すべての費用"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "現金との違い",
+          "narration": "利益が出ていても、お金が入ってくる時期がずれることがあります。だから、利益と手元のお金が同じ額とは限りません。",
+          "onScreen": [
+            "純利益と手元のお金は別",
+            "入金時期のずれ"
+          ],
+          "diagram": "利益と現金の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "純利益",
+            "手元のお金"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "同じ期間で比べる",
+          "narration": "売上と純利益は別の数字です。売上も費用も、同じ期間の金額で比べてください。",
+          "onScreen": [
+            "同じ期間で比べる",
+            "売上−すべての費用＝純利益"
+          ],
+          "diagram": "利益の考え方",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上",
+            "すべての費用",
+            "純利益"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−すべての費用"
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "同じ月の売上が100万円、すべての費用が80万円なら、純利益はいくら？",
+        "options": [
+          "80万円",
+          "20万円",
+          "100万円"
+        ],
+        "correctIndex": 1,
+        "explanation": "同じ月の売上100万円から、すべての費用80万円を引くと、純利益は20万円です。"
+      },
+      "caution": "同じ期間の売上と費用を比べる。純利益と手元のお金は、入金時期のずれなどで同じ額とは限らない。",
+      "references": [
+        {
+          "title": "SEC: Beginners' Guide to Financial Statements",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "checkedOn": "2026-12-15",
+          "claimScope": "売上・費用・最終利益の関係、同じ期間で見る考え方、利益が出ても手元のお金とは別であること。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "SEC: What is an income statement?",
+          "url": "https://www.sec.gov/files/income-statement-building-blocks.pdf",
+          "checkedOn": "2026-12-15",
+          "claimScope": "Revenue−Expenses=Net Incomeの式。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-20"
     }
   ]
 }
