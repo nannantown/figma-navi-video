@@ -53,7 +53,9 @@
   },
   "20261219": {
     "attempts": 1,
-    "failures": [],
+    "failures": [
+      "ProcessingFailedError"
+    ],
     "lastAttemptAt": "2026-12-19T03:23:04.791Z"
   }
 }
