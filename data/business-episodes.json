@@ -1368,6 +1368,143 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-20"
+    },
+    {
+      "id": "business-015",
+      "topic_key": "business-015-subscription",
+      "title": "サブスクは「ソフト」の名前ではない",
+      "primaryTermIds": [
+        "subscription",
+        "saas"
+      ],
+      "learningObjective": "継続課金とソフトの提供方式の違い",
+      "englishNames": [
+        {
+          "text": "Subscription",
+          "meaning": "継続して払う仕組み"
+        },
+        {
+          "text": "SaaS = Software as a Service",
+          "meaning": "サービスとして提供されるソフトウェア"
+        }
+      ],
+      "classificationAxis": "課金の仕組みと提供方式の違い",
+      "fictionalExample": true,
+      "fictionalNote": "コーヒーの定期便とソフトの料金は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "サブスクとは",
+          "narration": "サブスクと聞くと、アプリを思い浮かべるかもしれません。でも、サブスクは継続して料金を払う仕組みのことです。",
+          "onScreen": [
+            "サブスク＝継続支払い"
+          ],
+          "diagram": "支払いの仕組み",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "使い続ける",
+            "継続して払う"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "英語の名前",
+          "narration": "サブスクリプションは継続払い。一方、サースはソフトウェア・アズ・ア・サービスの略です。インターネット上のソフトを使う形のことです。",
+          "onScreen": [
+            "Subscription＝継続払い",
+            "SaaS = Software as a Service"
+          ],
+          "diagram": "課金と提供の二つの軸",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "継続払い",
+            "ソフトの提供"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の定期便",
+          "narration": "たとえば架空のコーヒー定期便は、毎月払うサブスクです。でも、届くのはコーヒーなので、サースではありません。",
+          "onScreen": [
+            "架空の例",
+            "コーヒー定期便＝サブスク",
+            "SaaSではない"
+          ],
+          "diagram": "定期便を分類",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "サブスク",
+            "SaaSではない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "組み合わせ",
+          "narration": "架空のクラウド会計ソフトは、月額でも年額でも払えます。年額でも、繰り返し払って使い続ける形ならサブスクです。ソフトの届け方と、払う間隔は、別の話として考えてください。",
+          "onScreen": [
+            "架空の例",
+            "届け方：SaaS",
+            "支払い：月額・年額"
+          ],
+          "diagram": "提供方式と支払い",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "届け方：SaaS",
+            "支払い：月額",
+            "支払い：年額"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "二つの軸",
+          "narration": "サブスクはどう払うか、サースはソフトをどう届けるか。二つを分けて見ると、月額のサースも、年額のサースもあると分かります。",
+          "onScreen": [
+            "払い方と届け方は別"
+          ],
+          "diagram": "二つの問い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "どう払う？",
+            "どう届ける？"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "毎月料金を払ってコーヒーが届く架空の定期便は？",
+        "options": [
+          "SaaSだがサブスクではない",
+          "SaaSでもサブスクでもない",
+          "サブスクだがSaaSではない"
+        ],
+        "correctIndex": 2,
+        "explanation": "継続払いなのでサブスクですが、ソフトの提供ではないのでSaaSではありません。"
+      },
+      "caution": "サブスクリプションは払い方の仕組み、SaaSはソフトの届け方。二つを混同しない。",
+      "references": [
+        {
+          "title": "Stripe: How subscriptions work",
+          "url": "https://docs.stripe.com/billing/subscriptions/overview",
+          "checkedOn": "2026-12-15",
+          "claimScope": "継続支払いで商品・サービスへアクセスする仕組み。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "NIST: Software as a Service",
+          "url": "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+          "checkedOn": "2026-12-15",
+          "claimScope": "提供者のクラウド上のアプリを使う提供方式。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-21"
     }
   ]
 }
