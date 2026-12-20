@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "requiredFirstId": "business-001",
-  "note": "User-selected concrete-term entry: BPO first, then D2C, B2B/B2C/D2C, BizDev, PdM, SaaS, MVP, PoC, PMF and their differences (business-001 to 010), followed by CAC, LTV, their comparison, profit, subscription, gross profit, B2B/SaaS/subscription axes, value proposition, customer segment, and needs/wants (business-011 to 020, added 2026-12-15 from topics order 11-20). Only source/concept-reviewed content is admitted. Voice, duration and actual render must pass before every publication. Proposal draft/publicationReady fields are intentionally not carried into this active contract; editorialReview is its explicit source gate.",
+  "note": "User-selected concrete-term entry: BPO first, then D2C, B2B/B2C/D2C, BizDev, PdM, SaaS, MVP, PoC, PMF and their differences (business-001 to 010), followed by CAC, LTV, their comparison, profit, subscription, gross profit, B2B/SaaS/subscription axes, value proposition, customer segment, and needs/wants (business-011 to 020, added 2026-12-15 from topics order 11-20). Only source/concept-reviewed content is admitted. Voice, duration and actual render must pass before every publication. Proposal draft/publicationReady fields are intentionally not carried into this active contract; editorialReview is its explicit source gate. Business-021 to 030 added 2026-12-20 from topics order 21-30 (JTBD, B2G, C2C/P2P, marketplace, wholesale/retail, fixed/variable cost, contribution margin, break-even point, operating profit, cash flow).",
   "episodes": [
     {
       "id": "business-001",
@@ -3042,6 +3042,1470 @@
         "status": "reviewed",
         "checkedOn": "2026-12-15",
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-021",
+      "topic_key": "business-021-jtbd",
+      "title": "人は何を終わらせたくて買う？",
+      "primaryTermIds": [
+        "jtbd"
+      ],
+      "learningObjective": "Jobs to Be Doneを、状況の中で進めたいこととして捉える",
+      "englishNames": [
+        {
+          "text": "Jobs to Be Done",
+          "meaning": "ある状況で前に進めたいこと"
+        }
+      ],
+      "classificationAxis": "商品ではなく、状況と進めたいこと",
+      "fictionalExample": true,
+      "fictionalNote": "通勤中に買う飲み物と利用場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "機能の先",
+          "narration": "買われた理由は、機能の一覧だけでは分からないことがあります。その人がどんな状況で、何を前に進めたかったのかを見てみましょう。",
+          "onScreen": [
+            "機能の先にある理由"
+          ],
+          "diagram": "機能と理由を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "機能",
+            "買う理由"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "ジェイティービーディー、ジョブズ・トゥ・ビー・ダンは、ある状況で前に進めたいこと、という考え方です。人は商品そのものより、進めたいことを任せる相手のように、商品やサービスを選ぶと考えます。",
+          "onScreen": [
+            "JTBD = Jobs to Be Done",
+            "ある状況で前に進めたいこと"
+          ],
+          "diagram": "状況から進めたいことへ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "ある状況",
+            "進めたいこと"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の通勤",
+          "narration": "架空の例です。駅を出たら止まれず、仕事に着くまでに目を覚ましたい人が、蓋を閉められるコーヒーを買いました。進めたいのは、遅れずに、集中できる状態で仕事を始めることかもしれません。",
+          "onScreen": [
+            "架空の例",
+            "遅れず、集中して仕事を始めたい"
+          ],
+          "diagram": "状況と進めたいこと",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "止まれない朝",
+            "集中して仕事を始める"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "比べる相手",
+          "narration": "この見方では、比べる相手は同じコーヒーだけではありません。家で飲む、早く寝る、何も買わない、も候補になります。",
+          "onScreen": [
+            "比べる相手は広い",
+            "何もしない、も候補"
+          ],
+          "diagram": "候補を並べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "別のコーヒー",
+            "家で飲む",
+            "何も買わない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "仮説として書く",
+          "narration": "ただし、進めたいことは推測です。本人の話を聞くまでは、仮説として書き、事実と分けてください。",
+          "onScreen": [
+            "仮説として書く",
+            "本人の話で確かめる"
+          ],
+          "diagram": "仮説と事実を分ける",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "仮説",
+            "本人の話"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の通勤客が蓋を閉められるコーヒーを買った理由を考えるとき、まず見るのは？",
+        "options": [
+          "商品の仕様だけ",
+          "状況と、前に進めたいこと",
+          "値段だけ"
+        ],
+        "correctIndex": 1,
+        "explanation": "状況と前に進めたいことを見ると、機能の先にある買う理由を考えられます。"
+      },
+      "caution": "進めたいことは本人の話で確かめるまで仮説として扱い、事実と分ける。",
+      "references": [
+        {
+          "title": "Christensen Institute: What is Jobs to Be Done Theory?",
+          "url": "https://www.christenseninstitute.org/video/what-is-jobs-to-be-done-theory/",
+          "checkedOn": "2026-12-20",
+          "claimScope": "状況の中で進めたいことがジョブであり、人はそのために商品やサービスを雇うという定義。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-022",
+      "topic_key": "business-022-b2g",
+      "title": "企業に売るのと、行政に売るのは同じ？",
+      "primaryTermIds": [
+        "b2g"
+      ],
+      "learningObjective": "B2Gの取引相手が行政であることと、公共調達の条件は個別確認が必要なこと",
+      "englishNames": [
+        {
+          "text": "Business to Government",
+          "meaning": "企業から行政へ"
+        }
+      ],
+      "classificationAxis": "取引相手が企業か、消費者か、行政か",
+      "fictionalExample": true,
+      "fictionalNote": "市役所へ文具を納める会社は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "役所もお客さん",
+          "narration": "役所や自治体も、文具やシステムを買うお客さんです。では、これは企業向けでしょうか、消費者向けでしょうか。",
+          "onScreen": [
+            "役所もお客さん"
+          ],
+          "diagram": "取引相手を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "企業",
+            "行政"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "ビー・トゥ・ジーは、ビジネス・トゥ・ガバメント。企業が、政府や自治体などの行政に、商品やサービスを売る取引です。",
+          "onScreen": [
+            "B2G = Business to Government",
+            "企業から行政へ"
+          ],
+          "diagram": "企業から行政へ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "企業",
+            "行政"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の納品",
+          "narration": "架空の例です。文具会社が市役所に紙やペンを納めるなら、相手は行政なのでビー・トゥ・ジーです。同じ文具を会社に売れば企業向け、個人に売れば消費者向けです。",
+          "onScreen": [
+            "架空の例",
+            "市役所へ納品＝B2G"
+          ],
+          "diagram": "相手で呼び方が変わる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "会社へ B2B",
+            "個人へ B2C",
+            "市役所へ B2G"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "買い方の違い",
+          "narration": "行政の購入では、公平な手続きや、入札・資格・書類の条件が定められていることがあります。条件は自治体や案件ごとに違います。",
+          "onScreen": [
+            "手続きと条件を確認",
+            "案件ごとに違う"
+          ],
+          "diagram": "条件を確認する",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "入札・資格・書類",
+            "案件ごとに確認"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "ビー・トゥ・ジーは、売るものではなく、相手が行政であることを表します。条件を決めつけず、案件ごとに確かめます。",
+          "onScreen": [
+            "相手が行政＝B2G",
+            "条件は案件ごとに確認"
+          ],
+          "diagram": "相手で分ける",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "企業向け",
+            "行政向け"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の会社が市役所に文具を納める取引は？",
+        "options": [
+          "B2C",
+          "B2G",
+          "D2C"
+        ],
+        "correctIndex": 1,
+        "explanation": "相手が行政なので、Business to Government、つまりB2Gです。"
+      },
+      "caution": "公共調達の資格・入札・書類の条件は自治体や案件ごとに個別確認する。",
+      "references": [
+        {
+          "title": "Investopedia: Business to Government (B2G)",
+          "url": "https://www.investopedia.com/terms/b/business-to-government.asp",
+          "checkedOn": "2026-12-20",
+          "claimScope": "B2Gが行政機関への商品・サービスの販売であること。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "OECD: Unpacking E-commerce",
+          "url": "https://www.oecd.org/en/publications/unpacking-e-commerce_23561431-en/full-report/component-5.html",
+          "checkedOn": "2026-12-20",
+          "claimScope": "消費者・企業・政府の組み合わせで取引関係を表す考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-023",
+      "topic_key": "business-023-c2c-p2p",
+      "title": "C2CとP2Pは、同じ見方？",
+      "primaryTermIds": [
+        "c2c",
+        "p2p"
+      ],
+      "learningObjective": "商取引ではC2CとP2Pが個人同士の取引を指して重なって使われることが多いこと",
+      "englishNames": [
+        {
+          "text": "Consumer to Consumer",
+          "meaning": "消費者から消費者へ"
+        },
+        {
+          "text": "Peer to Peer",
+          "meaning": "対等な相手同士で"
+        }
+      ],
+      "classificationAxis": "消費者同士という当事者と、対等な相手同士がつながる形",
+      "fictionalExample": true,
+      "fictionalNote": "個人同士で中古品を売買する場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "個人同士の売買",
+          "narration": "個人が、使わなくなった物を別の個人に売ります。ただし、売り手は運営会社ではありません。運営会社は、相手を見つけて取引する場所や支払いの仕組みを用意しています。",
+          "onScreen": [
+            "架空の例",
+            "個人から個人へ"
+          ],
+          "diagram": "売り手と買い手",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "個人の売り手",
+            "個人の買い手"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "二つの正式名",
+          "narration": "シー・トゥ・シーは、コンシューマー・トゥ・コンシューマー、消費者から消費者へ。ピー・トゥ・ピーは、ピア・トゥ・ピア、対等な相手同士で、という意味です。商取引では、どちらも個人同士の取引を指して重なって使われることが多い言葉です。",
+          "onScreen": [
+            "Consumer to Consumer：消費者から消費者へ",
+            "Peer to Peer：対等な相手同士で"
+          ],
+          "diagram": "二つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "C2C",
+            "P2P"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "重なる例",
+          "narration": "架空の例では、中古品の売買は消費者同士の取引なのでシー・トゥ・シーで、個人同士がつながる形なのでピー・トゥ・ピーとも言えます。",
+          "onScreen": [
+            "架空の例",
+            "C2CでもP2Pでもある"
+          ],
+          "diagram": "重なりを示す",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "C2C",
+            "中古品の売買",
+            "P2P"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 2,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "運営会社の場所",
+          "narration": "運営会社は、多くの場合、物を自分で売るのではなく、取引する場所や支払い、評価の仕組みを用意します。運営会社自身が消費者へ売る分は、企業から消費者への取引として分けて考えます。",
+          "onScreen": [
+            "運営会社は仕組みを用意",
+            "自社販売は別に見る"
+          ],
+          "diagram": "運営会社の役割",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "運営会社の仕組み",
+            "個人同士の取引"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "使い分け",
+          "narration": "シー・トゥ・シーは消費者同士という当事者を、ピー・トゥ・ピーは対等な相手同士がつながる形を強調します。商取引の外では、ピー・トゥ・ピーに別の技術的な意味もあります。",
+          "onScreen": [
+            "C2C：消費者同士",
+            "P2P：対等な相手同士"
+          ],
+          "diagram": "見方の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引の当事者",
+            "つながり方"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の個人同士の中古品売買について、正しいのは？",
+        "options": [
+          "C2CでもP2Pでもあり得る",
+          "運営会社が必ず売り手になる",
+          "企業同士の取引である"
+        ],
+        "correctIndex": 0,
+        "explanation": "消費者同士の取引であり、個人同士のつながり方でもあるため、両方に当てはまり得ます。"
+      },
+      "caution": "商取引ではC2CとP2Pは重なって使われることが多く、運営会社自身の販売は分けて見る。P2Pには技術分野など別の意味もある。",
+      "references": [
+        {
+          "title": "OECD: The role of online marketplaces in enhancing consumer protection",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/the-role-of-online-marketplaces-in-enhancing-consumer-protection_428e4090/ddca0e2e-en.pdf",
+          "checkedOn": "2026-12-20",
+          "claimScope": "オンラインマーケットプレイスが買い手と売り手を結び、C2C取引も含むこと。P2Pの言い換えと架空例は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-024",
+      "topic_key": "business-024-marketplace",
+      "title": "架空フリマの「売上」は誰のもの？",
+      "primaryTermIds": [
+        "marketplace",
+        "platform"
+      ],
+      "learningObjective": "取引総額と運営会社の売上を分け、手数料が運営の売上になる例を計算する",
+      "englishNames": [
+        {
+          "text": "Marketplace",
+          "meaning": "売り手と買い手が出会う市場"
+        },
+        {
+          "text": "Platform",
+          "meaning": "取引の土台"
+        }
+      ],
+      "classificationAxis": "取引の総額か、運営会社が売上として数える分か",
+      "fictionalExample": true,
+      "fictionalNote": "取引総額100万円、手数料10%のフリマは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "取引総額100万円",
+          "narration": "架空のフリマで、ある1か月の取引総額が100万円でした。これは、運営会社の売上が100万円ということでしょうか。",
+          "onScreen": [
+            "架空の例",
+            "取引総額100万円"
+          ],
+          "diagram": "総額と売上を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引総額",
+            "運営の売上"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "マーケットプレイスは、売り手と買い手が取引する場です。その仕組みを提供する土台をプラットフォームと呼び、マーケットプレイスはプラットフォームの一種とも言えます。",
+          "onScreen": [
+            "Marketplace：売り手と買い手が出会う市場",
+            "Platform：取引の土台"
+          ],
+          "diagram": "売り手と買い手を結ぶ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "売り手",
+            "運営会社／プラットフォーム",
+            "買い手"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "取引"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "手数料の例",
+          "narration": "架空の例です。取引総額100万円で、運営会社が手数料として10パーセントを受け取るなら、手数料は10万円です。この例では、その10万円を運営会社の売上として数えます。残りの90万円は、送料などを差し引く前の売り手側の分です。",
+          "onScreen": [
+            "架空の例",
+            "100万円×10%＝10万円"
+          ],
+          "diagram": "手数料を計算する",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "取引総額100万円",
+            "手数料10%",
+            "運営の売上10万円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "定義の違い",
+          "narration": "取引総額の数え方は会社ごとに違い、返品や送料を含むかどうかも変わります。比べるときは、定義をそろえてください。",
+          "onScreen": [
+            "定義をそろえる",
+            "返品・送料の扱い"
+          ],
+          "diagram": "定義の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "返品・送料を含む",
+            "返品・送料を含まない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "取引総額は、市場で成立した取引の合計です。運営会社の売上は、この例では手数料として数える分です。分けて見てください。",
+          "onScreen": [
+            "取引総額≠運営の売上"
+          ],
+          "diagram": "総額と受け取る分",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引総額",
+            "運営の売上"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空のフリマで取引総額200万円、手数料5%なら、手数料はいくら？",
+        "options": [
+          "200万円",
+          "10万円",
+          "5万円"
+        ],
+        "correctIndex": 1,
+        "explanation": "200万円の5%は10万円です。この例では、それを運営会社の売上として数えます。"
+      },
+      "caution": "取引総額の定義は会社ごとに違うため、返品・送料などの扱いをそろえて比べる。",
+      "references": [
+        {
+          "title": "OECD: The role of online marketplaces in enhancing consumer protection",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/the-role-of-online-marketplaces-in-enhancing-consumer-protection_428e4090/ddca0e2e-en.pdf",
+          "checkedOn": "2026-12-20",
+          "claimScope": "マーケットプレイスが買い手と売り手を結ぶ仲介であること。手数料の架空例と計算は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-025",
+      "topic_key": "business-025-wholesale-retail",
+      "title": "メーカー・卸・小売を1枚でつなぐ",
+      "primaryTermIds": [
+        "manufacturer",
+        "wholesale",
+        "retail"
+      ],
+      "learningObjective": "商品がメーカーから卸、小売を経て消費者へ届く流れと各役割",
+      "englishNames": [
+        {
+          "text": "Manufacturer",
+          "meaning": "作る会社"
+        },
+        {
+          "text": "Wholesale",
+          "meaning": "まとめて仕入れ、小売へ売る卸"
+        },
+        {
+          "text": "Retail",
+          "meaning": "消費者に売る小売"
+        }
+      ],
+      "classificationAxis": "商品の流れの中で、誰が何をするか",
+      "fictionalExample": true,
+      "fictionalNote": "お菓子が店に届くまでの流れは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "店に届く前",
+          "narration": "お店に並ぶ前、商品は誰の手を通ってきたのでしょうか。作る会社から、買う人までの流れを描いてみましょう。",
+          "onScreen": [
+            "店に届く前の流れ"
+          ],
+          "diagram": "商品の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "作る会社",
+            "？",
+            "買う人"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "四つの正式名",
+          "narration": "マニュファクチャラーは作る会社、ホールセールは卸、リテールは小売です。卸は、メーカーなどからまとめて仕入れ、小売店へ売って届ける役割です。",
+          "onScreen": [
+            "Manufacturer：作る会社",
+            "Wholesale：まとめて仕入れ、小売へ売る卸",
+            "Retail：消費者に売る小売"
+          ],
+          "diagram": "四つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "メーカー",
+            "卸",
+            "小売"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のお菓子",
+          "narration": "架空の例です。お菓子メーカーが作り、卸がまとめて仕入れ、小売店が仕入れて、消費者に売ります。卸は、保管や配送、小分けをして、たくさんの店へ届ける役割を担います。",
+          "onScreen": [
+            "架空の例",
+            "メーカー→卸→小売→消費者"
+          ],
+          "diagram": "商品の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "メーカー",
+            "卸",
+            "小売",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            },
+            {
+              "from": 2,
+              "to": 3
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "直接売る場合",
+          "narration": "メーカーが自分のお店やネットで消費者に直接売ることもあります。その場合は、外部の卸や小売を通らない流れで、メーカーが小売の役割も担う形です。",
+          "onScreen": [
+            "直接売る流れもある"
+          ],
+          "diagram": "直接の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "メーカー",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "役割で見る",
+          "narration": "名前だけで決めず、誰が作り、誰がまとめて仕入れて届け、誰が消費者に売るのか、役割で見てください。",
+          "onScreen": [
+            "役割で見る"
+          ],
+          "diagram": "役割を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "作る",
+            "まとめて届ける",
+            "消費者に売る"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空のお菓子で、まとめて買って多くの店へ配る役割は？",
+        "options": [
+          "卸",
+          "消費者",
+          "メーカー"
+        ],
+        "correctIndex": 0,
+        "explanation": "卸はまとめて買い、小売店などへ配る役割を担います。"
+      },
+      "caution": "実際の流通は商品や会社ごとに違い、直接販売など卸や小売を通らない流れもある。",
+      "references": [
+        {
+          "title": "OpenStax: The Nature and Functions of Distribution",
+          "url": "https://openstax.org/books/introduction-business-2e/pages/12-1-the-nature-and-functions-of-distribution-place",
+          "checkedOn": "2026-12-20",
+          "claimScope": "メーカー、卸、小売を含む流通の流れと役割。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-026",
+      "topic_key": "business-026-fixed-variable-cost",
+      "title": "売れなくてもかかる費用、売れるほど増える費用",
+      "primaryTermIds": [
+        "fixed-cost",
+        "variable-cost"
+      ],
+      "learningObjective": "一定の活動範囲で固定費と変動費を分ける",
+      "englishNames": [
+        {
+          "text": "Fixed Cost",
+          "meaning": "固定費"
+        },
+        {
+          "text": "Variable Cost",
+          "meaning": "変動費"
+        }
+      ],
+      "classificationAxis": "売れる量で増えるかどうか",
+      "fictionalExample": true,
+      "fictionalNote": "家賃と材料費の金額は架空の店の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "売れない日",
+          "narration": "1個も売れない日にも、家賃はかかります。一方で、材料費は売れる分だけ増えます。費用を二つに分けてみましょう。",
+          "onScreen": [
+            "家賃と材料費"
+          ],
+          "diagram": "二つの費用",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "家賃",
+            "材料費"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "フィックストコストは固定費。一定の範囲では、売れる量が変わっても合計が変わらない費用です。ただし、1個あたりに直すと金額は変わります。バリアブルコストは変動費で、作る量や売る量に応じて合計が増えます。",
+          "onScreen": [
+            "Fixed Cost：固定費",
+            "Variable Cost：変動費"
+          ],
+          "diagram": "量で増えるか",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "固定費",
+            "変動費"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の店",
+          "narration": "注文を受けて作る架空の店では、家賃が月10万円で固定費です。1個作って売るごとに材料費が300円かかるなら、それは変動費です。0個なら材料費は0円、100個なら3万円で、家賃はどちらも10万円です。",
+          "onScreen": [
+            "架空の例",
+            "家賃10万円／月",
+            "材料費0円→3万円"
+          ],
+          "diagram": "固定と変動",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "家賃10万円",
+            "材料費300円×個数"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "範囲の注意",
+          "narration": "ただし、店を増やしたり人を増やしたりすると、固定費も変わります。固定かどうかは、期間と活動の範囲で決まります。",
+          "onScreen": [
+            "期間と範囲で決まる"
+          ],
+          "diagram": "範囲が変わると費用も変わる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "活動の範囲が広がる",
+            "固定費も変わる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "分け方",
+          "narration": "費用を見るときは、量が増えたら合計も増えるか、と考えてください。それが分ける目安になります。",
+          "onScreen": [
+            "量が増えたら増える？"
+          ],
+          "diagram": "分ける問い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "固定費：合計は増えない",
+            "変動費：合計が増える"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の店で、1個売れるごとに増える材料費は？",
+        "options": [
+          "固定費",
+          "変動費",
+          "売上"
+        ],
+        "correctIndex": 1,
+        "explanation": "売れる量に応じて増える費用は変動費です。"
+      },
+      "caution": "固定費か変動費かは期間と活動範囲で変わるため、前提をそろえて分ける。",
+      "references": [
+        {
+          "title": "OpenStax: Principles of Managerial Accounting, Chapter 3 Summary",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-summary",
+          "checkedOn": "2026-12-20",
+          "claimScope": "固定費と変動費、限界利益の考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-027",
+      "topic_key": "business-027-contribution-margin",
+      "title": "1個売れると、固定費をいくらまかなえる？",
+      "primaryTermIds": [
+        "contribution-margin"
+      ],
+      "learningObjective": "売価から1個当たり変動費を引いて限界利益を計算し、粗利と必ず同じではないこと",
+      "englishNames": [
+        {
+          "text": "Contribution Margin",
+          "meaning": "限界利益"
+        }
+      ],
+      "classificationAxis": "1個売れたときに固定費へ回せる分",
+      "fictionalExample": true,
+      "fictionalNote": "売価1,000円、変動費600円の商品は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "売価の内訳",
+          "narration": "架空の商品が1,000円で売れました。この1,000円のうち、固定費を払うために使えるのはいくらでしょうか。",
+          "onScreen": [
+            "架空の例",
+            "売価1,000円"
+          ],
+          "diagram": "売価の内訳",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "売価1,000円",
+            "変動費",
+            "固定費へ回せる分"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "コントリビューション・マージンは限界利益です。ここでは1個あたりの金額で見ます。割合で見る場合は限界利益率と言います。売価から変動費を引いた分で、固定費をまかない、残れば利益になるお金です。",
+          "onScreen": [
+            "Contribution Margin：限界利益"
+          ],
+          "diagram": "売価から変動費を引く",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売価",
+            "変動費",
+            "限界利益"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−変動費"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "計算の例",
+          "narration": "架空の例です。売価1,000円、材料や送料などの変動費が600円なら、限界利益は400円です。1個売れるごとに、固定費をまかなうために400円使えます。",
+          "onScreen": [
+            "架空の例",
+            "1,000円−600円＝400円"
+          ],
+          "diagram": "限界利益の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売価1,000円",
+            "変動費600円",
+            "限界利益400円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−600円"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "粗利との違い",
+          "narration": "1個あたりで見ると、粗利は売価から1個あたりの売上原価を引いた分です。例えば、送料を変動費に入れても売上原価に入れていなければ、引く金額が変わり、限界利益と粗利は同じ額になりません。",
+          "onScreen": [
+            "限界利益と粗利は別",
+            "引く範囲が違う"
+          ],
+          "diagram": "引く範囲の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "限界利益：変動費を引く",
+            "粗利：売上原価を引く"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "使い方",
+          "narration": "限界利益は、1個売れたときに固定費をまかない、残れば利益になる分です。どの費用を引いたかを確認して比べてください。",
+          "onScreen": [
+            "1個で固定費へ回せる分"
+          ],
+          "diagram": "使い方",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "1個売れる",
+            "固定費へ回す"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の商品で売価1,000円、変動費600円なら、限界利益は？",
+        "options": [
+          "600円",
+          "400円",
+          "1,000円"
+        ],
+        "correctIndex": 1,
+        "explanation": "1,000円から600円を引くと400円です。"
+      },
+      "caution": "限界利益と粗利は引く費用の範囲が違う場合があり、必ず同じ額にはならない。",
+      "references": [
+        {
+          "title": "OpenStax: Principles of Managerial Accounting, Chapter 3 Summary",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-summary",
+          "checkedOn": "2026-12-20",
+          "claimScope": "限界利益が固定費をまかない利益に貢献する分であること。架空例と計算は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-028",
+      "topic_key": "business-028-break-even-point",
+      "title": "何個売れれば、利益も損失もゼロになる？",
+      "primaryTermIds": [
+        "break-even-point"
+      ],
+      "learningObjective": "固定費を1個当たり限界利益で割って損益分岐数量を計算する",
+      "englishNames": [
+        {
+          "text": "Break-Even Point",
+          "meaning": "損益分岐点"
+        }
+      ],
+      "classificationAxis": "利益も損失もゼロになる販売量",
+      "fictionalExample": true,
+      "fictionalNote": "固定費40万円、限界利益400円の店は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "黒字のライン",
+          "narration": "月に何個売れれば、利益も損失もゼロになるのでしょうか。勘ではなく、固定費と1個当たりの残りから計算できます。",
+          "onScreen": [
+            "月に何個で±0になる？"
+          ],
+          "diagram": "販売量と利益",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "赤字",
+            "黒字"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "ブレークイーブン・ポイントは損益分岐点です。売上が費用とちょうど等しくなり、利益も損失もゼロになる販売量や売上高を表します。",
+          "onScreen": [
+            "Break-Even Point：損益分岐点"
+          ],
+          "diagram": "売上と費用が等しい点",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "売上",
+            "費用"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "計算の例",
+          "narration": "架空の例です。月の固定費が40万円で、売値から変動費を引いた残り、つまり限界利益が1個400円なら、40万円を400円で割って、月に1,000個が損益分岐数量です。1,000個で利益はゼロで、それを超えると黒字になります。",
+          "onScreen": [
+            "架空の例",
+            "40万円÷400円＝月1,000個",
+            "1,000個で±0"
+          ],
+          "diagram": "損益分岐数量の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "固定費40万円",
+            "限界利益400円",
+            "月1,000個"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "前提の注意",
+          "narration": "この計算は、売価や変動費、固定費が変わらないという前提です。値引きしたり費用が増えたりすれば、必要な個数も変わります。",
+          "onScreen": [
+            "前提が変われば個数も変わる"
+          ],
+          "diagram": "前提と結果",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "前提が変わる",
+            "必要な個数が変わる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "損益分岐点は、固定費を1個当たりの限界利益で割って求めます。前提とセットで見てください。",
+          "onScreen": [
+            "固定費÷1個の残り"
+          ],
+          "diagram": "計算の形",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "固定費",
+            "限界利益",
+            "損益分岐数量"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の店で月の固定費30万円、1個の限界利益300円なら、損益分岐数量は？",
+        "options": [
+          "300個",
+          "月1,000個",
+          "月10,000個"
+        ],
+        "correctIndex": 1,
+        "explanation": "30万円を300円で割ると、月に1,000個です。その個数で利益はゼロです。"
+      },
+      "caution": "売価・変動費・固定費が変わらない前提の計算であり、前提が変われば結果も変わる。",
+      "references": [
+        {
+          "title": "OpenStax: Principles of Managerial Accounting, Chapter 3 Summary",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-summary",
+          "checkedOn": "2026-12-20",
+          "claimScope": "損益分岐点と限界利益の考え方。架空例と計算は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-029",
+      "topic_key": "business-029-operating-profit",
+      "title": "粗利・営業利益・純利益の階段",
+      "primaryTermIds": [
+        "gross-profit",
+        "operating-expenses",
+        "sga",
+        "operating-profit"
+      ],
+      "learningObjective": "控除する費用の範囲を順に示し、どの利益を比べているか言えること",
+      "englishNames": [
+        {
+          "text": "Gross Profit",
+          "meaning": "粗利"
+        },
+        {
+          "text": "Selling, General and Administrative Expenses",
+          "meaning": "販売費及び一般管理費"
+        },
+        {
+          "text": "Operating Profit",
+          "meaning": "営業利益"
+        },
+        {
+          "text": "Net Income",
+          "meaning": "純利益"
+        }
+      ],
+      "classificationAxis": "どこまで費用を引いた利益か",
+      "fictionalExample": true,
+      "fictionalNote": "売上100万円の会社の金額は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "利益が三つ",
+          "narration": "同じ会社なのに、粗利、営業利益、純利益と、利益が三つ出てくるのはなぜでしょうか。引く費用の範囲が違うからです。",
+          "onScreen": [
+            "利益は三つある"
+          ],
+          "diagram": "三つの利益",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "粗利",
+            "営業利益",
+            "純利益"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "グロス・プロフィットは粗利、エスジーアンドエーは販売費及び一般管理費、オペレーティング・プロフィットは営業利益、ネット・インカムは純利益です。営業にかかる費用を、ここでは営業費用と呼びます。",
+          "onScreen": [
+            "Gross Profit：粗利",
+            "Selling, General and Administrative Expenses (SG&A)",
+            "販売費及び一般管理費",
+            "Operating Profit：営業利益",
+            "Net Income：純利益"
+          ],
+          "diagram": "四つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "粗利",
+            "SG&A",
+            "営業利益",
+            "純利益"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "階段の例",
+          "narration": "架空の例です。売上100万円から売上原価60万円を引くと粗利40万円。そこから、販売費及び一般管理費など営業にかかる費用をまとめて25万円引くと、営業利益は15万円です。",
+          "onScreen": [
+            "架空の例",
+            "売上100万円−原価60万円＝粗利40万円",
+            "粗利40万円−営業費用25万円＝15万円"
+          ],
+          "diagram": "利益の階段",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上100万円",
+            "売上原価60万円",
+            "粗利40万円",
+            "営業利益15万円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−60万円"
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "label": "−25万円"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "純利益まで",
+          "narration": "営業利益のあと、営業外の損益や税金などを加減した最終的な利益が純利益です。この例で差し引く分が5万円なら、純利益は10万円です。",
+          "onScreen": [
+            "架空の例",
+            "営業利益15万円−5万円＝純利益10万円"
+          ],
+          "diagram": "純利益の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "営業利益15万円",
+            "利息・税金など5万円",
+            "純利益10万円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−5万円"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "比べ方",
+          "narration": "利益を比べるときは、粗利か、営業利益か、純利益か、どの段階の利益かを確認してください。段階が違えば、意味も違います。",
+          "onScreen": [
+            "どの段階の利益か"
+          ],
+          "diagram": "段階を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "粗利",
+            "営業利益",
+            "純利益"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の例で粗利50万円、営業にかかる費用30万円なら、営業利益は？",
+        "options": [
+          "50万円",
+          "20万円",
+          "80万円"
+        ],
+        "correctIndex": 1,
+        "explanation": "50万円から30万円を引くと20万円です。"
+      },
+      "caution": "利益の段階ごとに引く費用の範囲が違うため、同じ段階同士で比べる。",
+      "references": [
+        {
+          "title": "SEC: Beginners' Guide to Financial Statements",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "checkedOn": "2026-12-20",
+          "claimScope": "売上・費用・最終利益の関係。粗利・営業利益・純利益の段階と架空例は編集部の説明。"
+        },
+        {
+          "title": "OpenStax: Multi-Step and Simple Income Statements",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "checkedOn": "2026-12-20",
+          "claimScope": "段階を分けた損益計算の考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      }
+    },
+    {
+      "id": "business-030",
+      "topic_key": "business-030-cash-flow",
+      "title": "黒字なのにお金が足りない？",
+      "primaryTermIds": [
+        "cash-flow",
+        "accounts-receivable",
+        "accounts-payable"
+      ],
+      "learningObjective": "売掛・買掛の時差から、利益とお金の動きの違いを説明する",
+      "englishNames": [
+        {
+          "text": "Cash Flow",
+          "meaning": "お金の出入り"
+        },
+        {
+          "text": "Accounts Receivable",
+          "meaning": "売掛金"
+        },
+        {
+          "text": "Accounts Payable",
+          "meaning": "買掛金"
+        }
+      ],
+      "classificationAxis": "利益の計算か、実際のお金の動きか",
+      "fictionalExample": true,
+      "fictionalNote": "売上100万円、入金が翌月の会社は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "入金は来月",
+          "narration": "架空の会社で、今月100万円売れ、費用を引いても黒字でした。でも、お客さんからの振り込みは来月で、仕入れ先への支払いは今月です。黒字でも、手元のお金は足りないことがあります。",
+          "onScreen": [
+            "架空の例",
+            "売上100万円、入金は来月"
+          ],
+          "diagram": "利益とお金",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "利益",
+            "手元のお金"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "キャッシュフローはお金の出入り、アカウンツ・リシーバブルは売掛金、アカウンツ・ペイアブルは買掛金です。売掛金は、売ったけれどまだ受け取っていない、受け取る権利のある金額です。",
+          "onScreen": [
+            "Cash Flow：お金の出入り",
+            "Accounts Receivable：売掛金",
+            "Accounts Payable：買掛金"
+          ],
+          "diagram": "三つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "売掛金",
+            "買掛金"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "時差の例",
+          "narration": "架空の例です。今月100万円売れて売掛金になり、仕入れ先へは今月60万円払いました。手元のお金が少なければ、利益の計算では黒字でも、支払いに困ることがあります。",
+          "onScreen": [
+            "架空の例",
+            "売掛金100万円",
+            "支払い60万円"
+          ],
+          "diagram": "時期のずれ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "売掛金100万円",
+            "今月の支払い60万円",
+            "入金は来月"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "買掛金",
+          "narration": "買掛金は、仕入れたけれどまだ払っていない、払う義務のある金額です。支払いの期日が後なら、その間お金は手元に残ります。勝手に遅らせてはいけません。",
+          "onScreen": [
+            "買掛金：まだ払っていないお金",
+            "期日を守る"
+          ],
+          "diagram": "買掛金の意味",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "仕入れた",
+            "まだ払っていない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "利益は、売上と費用の計算で決まります。キャッシュフローは、実際にお金が動いた出入りです。両方を見てください。",
+          "onScreen": [
+            "利益とお金の動きは別"
+          ],
+          "diagram": "二つを見る",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "利益",
+            "お金の出入り"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の会社で今月売れて入金が来月の100万円は？",
+        "options": [
+          "買掛金",
+          "売掛金",
+          "現金"
+        ],
+        "correctIndex": 1,
+        "explanation": "売ったけれどまだ受け取っていないお金は売掛金です。"
+      },
+      "caution": "利益とお金の動きは時期がずれるため、売掛金・買掛金の期日も含めて見る。",
+      "references": [
+        {
+          "title": "SEC: Beginners' Guide to Financial Statements",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "checkedOn": "2026-12-20",
+          "claimScope": "利益とお金の動きが別であること。売掛金・買掛金の架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       }
     }
   ]
