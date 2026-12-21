@@ -1505,6 +1505,175 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-21"
+    },
+    {
+      "id": "business-016",
+      "topic_key": "business-016-gross-profit",
+      "title": "粗利は、どこまで引いた利益？",
+      "primaryTermIds": [
+        "cogs",
+        "gross-profit",
+        "gross-margin"
+      ],
+      "learningObjective": "売上原価を引いた粗利と粗利率",
+      "englishNames": [
+        {
+          "text": "Gross Profit",
+          "meaning": "粗利"
+        },
+        {
+          "text": "Cost of Goods Sold",
+          "meaning": "売上原価"
+        },
+        {
+          "text": "Gross Profit Margin",
+          "meaning": "粗利率"
+        }
+      ],
+      "classificationAxis": "売上から売上原価を引いた段階",
+      "fictionalExample": true,
+      "fictionalNote": "金額は架空の店の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "粗利とは",
+          "narration": "粗利とは、売上から何を引いた利益でしょう。引くのは、売れた商品の仕入れなどにかかったお金、売上原価です。売上から売上原価を引いたものが、粗利です。",
+          "onScreen": [
+            "売上−売上原価＝粗利"
+          ],
+          "diagram": "粗利の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上",
+            "売上原価",
+            "粗利"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "原価を引く"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "英語では",
+          "narration": "粗利はグロス・プロフィット、売上原価はコスト・オブ・グッズ・ソールド。粗利率はグロス・プロフィット・マージンと呼びます。",
+          "onScreen": [
+            "Gross Profit＝粗利",
+            "Cost of Goods Sold＝売上原価",
+            "Gross Profit Margin＝粗利率"
+          ],
+          "diagram": "三つの言葉",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "粗利",
+            "売上原価",
+            "粗利率"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の店",
+          "narration": "架空のお店で売上が100万円、売上原価が60万円なら、粗利は40万円。売上のうち粗利は40パーセントです。これが粗利率です。",
+          "onScreen": [
+            "架空の例",
+            "100万円−60万円＝40万円",
+            "粗利率 40万円÷100万円＝40%"
+          ],
+          "diagram": "粗利と粗利率",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売上100万円",
+            "原価60万円",
+            "粗利40万円",
+            "粗利率40%"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "原価を引く"
+            },
+            {
+              "from": 2,
+              "to": 3,
+              "label": "売上で割る"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "まだ引いていない費用",
+          "narration": "粗利のところでは、家賃や広告費、管理する人たちの人件費などの営業費用は、まだ引いていません。その後の費用が大きければ、最後は赤字になることもあります。",
+          "onScreen": [
+            "営業費用はまだ引いていない",
+            "粗利があっても赤字に"
+          ],
+          "diagram": "費用を引く順序",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "粗利",
+            "最後の利益／赤字"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1,
+              "label": "−営業費用など"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "段階を確認",
+          "narration": "粗利は、最後の利益とは別です。売上原価を引いたところまでの数字です。粗利率は、粗利を売上で割って出します。",
+          "onScreen": [
+            "粗利≠最終の利益",
+            "粗利率＝粗利÷売上"
+          ],
+          "diagram": "利益の段階",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "粗利",
+            "最終の利益"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "売上100万円、売上原価60万円のとき、粗利率は？",
+        "options": [
+          "40%",
+          "60%",
+          "100%"
+        ],
+        "correctIndex": 0,
+        "explanation": "粗利は40万円。これを売上100万円で割るので、粗利率は40%です。"
+      },
+      "caution": "粗利は売上原価を引いたところまでの数字で、営業費用などを引いた最後の利益とは異なる。",
+      "references": [
+        {
+          "title": "OpenStax: Multi-Step Income Statements",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "checkedOn": "2026-12-15",
+          "claimScope": "純売上−売上原価=粗利、粗利率の式、営業費用はその後に引くこと。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "SEC: Beginners' Guide to Financial Statements",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "checkedOn": "2026-12-15",
+          "claimScope": "粗利の後に営業費用等を引く順序。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-22"
     }
   ]
 }
