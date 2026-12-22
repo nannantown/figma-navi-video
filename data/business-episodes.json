@@ -1674,6 +1674,164 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-22"
+    },
+    {
+      "id": "business-017",
+      "topic_key": "business-017-b2b-saas-subscription",
+      "title": "B2B・SaaS・サブスクは同時に成立する？",
+      "primaryTermIds": [
+        "b2b",
+        "saas",
+        "subscription"
+      ],
+      "learningObjective": "取引相手・提供方式・支払いの3軸",
+      "englishNames": [
+        {
+          "text": "B2B = Business to Business",
+          "meaning": "企業同士の取引"
+        },
+        {
+          "text": "SaaS = Software as a Service",
+          "meaning": "サービスとして提供されるソフトウェア"
+        },
+        {
+          "text": "Subscription",
+          "meaning": "継続して払う仕組み"
+        }
+      ],
+      "classificationAxis": "誰に・どう届け・どう払うかの3軸",
+      "fictionalExample": true,
+      "fictionalNote": "会計アプリは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "同時に使える？",
+          "narration": "ビーツービー、サース、サブスク。この三つは、どれか一つを選ぶ言葉ではありません。一つのサービスに、三つとも当てはまることがあります。",
+          "onScreen": [
+            "3つとも当てはまることがある"
+          ],
+          "diagram": "三つの軸",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "誰に売るか",
+            "どう届けるか",
+            "どう払うか"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "英語の名前",
+          "narration": "ビーツービーはビジネス・トゥ・ビジネス、会社同士の取引です。サースはインターネット上のソフトを使う形、サブスクリプションは継続払いです。",
+          "onScreen": [
+            "B2B = Business to Business",
+            "SaaS = Software as a Service",
+            "Subscription＝継続払い"
+          ],
+          "diagram": "言葉と意味",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "企業同士",
+            "クラウドのソフト",
+            "継続払い"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の会計アプリ",
+          "narration": "たとえば架空の会計アプリ。会社向けで、クラウドから使えて、月額で払うなら、三つすべてに当てはまります。",
+          "onScreen": [
+            "架空の例",
+            "会社向け・クラウド・月額"
+          ],
+          "diagram": "アプリの三つの特徴",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "B2B：会社向け",
+            "SaaS：クラウド",
+            "サブスク：月額"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "相手を変えると",
+          "narration": "この架空のアプリを個人向けに変えると、会社から個人への取引、ビーツーシーになります。でも、クラウドで月額払いなら、サースとサブスクは変わりません。",
+          "onScreen": [
+            "架空の例",
+            "B2C = Business to Consumer",
+            "SaaS・サブスクは変わらない"
+          ],
+          "diagram": "取引相手の変化",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "B2B：会社向け",
+            "B2C：個人向け",
+            "SaaS・サブスク：変わらない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "三つの問い",
+          "narration": "誰に売るか、どう届けるか、どう払うか。見ているところが違うので、組み合わせて説明できます。",
+          "onScreen": [
+            "誰に・どう届け・どう払う"
+          ],
+          "diagram": "三つの問い",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "誰に",
+            "どう届ける",
+            "どう払う"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "会社向けのクラウド会計アプリを月額で提供する場合は？",
+        "options": [
+          "B2Bだけ",
+          "SaaSだけ",
+          "B2B・SaaS・サブスクのすべて"
+        ],
+        "correctIndex": 2,
+        "explanation": "会社向け、クラウドのソフト、継続払いという別々の特徴が、同時に当てはまります。"
+      },
+      "caution": "B2B、SaaS、サブスクは別々の軸を表し、どれか一つだけを選ぶ言葉ではない。",
+      "references": [
+        {
+          "title": "Shopify: B2B terminology",
+          "url": "https://help.shopify.com/en/manual/b2b/getting-started/terminology",
+          "checkedOn": "2026-12-15",
+          "claimScope": "B2Bは企業同士の取引。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "NIST: Software as a Service",
+          "url": "https://csrc.nist.gov/glossary/term/Software_as_a_Service",
+          "checkedOn": "2026-12-15",
+          "claimScope": "提供者のクラウド上のアプリを使う提供方式。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "Stripe: How subscriptions work",
+          "url": "https://docs.stripe.com/billing/subscriptions/overview",
+          "checkedOn": "2026-12-15",
+          "claimScope": "継続支払いで商品・サービスへアクセスする仕組み。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "Shopify: Business to Consumer (B2C)",
+          "url": "https://www.shopify.com/blog/what-is-business-to-consumer-b2c-definition-and-guide",
+          "checkedOn": "2026-12-15",
+          "claimScope": "B2Cは企業が個人の顧客へ売る形で、B2Bは企業同士という対比。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-23"
     }
   ]
 }
