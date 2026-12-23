@@ -1832,6 +1832,157 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-23"
+    },
+    {
+      "id": "business-018",
+      "topic_key": "business-018-value-proposition",
+      "title": "「PDFが出せます」は、なぜうれしい？機能と価値提案",
+      "primaryTermIds": [
+        "value-proposition",
+        "benefit",
+        "feature"
+      ],
+      "learningObjective": "機能と顧客にとっての価値の違い",
+      "englishNames": [
+        {
+          "text": "Value Proposition",
+          "meaning": "顧客にとっての価値の提案"
+        },
+        {
+          "text": "Feature",
+          "meaning": "機能"
+        },
+        {
+          "text": "Benefit",
+          "meaning": "顧客のうれしさ・便益"
+        }
+      ],
+      "classificationAxis": "機能と顧客にとっての価値の違い",
+      "fictionalExample": true,
+      "fictionalNote": "アプリと利用場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "機能の先を考える",
+          "narration": "便利な機能があっても、相手に何がうれしいかは、まだ伝わらないかもしれません。機能と、その先で助かることを分けてみましょう。",
+          "onScreen": [
+            "機能の先にあるうれしさ"
+          ],
+          "diagram": "機能と顧客のうれしさを比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "機能",
+            "顧客のうれしさ"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "価値提案とは",
+          "narration": "バリュープロポジションは、誰に、何がうれしいのかを伝える一文です。誰の困りごとに応えるのか、ほかの選択肢と何が違うのかも、その一文に入れてください。",
+          "onScreen": [
+            "Value Proposition",
+            "誰に・何がうれしいかを伝える一文"
+          ],
+          "diagram": "価値提案の要素を並べる",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "誰に",
+            "困りごと",
+            "うれしさ",
+            "他との違い"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のアプリ",
+          "narration": "架空の請求書アプリで、PDFを書き出してメールで送れるのは機能です。紙に書き写して渡す手間が減るかもしれない。これが、お客さんにとってのうれしさです。",
+          "onScreen": [
+            "架空の例",
+            "Feature（機能）：PDFを書き出して送れる",
+            "Benefit（うれしさ）：書き写す手間が減るかも"
+          ],
+          "diagram": "機能と利用時のうれしさを比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "機能：PDFを書き出して送れる",
+            "うれしさ：書き写す手間が減るかも"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "相手に確かめる",
+          "narration": "たとえば、請求書作りに手間取っている個人事業主には、こう伝えます。「そのまま送れるので、書き写す手間が減ります」。ただ、本当に助かるかは、相手に聞いて確かめてください。",
+          "onScreen": [
+            "架空の例",
+            "誰に・困りごと・うれしさ",
+            "相手に合うか確認"
+          ],
+          "diagram": "価値提案を相手に確かめる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "価値の提案",
+            "相手に確認"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "価値を一文に",
+          "narration": "機能を並べるだけでは足りません。誰が、どんな困りごとから楽になるのか。ほかの方法と何が違うのか。それを一文にしてください。効果は大げさに言わず、聞きながら言い方を直していきます。",
+          "onScreen": [
+            "誰に、何がうれしいか",
+            "大げさに言わない"
+          ],
+          "diagram": "価値提案の要素を整理する",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "お客さん",
+            "困りごと",
+            "楽になること",
+            "他との違い"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "請求書アプリで、お客さんにとってのうれしさはどれ？",
+        "options": [
+          "PDFを書き出してメールで送れる",
+          "紙に書き写して渡す手間が減るかもしれない",
+          "アプリに書き出しボタンがある"
+        ],
+        "correctIndex": 1,
+        "explanation": "書き写す手間がどう減るかは、お客さんにとってのうれしさです。実際に合うかは聞いて確かめます。"
+      },
+      "caution": "うれしさを言い切らず、相手に合うか聞いて確かめる。効果を大げさに言わない。",
+      "references": [
+        {
+          "title": "HBS Online: How to Create an Effective Value Proposition",
+          "url": "https://online.hbs.edu/blog/post/creating-a-value-proposition",
+          "checkedOn": "2026-12-15",
+          "claimScope": "価値提案が提供内容と他との違いを伝え、顧客の用事から考えるという説明。機能と便益の対比、架空例、大げさに言わない注意は編集部の説明。"
+        },
+        {
+          "title": "Strategyzer: Value proposition",
+          "url": "https://www.strategyzer.com/value-proposition",
+          "checkedOn": "2026-12-15",
+          "claimScope": "顧客の用事・困りごと・うれしさに合わせて価値を設計する考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-24"
     }
   ]
 }
