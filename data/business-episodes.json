@@ -1983,6 +1983,148 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-24"
+    },
+    {
+      "id": "business-019",
+      "topic_key": "business-019-customer-segment",
+      "title": "「みんな向け」は、誰向け？",
+      "primaryTermIds": [
+        "customer-segment"
+      ],
+      "learningObjective": "共通点による顧客の分け方",
+      "englishNames": [
+        {
+          "text": "Customer Segment",
+          "meaning": "共通点で分けた顧客の集まり"
+        }
+      ],
+      "classificationAxis": "顧客の分け方",
+      "fictionalExample": true,
+      "fictionalNote": "予約アプリと顧客の集まりは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "みんな向けの難しさ",
+          "narration": "みんなに使ってほしいと思っても、誰の何を助けたいのか、ぼやけてしまいます。まず、共通点のあるお客さんを考えてみてください。",
+          "onScreen": [
+            "誰の困りごと？"
+          ],
+          "diagram": "広い市場と顧客の集まりを比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "みんな",
+            "共通点のある集まり"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "顧客の集まり",
+          "narration": "カスタマーセグメントは、共通点で分けたお客さんの集まりです。似た困りごとを持つ人たちを考えると、最初に話を聞く相手を選びやすくなります。",
+          "onScreen": [
+            "Customer Segment",
+            "共通点で分けたお客さんの集まり"
+          ],
+          "diagram": "顧客の集まりを並べる",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "集まりA",
+            "集まりB",
+            "集まりC"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の予約アプリ",
+          "narration": "架空の予約アプリなら、電話予約の対応に困る小さな美容室、という集まりが考えられます。どんな場面で、何に困っているかで分ける考え方です。",
+          "onScreen": [
+            "架空の例",
+            "電話予約に困る小さな美容室"
+          ],
+          "diagram": "場面と困りごとから集まりを考える",
+          "diagramKind": "map",
+          "diagramNodes": [
+            "小さな美容室",
+            "電話予約",
+            "対応に困る"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "分け方は一つではない",
+          "narration": "お客さんの分け方は、年齢のような分かりやすい区切りだけではありません。場面や困りごとでも分けられます。ただ、そういうお客さんが本当にいるかは、決めつけずに確かめてください。",
+          "onScreen": [
+            "年齢などの区切りだけではない",
+            "本当にいるか確かめる"
+          ],
+          "diagram": "顧客の分け方を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "年齢などの区切り",
+            "場面や困りごと"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "一つ選んで確かめる",
+          "narration": "最初に確かめる集まりを一つ選んで、実際に話を聞いてみてください。困りごとが共通しているかを見ながら、分け方を直していきます。",
+          "onScreen": [
+            "一つ選んで話を聞く",
+            "分け方を見直す"
+          ],
+          "diagram": "顧客の集まりを検証する",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "一つ選ぶ",
+            "話を聞く",
+            "見直す"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の予約アプリで、最初に確かめるお客さんの集まりとして適切なのは？",
+        "options": [
+          "年齢に関係なく全員",
+          "アプリを使うかもしれない全員",
+          "電話予約の対応に困る小さな美容室"
+        ],
+        "correctIndex": 2,
+        "explanation": "場面と困りごとが具体的なので、共通する困りごとがあるか確かめられます。"
+      },
+      "caution": "分けたお客さんの集まりは決めつけず、実際に話を聞いて確かめる。",
+      "references": [
+        {
+          "title": "OpenStax: Purpose and Structure of the Marketing Plan",
+          "url": "https://openstax.org/books/principles-marketing/pages/2-3-purpose-and-structure-of-the-marketing-plan",
+          "checkedOn": "2026-12-15",
+          "claimScope": "共通のニーズやウォンツで市場を小さな集まりに分ける定義と、対象を絞る目的。集まりを決めつけず話を聞いて確かめる手順は編集部の説明。"
+        },
+        {
+          "title": "OpenStax: Market Segmentation Chapter Summary",
+          "url": "https://openstax.org/books/principles-marketing/pages/5-chapter-summary",
+          "checkedOn": "2026-12-15",
+          "claimScope": "全ての買い手には届けられないため対象を絞る考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-25"
     }
   ]
 }
