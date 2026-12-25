@@ -2125,6 +2125,146 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-25"
+    },
+    {
+      "id": "business-020",
+      "topic_key": "business-020-needs-wants",
+      "title": "ニーズとウォンツを分ける",
+      "primaryTermIds": [
+        "needs",
+        "wants",
+        "customer-problem"
+      ],
+      "learningObjective": "必要な状態との差と、望む状態との差の違い",
+      "englishNames": [
+        {
+          "text": "Needs",
+          "meaning": "必要な状態との差"
+        },
+        {
+          "text": "Wants",
+          "meaning": "望む状態との差"
+        },
+        {
+          "text": "Customer Problem",
+          "meaning": "お客さんの困りごと"
+        }
+      ],
+      "classificationAxis": "必要な状態との差と、望む状態との差",
+      "fictionalExample": true,
+      "fictionalNote": "ドリルを求める人とその利用場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "欲しいものの先",
+          "narration": "お客さんが欲しいと言ったものは、困りごとをどうにかするための手段かもしれません。望む形と、必要な状態を分けて考えてみましょう。",
+          "onScreen": [
+            "望む形と必要な状態"
+          ],
+          "diagram": "必要なことと欲しい形を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "必要な状態",
+            "望む形"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "二つの言葉",
+          "narration": "必要な状態に、まだ届いていない分がニーズです。望む状態に、まだ届いていない分がウォンツです。仕事の場では、相手が挙げた手段と、その先で必要な状態を、分けて聞くことがあります。",
+          "onScreen": [
+            "Needs：必要な状態との差",
+            "Wants：望む状態との差"
+          ],
+          "diagram": "二つの言葉を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "ニーズ",
+            "ウォンツ"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のドリル",
+          "narration": "架空の例です。ここでは、欲しいと言ったドリルが、ウォンツ側の手段です。必要な状態は、壁に棚が取り付けられていることかもしれません。",
+          "onScreen": [
+            "架空の例",
+            "望む手段：ドリル",
+            "必要な状態？：棚が付いている"
+          ],
+          "diagram": "手段と必要かもしれない状態を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "ドリル",
+            "棚が付いている？"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "推測を確かめる",
+          "narration": "ただし、棚を付けたいと決めつけてはいけません。「何に使いますか」と聞いてください。本人が言ったことと、こちらが思っただけのことは、分けて考えます。",
+          "onScreen": [
+            "何に使いますか？",
+            "本人の話と、こちらの思い込みを分ける"
+          ],
+          "diagram": "話した事実と推測を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "本人の話",
+            "こちらの思い込み"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "困りごとを探る",
+          "narration": "お客さんの困りごと、つまりカスタマープロブレムだと、そのまま決めないでください。使う場面を聞いて、望む手段の先にある必要な状態を、相手と一緒に確かめます。",
+          "onScreen": [
+            "Customer Problem：お客さんの困りごと",
+            "手段の先を聞く"
+          ],
+          "diagram": "質問から必要なことを確かめる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "使い道を聞く",
+            "必要な状態を確かめる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "「ドリルが欲しい」と聞いたとき、次に取る行動は？",
+        "options": [
+          "何に使うかを聞く",
+          "棚を付けたいと決めつける",
+          "ドリルが欲しいことを困りごとと決める"
+        ],
+        "correctIndex": 0,
+        "explanation": "使い道を聞けば、欲しい手段の先にある必要なことを確かめられます。"
+      },
+      "caution": "相手の言葉をそのまま本当の困りごとと決めず、本人の話とこちらの思い込みを分ける。",
+      "references": [
+        {
+          "title": "OpenStax: Early Theories of Motivation",
+          "url": "https://openstax.org/books/introduction-business-2e/pages/9-1-early-theories-of-motivation",
+          "checkedOn": "2026-12-15",
+          "claimScope": "needは必要な状態との差、wantは望む状態との差という定義。手段と必要な状態を分けて聞く進め方、Customer Problemという用語、架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-15",
+        "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-26"
     }
   ]
 }
