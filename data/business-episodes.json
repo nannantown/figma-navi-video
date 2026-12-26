@@ -2265,6 +2265,141 @@
         "note": "2026-12-15に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-26"
+    },
+    {
+      "id": "business-021",
+      "topic_key": "business-021-jtbd",
+      "title": "人は何を終わらせたくて買う？",
+      "primaryTermIds": [
+        "jtbd"
+      ],
+      "learningObjective": "Jobs to Be Doneを、状況の中で進めたいこととして捉える",
+      "englishNames": [
+        {
+          "text": "Jobs to Be Done",
+          "meaning": "ある状況で前に進めたいこと"
+        }
+      ],
+      "classificationAxis": "商品ではなく、状況と進めたいこと",
+      "fictionalExample": true,
+      "fictionalNote": "通勤中に買う飲み物と利用場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "機能の先",
+          "narration": "買われた理由は、機能の一覧だけでは分からないことがあります。その人がどんな状況で、何を前に進めたかったのかを見てみましょう。",
+          "onScreen": [
+            "機能の先にある理由"
+          ],
+          "diagram": "機能と理由を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "機能",
+            "買う理由"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "ジェイティービーディー、ジョブズ・トゥ・ビー・ダンは、ある状況で前に進めたいこと、という考え方です。人は商品そのものより、進めたいことを任せる相手のように、商品やサービスを選ぶと考えます。",
+          "onScreen": [
+            "JTBD = Jobs to Be Done",
+            "ある状況で前に進めたいこと"
+          ],
+          "diagram": "状況から進めたいことへ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "ある状況",
+            "進めたいこと"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の通勤",
+          "narration": "架空の例です。駅を出たら止まれず、仕事に着くまでに目を覚ましたい人が、蓋を閉められるコーヒーを買いました。進めたいのは、遅れずに、集中できる状態で仕事を始めることかもしれません。",
+          "onScreen": [
+            "架空の例",
+            "遅れず、集中して仕事を始めたい"
+          ],
+          "diagram": "状況と進めたいこと",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "止まれない朝",
+            "集中して仕事を始める"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "比べる相手",
+          "narration": "この見方では、比べる相手は同じコーヒーだけではありません。家で飲む、早く寝る、何も買わない、も候補になります。",
+          "onScreen": [
+            "比べる相手は広い",
+            "何もしない、も候補"
+          ],
+          "diagram": "候補を並べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "別のコーヒー",
+            "家で飲む",
+            "何も買わない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "仮説として書く",
+          "narration": "ただし、進めたいことは推測です。本人の話を聞くまでは、仮説として書き、事実と分けてください。",
+          "onScreen": [
+            "仮説として書く",
+            "本人の話で確かめる"
+          ],
+          "diagram": "仮説と事実を分ける",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "仮説",
+            "本人の話"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の通勤客が蓋を閉められるコーヒーを買った理由を考えるとき、まず見るのは？",
+        "options": [
+          "商品の仕様だけ",
+          "状況と、前に進めたいこと",
+          "値段だけ"
+        ],
+        "correctIndex": 1,
+        "explanation": "状況と前に進めたいことを見ると、機能の先にある買う理由を考えられます。"
+      },
+      "caution": "進めたいことは本人の話で確かめるまで仮説として扱い、事実と分ける。",
+      "references": [
+        {
+          "title": "Christensen Institute: What is Jobs to Be Done Theory?",
+          "url": "https://www.christenseninstitute.org/video/what-is-jobs-to-be-done-theory/",
+          "checkedOn": "2026-12-20",
+          "claimScope": "状況の中で進めたいことがジョブであり、人はそのために商品やサービスを雇うという定義。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-27"
     }
   ]
 }
