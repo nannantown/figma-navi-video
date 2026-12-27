@@ -2400,6 +2400,147 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-27"
+    },
+    {
+      "id": "business-022",
+      "topic_key": "business-022-b2g",
+      "title": "企業に売るのと、行政に売るのは同じ？",
+      "primaryTermIds": [
+        "b2g"
+      ],
+      "learningObjective": "B2Gの取引相手が行政であることと、公共調達の条件は個別確認が必要なこと",
+      "englishNames": [
+        {
+          "text": "Business to Government",
+          "meaning": "企業から行政へ"
+        }
+      ],
+      "classificationAxis": "取引相手が企業か、消費者か、行政か",
+      "fictionalExample": true,
+      "fictionalNote": "市役所へ文具を納める会社は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "役所もお客さん",
+          "narration": "役所や自治体も、文具やシステムを買うお客さんです。では、これは企業向けでしょうか、消費者向けでしょうか。",
+          "onScreen": [
+            "役所もお客さん"
+          ],
+          "diagram": "取引相手を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "企業",
+            "行政"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "ビー・トゥ・ジーは、ビジネス・トゥ・ガバメント。企業が、政府や自治体などの行政に、商品やサービスを売る取引です。",
+          "onScreen": [
+            "B2G = Business to Government",
+            "企業から行政へ"
+          ],
+          "diagram": "企業から行政へ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "企業",
+            "行政"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の納品",
+          "narration": "架空の例です。文具会社が市役所に紙やペンを納めるなら、相手は行政なのでビー・トゥ・ジーです。同じ文具を会社に売れば企業向け、個人に売れば消費者向けです。",
+          "onScreen": [
+            "架空の例",
+            "市役所へ納品＝B2G"
+          ],
+          "diagram": "相手で呼び方が変わる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "会社へ B2B",
+            "個人へ B2C",
+            "市役所へ B2G"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "買い方の違い",
+          "narration": "行政の購入では、公平な手続きや、入札・資格・書類の条件が定められていることがあります。条件は自治体や案件ごとに違います。",
+          "onScreen": [
+            "手続きと条件を確認",
+            "案件ごとに違う"
+          ],
+          "diagram": "条件を確認する",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "入札・資格・書類",
+            "案件ごとに確認"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "ビー・トゥ・ジーは、売るものではなく、相手が行政であることを表します。条件を決めつけず、案件ごとに確かめます。",
+          "onScreen": [
+            "相手が行政＝B2G",
+            "条件は案件ごとに確認"
+          ],
+          "diagram": "相手で分ける",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "企業向け",
+            "行政向け"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の会社が市役所に文具を納める取引は？",
+        "options": [
+          "B2C",
+          "B2G",
+          "D2C"
+        ],
+        "correctIndex": 1,
+        "explanation": "相手が行政なので、Business to Government、つまりB2Gです。"
+      },
+      "caution": "公共調達の資格・入札・書類の条件は自治体や案件ごとに個別確認する。",
+      "references": [
+        {
+          "title": "Investopedia: Business to Government (B2G)",
+          "url": "https://www.investopedia.com/terms/b/business-to-government.asp",
+          "checkedOn": "2026-12-20",
+          "claimScope": "B2Gが行政機関への商品・サービスの販売であること。架空例と図は編集部の説明。"
+        },
+        {
+          "title": "OECD: Unpacking E-commerce",
+          "url": "https://www.oecd.org/en/publications/unpacking-e-commerce_23561431-en/full-report/component-5.html",
+          "checkedOn": "2026-12-20",
+          "claimScope": "消費者・企業・政府の組み合わせで取引関係を表す考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-28"
     }
   ]
 }
