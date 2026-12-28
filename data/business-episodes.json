@@ -2541,6 +2541,156 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-28"
+    },
+    {
+      "id": "business-023",
+      "topic_key": "business-023-c2c-p2p",
+      "title": "C2CとP2Pは、同じ見方？",
+      "primaryTermIds": [
+        "c2c",
+        "p2p"
+      ],
+      "learningObjective": "商取引ではC2CとP2Pが個人同士の取引を指して重なって使われることが多いこと",
+      "englishNames": [
+        {
+          "text": "Consumer to Consumer",
+          "meaning": "消費者から消費者へ"
+        },
+        {
+          "text": "Peer to Peer",
+          "meaning": "対等な相手同士で"
+        }
+      ],
+      "classificationAxis": "消費者同士という当事者と、対等な相手同士がつながる形",
+      "fictionalExample": true,
+      "fictionalNote": "個人同士で中古品を売買する場面は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "個人同士の売買",
+          "narration": "個人が、使わなくなった物を別の個人に売ります。ただし、売り手は運営会社ではありません。運営会社は、相手を見つけて取引する場所や支払いの仕組みを用意しています。",
+          "onScreen": [
+            "架空の例",
+            "個人から個人へ"
+          ],
+          "diagram": "売り手と買い手",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "個人の売り手",
+            "個人の買い手"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "二つの正式名",
+          "narration": "シー・トゥ・シーは、コンシューマー・トゥ・コンシューマー、消費者から消費者へ。ピー・トゥ・ピーは、ピア・トゥ・ピア、対等な相手同士で、という意味です。商取引では、どちらも個人同士の取引を指して重なって使われることが多い言葉です。",
+          "onScreen": [
+            "Consumer to Consumer：消費者から消費者へ",
+            "Peer to Peer：対等な相手同士で"
+          ],
+          "diagram": "二つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "C2C",
+            "P2P"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "重なる例",
+          "narration": "架空の例では、中古品の売買は消費者同士の取引なのでシー・トゥ・シーで、個人同士がつながる形なのでピー・トゥ・ピーとも言えます。",
+          "onScreen": [
+            "架空の例",
+            "C2CでもP2Pでもある"
+          ],
+          "diagram": "重なりを示す",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "C2C",
+            "中古品の売買",
+            "P2P"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 2,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "運営会社の場所",
+          "narration": "運営会社は、多くの場合、物を自分で売るのではなく、取引する場所や支払い、評価の仕組みを用意します。運営会社自身が消費者へ売る分は、企業から消費者への取引として分けて考えます。",
+          "onScreen": [
+            "運営会社は仕組みを用意",
+            "自社販売は別に見る"
+          ],
+          "diagram": "運営会社の役割",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "運営会社の仕組み",
+            "個人同士の取引"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "使い分け",
+          "narration": "シー・トゥ・シーは消費者同士という当事者を、ピー・トゥ・ピーは対等な相手同士がつながる形を強調します。商取引の外では、ピー・トゥ・ピーに別の技術的な意味もあります。",
+          "onScreen": [
+            "C2C：消費者同士",
+            "P2P：対等な相手同士"
+          ],
+          "diagram": "見方の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引の当事者",
+            "つながり方"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の個人同士の中古品売買について、正しいのは？",
+        "options": [
+          "C2CでもP2Pでもあり得る",
+          "運営会社が必ず売り手になる",
+          "企業同士の取引である"
+        ],
+        "correctIndex": 0,
+        "explanation": "消費者同士の取引であり、個人同士のつながり方でもあるため、両方に当てはまり得ます。"
+      },
+      "caution": "商取引ではC2CとP2Pは重なって使われることが多く、運営会社自身の販売は分けて見る。P2Pには技術分野など別の意味もある。",
+      "references": [
+        {
+          "title": "OECD: The role of online marketplaces in enhancing consumer protection",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/the-role-of-online-marketplaces-in-enhancing-consumer-protection_428e4090/ddca0e2e-en.pdf",
+          "checkedOn": "2026-12-20",
+          "claimScope": "オンラインマーケットプレイスが買い手と売り手を結び、C2C取引も含むこと。P2Pの言い換えと架空例は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-29"
     }
   ]
 }
