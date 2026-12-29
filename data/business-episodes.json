@@ -2691,6 +2691,152 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-29"
+    },
+    {
+      "id": "business-024",
+      "topic_key": "business-024-marketplace",
+      "title": "架空フリマの「売上」は誰のもの？",
+      "primaryTermIds": [
+        "marketplace",
+        "platform"
+      ],
+      "learningObjective": "取引総額と運営会社の売上を分け、手数料が運営の売上になる例を計算する",
+      "englishNames": [
+        {
+          "text": "Marketplace",
+          "meaning": "売り手と買い手が出会う市場"
+        },
+        {
+          "text": "Platform",
+          "meaning": "取引の土台"
+        }
+      ],
+      "classificationAxis": "取引の総額か、運営会社が売上として数える分か",
+      "fictionalExample": true,
+      "fictionalNote": "取引総額100万円、手数料10%のフリマは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "取引総額100万円",
+          "narration": "架空のフリマで、ある1か月の取引総額が100万円でした。これは、運営会社の売上が100万円ということでしょうか。",
+          "onScreen": [
+            "架空の例",
+            "取引総額100万円"
+          ],
+          "diagram": "総額と売上を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引総額",
+            "運営の売上"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "マーケットプレイスは、売り手と買い手が取引する場です。その仕組みを提供する土台をプラットフォームと呼び、マーケットプレイスはプラットフォームの一種とも言えます。",
+          "onScreen": [
+            "Marketplace：売り手と買い手が出会う市場",
+            "Platform：取引の土台"
+          ],
+          "diagram": "売り手と買い手を結ぶ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "売り手",
+            "運営会社／プラットフォーム",
+            "買い手"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "取引"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "手数料の例",
+          "narration": "架空の例です。取引総額100万円で、運営会社が手数料として10パーセントを受け取るなら、手数料は10万円です。この例では、その10万円を運営会社の売上として数えます。残りの90万円は、送料などを差し引く前の売り手側の分です。",
+          "onScreen": [
+            "架空の例",
+            "100万円×10%＝10万円"
+          ],
+          "diagram": "手数料を計算する",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "取引総額100万円",
+            "手数料10%",
+            "運営の売上10万円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "定義の違い",
+          "narration": "取引総額の数え方は会社ごとに違い、返品や送料を含むかどうかも変わります。比べるときは、定義をそろえてください。",
+          "onScreen": [
+            "定義をそろえる",
+            "返品・送料の扱い"
+          ],
+          "diagram": "定義の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "返品・送料を含む",
+            "返品・送料を含まない"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "まとめ",
+          "narration": "取引総額は、市場で成立した取引の合計です。運営会社の売上は、この例では手数料として数える分です。分けて見てください。",
+          "onScreen": [
+            "取引総額≠運営の売上"
+          ],
+          "diagram": "総額と受け取る分",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "取引総額",
+            "運営の売上"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空のフリマで取引総額200万円、手数料5%なら、手数料はいくら？",
+        "options": [
+          "200万円",
+          "10万円",
+          "5万円"
+        ],
+        "correctIndex": 1,
+        "explanation": "200万円の5%は10万円です。この例では、それを運営会社の売上として数えます。"
+      },
+      "caution": "取引総額の定義は会社ごとに違うため、返品・送料などの扱いをそろえて比べる。",
+      "references": [
+        {
+          "title": "OECD: The role of online marketplaces in enhancing consumer protection",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/04/the-role-of-online-marketplaces-in-enhancing-consumer-protection_428e4090/ddca0e2e-en.pdf",
+          "checkedOn": "2026-12-20",
+          "claimScope": "マーケットプレイスが買い手と売り手を結ぶ仲介であること。手数料の架空例と計算は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-30"
     }
   ]
 }
