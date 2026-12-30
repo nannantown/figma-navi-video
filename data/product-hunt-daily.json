@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "fetchedAt": "2026-12-30T13:08:39.101Z",
+  "fetchedAt": "2026-12-30T17:05:24.787Z",
   "forVideoDate": "2026-12-31",
   "freshSince": "2026-12-29T08:00:00.000Z",
   "source": "feed",
@@ -20,30 +20,6 @@
       "posts": [
         {
           "order": 1,
-          "id": "1391005",
-          "name": "AI USB Hub",
-          "tagline": "Let your AI agent reboot one USB device at a time",
-          "description": "",
-          "slug": "ai-usb-hub",
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "phUrl": "https://www.producthunt.com/products/ai-usb-hub",
-          "website": "https://www.producthunt.com/r/p/1391005?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-29T21:44:16-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-29T21:44:16-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
-          "order": 2,
           "id": "1381815",
           "name": "Anvil",
           "tagline": "Train open models with Claude Code, Codex, or any agent",
@@ -67,7 +43,7 @@
           "fresh": true
         },
         {
-          "order": 3,
+          "order": 2,
           "id": "1389271",
           "name": "Ideogram Canvas",
           "tagline": "Build reusable AI workflows for image, video and 3D",
@@ -91,31 +67,31 @@
           "fresh": true
         },
         {
-          "order": 4,
-          "id": "1390446",
-          "name": "Tesser",
-          "tagline": "A cloud machine for every coding agent and worktree",
+          "order": 3,
+          "id": "1391005",
+          "name": "AI USB Hub",
+          "tagline": "Let your AI agent reboot one USB device at a time",
           "description": "",
-          "slug": "tesser-2",
-          "url": "https://www.producthunt.com/products/tesser-2",
-          "phUrl": "https://www.producthunt.com/products/tesser-2",
-          "website": "https://www.producthunt.com/r/p/1390446?app_id=339",
+          "slug": "ai-usb-hub",
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "phUrl": "https://www.producthunt.com/products/ai-usb-hub",
+          "website": "https://www.producthunt.com/r/p/1391005?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-29T13:38:16-08:00",
+          "createdAt": "2026-12-29T21:44:16-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-29T13:38:16-08:00",
+          "publishedAt": "2026-12-29T21:44:16-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
-          "isDev": true,
+          "isDev": false,
           "inAiCategory": true,
           "listedAfter": "2026-12-29T23:56:44.428Z",
           "fresh": true
         },
         {
-          "order": 5,
+          "order": 4,
           "id": "1389133",
           "name": "Remote for Aware Sessions",
           "tagline": "Share a live coding agent session with a link",
@@ -139,20 +115,20 @@
           "fresh": true
         },
         {
-          "order": 6,
-          "id": "1389964",
-          "name": "Left on README",
-          "tagline": "See how you treat your coding agents, and what they cost",
+          "order": 5,
+          "id": "1390446",
+          "name": "Tesser",
+          "tagline": "A cloud machine for every coding agent and worktree",
           "description": "",
-          "slug": "left-on-readme",
-          "url": "https://www.producthunt.com/products/left-on-readme",
-          "phUrl": "https://www.producthunt.com/products/left-on-readme",
-          "website": "https://www.producthunt.com/r/p/1389964?app_id=339",
+          "slug": "tesser-2",
+          "url": "https://www.producthunt.com/products/tesser-2",
+          "phUrl": "https://www.producthunt.com/products/tesser-2",
+          "website": "https://www.producthunt.com/r/p/1390446?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-29T08:17:36-08:00",
+          "createdAt": "2026-12-29T13:38:16-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-29T08:17:36-08:00",
+          "publishedAt": "2026-12-29T13:38:16-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -163,7 +139,7 @@
           "fresh": true
         },
         {
-          "order": 7,
+          "order": 6,
           "id": "1390787",
           "name": "CPM-o Desktop",
           "tagline": "Talk to your AI agent while it works",
@@ -182,6 +158,30 @@
           "topics": [],
           "isAI": true,
           "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 7,
+          "id": "1387527",
+          "name": "Tencent Hy Hypa",
+          "tagline": "Coding-agent harnesses, adapted to control robots",
+          "description": "",
+          "slug": "hunyuan-a13b",
+          "url": "https://www.producthunt.com/products/hunyuan-a13b",
+          "phUrl": "https://www.producthunt.com/products/hunyuan-a13b",
+          "website": "https://www.producthunt.com/r/p/1387527?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T05:25:05-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T05:25:05-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
           "inAiCategory": true,
           "listedAfter": "2026-12-29T23:56:44.428Z",
           "fresh": true
@@ -212,6 +212,30 @@
         },
         {
           "order": 9,
+          "id": "1389964",
+          "name": "Left on README",
+          "tagline": "See how you treat your coding agents, and what they cost",
+          "description": "",
+          "slug": "left-on-readme",
+          "url": "https://www.producthunt.com/products/left-on-readme",
+          "phUrl": "https://www.producthunt.com/products/left-on-readme",
+          "website": "https://www.producthunt.com/r/p/1389964?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-29T08:17:36-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-29T08:17:36-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 10,
           "id": "1388999",
           "name": "GitHub Copilot Automations for JetBrains",
           "tagline": "Schedule recurring AI coding tasks in JetBrains IDEs",
@@ -235,151 +259,7 @@
           "fresh": true
         },
         {
-          "order": 10,
-          "id": "1387527",
-          "name": "Tencent Hy Hypa",
-          "tagline": "Coding-agent harnesses, adapted to control robots",
-          "description": "",
-          "slug": "hunyuan-a13b",
-          "url": "https://www.producthunt.com/products/hunyuan-a13b",
-          "phUrl": "https://www.producthunt.com/products/hunyuan-a13b",
-          "website": "https://www.producthunt.com/r/p/1387527?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T05:25:05-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T05:25:05-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
           "order": 11,
-          "id": "1384725",
-          "name": "Invofox Field Provenance",
-          "tagline": "See where every extracted value came from",
-          "description": "",
-          "slug": "invofox",
-          "url": "https://www.producthunt.com/products/invofox",
-          "phUrl": "https://www.producthunt.com/products/invofox",
-          "website": "https://www.producthunt.com/r/p/1384725?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-26T18:49:05-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-26T18:49:05-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 12,
-          "id": "1387672",
-          "name": "Latte",
-          "tagline": "Queue up Claude Code, close your laptop, go to bed",
-          "description": "",
-          "slug": "latte",
-          "url": "https://www.producthunt.com/products/latte",
-          "phUrl": "https://www.producthunt.com/products/latte",
-          "website": "https://www.producthunt.com/r/p/1387672?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T06:51:36-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T06:51:36-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 13,
-          "id": "1368437",
-          "name": "Mito Upload Your Existing Labs",
-          "tagline": "Upload your last labs, get a cheaper retest plan",
-          "description": "",
-          "slug": "mito-health",
-          "url": "https://www.producthunt.com/products/mito-health",
-          "phUrl": "https://www.producthunt.com/products/mito-health",
-          "website": "https://www.producthunt.com/r/p/1368437?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-17T16:33:55-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-17T16:33:55-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 14,
-          "id": "1356710",
-          "name": "Roque",
-          "tagline": "One workspace and shared memory for all your AI agents",
-          "description": "",
-          "slug": "roque",
-          "url": "https://www.producthunt.com/products/roque",
-          "phUrl": "https://www.producthunt.com/products/roque",
-          "website": "https://www.producthunt.com/r/p/1356710?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-11T14:21:39-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-11T14:21:39-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 15,
-          "id": "1387407",
-          "name": "TinyASR by Telegram",
-          "tagline": "Offline speech to text in 75 languages, about 35 MB a model",
-          "description": "",
-          "slug": "telegram-messenger",
-          "url": "https://www.producthunt.com/products/telegram-messenger",
-          "phUrl": "https://www.producthunt.com/products/telegram-messenger",
-          "website": "https://www.producthunt.com/r/p/1387407?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T04:18:27-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T04:18:27-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 16,
           "id": "1387638",
           "name": "Ask by AllthingsPM",
           "tagline": "Ask a product question, see who said it and where",
@@ -403,7 +283,7 @@
           "fresh": false
         },
         {
-          "order": 17,
+          "order": 12,
           "id": "1365994",
           "name": "Perplexity Guardian 1 Decider",
           "tagline": "A fast security model that scores threats in one pass",
@@ -427,20 +307,20 @@
           "fresh": false
         },
         {
-          "order": 18,
-          "id": "1386100",
-          "name": "Claude Saved Logins",
-          "tagline": "Let Claude sign in to websites and keep working for you",
+          "order": 13,
+          "id": "1387407",
+          "name": "TinyASR by Telegram",
+          "tagline": "Offline speech to text in 75 languages, about 35 MB a model",
           "description": "",
-          "slug": "claude",
-          "url": "https://www.producthunt.com/products/claude",
-          "phUrl": "https://www.producthunt.com/products/claude",
-          "website": "https://www.producthunt.com/r/p/1386100?app_id=339",
+          "slug": "telegram-messenger",
+          "url": "https://www.producthunt.com/products/telegram-messenger",
+          "phUrl": "https://www.producthunt.com/products/telegram-messenger",
+          "website": "https://www.producthunt.com/r/p/1387407?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-27T11:10:47-08:00",
+          "createdAt": "2026-12-28T04:18:27-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-27T11:10:47-08:00",
+          "publishedAt": "2026-12-28T04:18:27-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -451,31 +331,7 @@
           "fresh": false
         },
         {
-          "order": 19,
-          "id": "1377600",
-          "name": "MiniArtisan",
-          "tagline": "Design laser cut book nooks & wooden models",
-          "description": "",
-          "slug": "miniartisan",
-          "url": "https://www.producthunt.com/products/miniartisan",
-          "phUrl": "https://www.producthunt.com/products/miniartisan",
-          "website": "https://www.producthunt.com/r/p/1377600?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-22T14:26:36-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-22T14:26:36-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 20,
+          "order": 14,
           "id": "1388722",
           "name": "NVIDIA Open Computer Agent (NOCA)",
           "tagline": "Open-source AI agent for secure computer automation",
@@ -499,7 +355,103 @@
           "fresh": false
         },
         {
-          "order": 21,
+          "order": 15,
+          "id": "1388941",
+          "name": "Nuko",
+          "tagline": "AI-friendly browser-based motion design tool",
+          "description": "",
+          "slug": "nuko",
+          "url": "https://www.producthunt.com/products/nuko",
+          "phUrl": "https://www.producthunt.com/products/nuko",
+          "website": "https://www.producthunt.com/r/p/1388941?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T22:38:25-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T22:38:25-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 16,
+          "id": "1386100",
+          "name": "Claude Saved Logins",
+          "tagline": "Let Claude sign in to websites and keep working for you",
+          "description": "",
+          "slug": "claude",
+          "url": "https://www.producthunt.com/products/claude",
+          "phUrl": "https://www.producthunt.com/products/claude",
+          "website": "https://www.producthunt.com/r/p/1386100?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-27T11:10:47-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-27T11:10:47-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 17,
+          "id": "1388631",
+          "name": "Step Code",
+          "tagline": "StepFun’s coding agent for long-running tasks",
+          "description": "",
+          "slug": "step-3-5-flash",
+          "url": "https://www.producthunt.com/products/step-3-5-flash",
+          "phUrl": "https://www.producthunt.com/products/step-3-5-flash",
+          "website": "https://www.producthunt.com/r/p/1388631?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T19:06:07-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T19:06:07-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 18,
+          "id": "1356710",
+          "name": "Roque",
+          "tagline": "One workspace and shared memory for all your AI agents",
+          "description": "",
+          "slug": "roque",
+          "url": "https://www.producthunt.com/products/roque",
+          "phUrl": "https://www.producthunt.com/products/roque",
+          "website": "https://www.producthunt.com/r/p/1356710?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-11T14:21:39-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-11T14:21:39-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 19,
           "id": "1320389",
           "name": "Neuralis",
           "tagline": "Self-hosted AI operating system for your team and agents",
@@ -523,20 +475,68 @@
           "fresh": false
         },
         {
-          "order": 22,
-          "id": "1387313",
-          "name": "ClipStyles",
-          "tagline": "The video editor for Claude that makes finished reels",
+          "order": 20,
+          "id": "1387672",
+          "name": "Latte",
+          "tagline": "Queue up Claude Code, close your laptop, go to bed",
           "description": "",
-          "slug": "clipstyles",
-          "url": "https://www.producthunt.com/products/clipstyles",
-          "phUrl": "https://www.producthunt.com/products/clipstyles",
-          "website": "https://www.producthunt.com/r/p/1387313?app_id=339",
+          "slug": "latte",
+          "url": "https://www.producthunt.com/products/latte",
+          "phUrl": "https://www.producthunt.com/products/latte",
+          "website": "https://www.producthunt.com/r/p/1387672?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T03:22:24-08:00",
+          "createdAt": "2026-12-28T06:51:36-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T03:22:24-08:00",
+          "publishedAt": "2026-12-28T06:51:36-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 21,
+          "id": "1368437",
+          "name": "Mito Upload Your Existing Labs",
+          "tagline": "Upload your last labs, get a cheaper retest plan",
+          "description": "",
+          "slug": "mito-health",
+          "url": "https://www.producthunt.com/products/mito-health",
+          "phUrl": "https://www.producthunt.com/products/mito-health",
+          "website": "https://www.producthunt.com/r/p/1368437?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-17T16:33:55-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-17T16:33:55-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 22,
+          "id": "1384725",
+          "name": "Invofox Field Provenance",
+          "tagline": "See where every extracted value came from",
+          "description": "",
+          "slug": "invofox",
+          "url": "https://www.producthunt.com/products/invofox",
+          "phUrl": "https://www.producthunt.com/products/invofox",
+          "website": "https://www.producthunt.com/r/p/1384725?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-26T18:49:05-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-26T18:49:05-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -572,43 +572,43 @@
         },
         {
           "order": 24,
-          "id": "1388631",
-          "name": "Step Code",
-          "tagline": "StepFun’s coding agent for long-running tasks",
+          "id": "1387313",
+          "name": "ClipStyles",
+          "tagline": "The video editor for Claude that makes finished reels",
           "description": "",
-          "slug": "step-3-5-flash",
-          "url": "https://www.producthunt.com/products/step-3-5-flash",
-          "phUrl": "https://www.producthunt.com/products/step-3-5-flash",
-          "website": "https://www.producthunt.com/r/p/1388631?app_id=339",
+          "slug": "clipstyles",
+          "url": "https://www.producthunt.com/products/clipstyles",
+          "phUrl": "https://www.producthunt.com/products/clipstyles",
+          "website": "https://www.producthunt.com/r/p/1387313?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T19:06:07-08:00",
+          "createdAt": "2026-12-28T03:22:24-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T19:06:07-08:00",
+          "publishedAt": "2026-12-28T03:22:24-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
-          "isDev": true,
+          "isDev": false,
           "inAiCategory": true,
           "listedAfter": "2026-12-29T02:05:33.193Z",
           "fresh": false
         },
         {
           "order": 25,
-          "id": "1388941",
-          "name": "Nuko",
-          "tagline": "AI-friendly browser-based motion design tool",
+          "id": "1377600",
+          "name": "MiniArtisan",
+          "tagline": "Design laser cut book nooks & wooden models",
           "description": "",
-          "slug": "nuko",
-          "url": "https://www.producthunt.com/products/nuko",
-          "phUrl": "https://www.producthunt.com/products/nuko",
-          "website": "https://www.producthunt.com/r/p/1388941?app_id=339",
+          "slug": "miniartisan",
+          "url": "https://www.producthunt.com/products/miniartisan",
+          "phUrl": "https://www.producthunt.com/products/miniartisan",
+          "website": "https://www.producthunt.com/r/p/1377600?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T22:38:25-08:00",
+          "createdAt": "2026-12-22T14:26:36-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T22:38:25-08:00",
+          "publishedAt": "2026-12-22T14:26:36-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -692,54 +692,6 @@
         },
         {
           "order": 29,
-          "id": "1369796",
-          "name": "NotClass",
-          "tagline": "A whiteboard with an AI teacher that won’t think for you",
-          "description": "",
-          "slug": "notclass",
-          "url": "https://www.producthunt.com/products/notclass",
-          "phUrl": "https://www.producthunt.com/products/notclass",
-          "website": "https://www.producthunt.com/r/p/1369796?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-18T06:19:03-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-18T06:19:03-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-27T22:40:29.956Z",
-          "fresh": false
-        },
-        {
-          "order": 30,
-          "id": "1386062",
-          "name": "Claude Cross-Project Messaging",
-          "tagline": "Let your Claude projects talk to each other",
-          "description": "",
-          "slug": "claude",
-          "url": "https://www.producthunt.com/products/claude",
-          "phUrl": "https://www.producthunt.com/products/claude",
-          "website": "https://www.producthunt.com/r/p/1386062?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-27T10:41:48-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-27T10:41:48-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-27T22:40:29.956Z",
-          "fresh": false
-        },
-        {
-          "order": 31,
           "id": "1259002",
           "name": "AIWriteBook",
           "tagline": "Write, edit, format and distribute books in your voice",
@@ -753,6 +705,54 @@
           "createdAt": "2026-09-23T02:11:32-07:00",
           "featuredAt": null,
           "publishedAt": "2026-09-23T02:11:32-07:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-27T22:40:29.956Z",
+          "fresh": false
+        },
+        {
+          "order": 30,
+          "id": "1375497",
+          "name": "Lanes by Polylane",
+          "tagline": "Autonomous agents that continually improve your software",
+          "description": "",
+          "slug": "polylane",
+          "url": "https://www.producthunt.com/products/polylane",
+          "phUrl": "https://www.producthunt.com/products/polylane",
+          "website": "https://www.producthunt.com/r/p/1375497?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-21T13:16:29-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-21T13:16:29-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-27T22:40:29.956Z",
+          "fresh": false
+        },
+        {
+          "order": 31,
+          "id": "1386062",
+          "name": "Claude Cross-Project Messaging",
+          "tagline": "Let your Claude projects talk to each other",
+          "description": "",
+          "slug": "claude",
+          "url": "https://www.producthunt.com/products/claude",
+          "phUrl": "https://www.producthunt.com/products/claude",
+          "website": "https://www.producthunt.com/r/p/1386062?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-27T10:41:48-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-27T10:41:48-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -788,19 +788,19 @@
         },
         {
           "order": 33,
-          "id": "1375497",
-          "name": "Lanes by Polylane",
-          "tagline": "Autonomous agents that continually improve your software",
+          "id": "1369796",
+          "name": "NotClass",
+          "tagline": "A whiteboard with an AI teacher that won’t think for you",
           "description": "",
-          "slug": "polylane",
-          "url": "https://www.producthunt.com/products/polylane",
-          "phUrl": "https://www.producthunt.com/products/polylane",
-          "website": "https://www.producthunt.com/r/p/1375497?app_id=339",
+          "slug": "notclass",
+          "url": "https://www.producthunt.com/products/notclass",
+          "phUrl": "https://www.producthunt.com/products/notclass",
+          "website": "https://www.producthunt.com/r/p/1369796?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-21T13:16:29-08:00",
+          "createdAt": "2026-12-18T06:19:03-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-21T13:16:29-08:00",
+          "publishedAt": "2026-12-18T06:19:03-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -812,24 +812,24 @@
         },
         {
           "order": 34,
-          "id": "1383495",
-          "name": "T3 Code v0.1.18",
-          "tagline": "Run all your coding agents from one open source app",
+          "id": "1363354",
+          "name": "Canva Dream Lab",
+          "tagline": "Canva's rebuilt AI studio for image, video and audio",
           "description": "",
-          "slug": "t3-code",
-          "url": "https://www.producthunt.com/products/t3-code",
-          "phUrl": "https://www.producthunt.com/products/t3-code",
-          "website": "https://www.producthunt.com/r/p/1383495?app_id=339",
+          "slug": "canva",
+          "url": "https://www.producthunt.com/products/canva",
+          "phUrl": "https://www.producthunt.com/products/canva",
+          "website": "https://www.producthunt.com/r/p/1363354?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-26T00:41:55-08:00",
+          "createdAt": "2026-12-15T06:40:36-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-26T00:41:55-08:00",
+          "publishedAt": "2026-12-15T06:40:36-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
-          "isDev": true,
+          "isDev": false,
           "inAiCategory": true,
           "listedAfter": "2026-12-26T22:28:22.333Z",
           "fresh": false
@@ -860,54 +860,30 @@
         },
         {
           "order": 36,
-          "id": "1384281",
-          "name": "Learning Loop Lab",
-          "tagline": "AI with moving diagrams",
+          "id": "1383495",
+          "name": "T3 Code v0.1.18",
+          "tagline": "Run all your coding agents from one open source app",
           "description": "",
-          "slug": "learning-loop-lab",
-          "url": "https://www.producthunt.com/products/learning-loop-lab",
-          "phUrl": "https://www.producthunt.com/products/learning-loop-lab",
-          "website": "https://www.producthunt.com/r/p/1384281?app_id=339",
+          "slug": "t3-code",
+          "url": "https://www.producthunt.com/products/t3-code",
+          "phUrl": "https://www.producthunt.com/products/t3-code",
+          "website": "https://www.producthunt.com/r/p/1383495?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-26T10:28:51-08:00",
+          "createdAt": "2026-12-26T00:41:55-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-26T10:28:51-08:00",
+          "publishedAt": "2026-12-26T00:41:55-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": true,
-          "isDev": false,
+          "isDev": true,
           "inAiCategory": true,
           "listedAfter": "2026-12-26T22:28:22.333Z",
           "fresh": false
         },
         {
           "order": 37,
-          "id": "1383478",
-          "name": "KineForge Walker",
-          "tagline": "Watch a small robot learn to walk, live in your browser",
-          "description": "",
-          "slug": "kineforge-walker",
-          "url": "https://www.producthunt.com/products/kineforge-walker",
-          "phUrl": "https://www.producthunt.com/products/kineforge-walker",
-          "website": "https://www.producthunt.com/r/p/1383478?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-26T00:33:41-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-26T00:33:41-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-26T22:28:22.333Z",
-          "fresh": false
-        },
-        {
-          "order": 38,
           "id": "1383496",
           "name": "Reverse API Engineer",
           "tagline": "Turn websites into typed API clients",
@@ -926,6 +902,30 @@
           "topics": [],
           "isAI": true,
           "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-26T22:28:22.333Z",
+          "fresh": false
+        },
+        {
+          "order": 38,
+          "id": "1384887",
+          "name": "Tower of HN",
+          "tagline": "Walk into Hacker News and hear the comments out loud",
+          "description": "",
+          "slug": "tower-of-hn",
+          "url": "https://www.producthunt.com/products/tower-of-hn",
+          "phUrl": "https://www.producthunt.com/products/tower-of-hn",
+          "website": "https://www.producthunt.com/r/p/1384887?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-26T21:57:05-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-26T21:57:05-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
           "inAiCategory": true,
           "listedAfter": "2026-12-26T22:28:22.333Z",
           "fresh": false
@@ -956,19 +956,19 @@
         },
         {
           "order": 40,
-          "id": "1384887",
-          "name": "Tower of HN",
-          "tagline": "Walk into Hacker News and hear the comments out loud",
+          "id": "1383478",
+          "name": "KineForge Walker",
+          "tagline": "Watch a small robot learn to walk, live in your browser",
           "description": "",
-          "slug": "tower-of-hn",
-          "url": "https://www.producthunt.com/products/tower-of-hn",
-          "phUrl": "https://www.producthunt.com/products/tower-of-hn",
-          "website": "https://www.producthunt.com/r/p/1384887?app_id=339",
+          "slug": "kineforge-walker",
+          "url": "https://www.producthunt.com/products/kineforge-walker",
+          "phUrl": "https://www.producthunt.com/products/kineforge-walker",
+          "website": "https://www.producthunt.com/r/p/1383478?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-26T21:57:05-08:00",
+          "createdAt": "2026-12-26T00:33:41-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-26T21:57:05-08:00",
+          "publishedAt": "2026-12-26T00:33:41-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -980,19 +980,19 @@
         },
         {
           "order": 41,
-          "id": "1363354",
-          "name": "Canva Dream Lab",
-          "tagline": "Canva's rebuilt AI studio for image, video and audio",
+          "id": "1384281",
+          "name": "Learning Loop Lab",
+          "tagline": "AI with moving diagrams",
           "description": "",
-          "slug": "canva",
-          "url": "https://www.producthunt.com/products/canva",
-          "phUrl": "https://www.producthunt.com/products/canva",
-          "website": "https://www.producthunt.com/r/p/1363354?app_id=339",
+          "slug": "learning-loop-lab",
+          "url": "https://www.producthunt.com/products/learning-loop-lab",
+          "phUrl": "https://www.producthunt.com/products/learning-loop-lab",
+          "website": "https://www.producthunt.com/r/p/1384281?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-15T06:40:36-08:00",
+          "createdAt": "2026-12-26T10:28:51-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-15T06:40:36-08:00",
+          "publishedAt": "2026-12-26T10:28:51-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1004,6 +1004,54 @@
         },
         {
           "order": 42,
+          "id": "1377989",
+          "name": "Second Brain for AI 4.2",
+          "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
+          "description": "",
+          "slug": "second-brain-cloudflare",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "phUrl": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "website": "https://www.producthunt.com/r/p/1377989?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-22T20:26:12-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-22T20:26:12-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-25T23:13:13.234Z",
+          "fresh": false
+        },
+        {
+          "order": 43,
+          "id": "1382296",
+          "name": "Google Flow Agent",
+          "tagline": "Make a 60-second video with voice and music in one chat",
+          "description": "",
+          "slug": "google-flow",
+          "url": "https://www.producthunt.com/products/google-flow",
+          "phUrl": "https://www.producthunt.com/products/google-flow",
+          "website": "https://www.producthunt.com/r/p/1382296?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-25T04:39:59-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-25T04:39:59-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-25T23:13:13.234Z",
+          "fresh": false
+        },
+        {
+          "order": 44,
           "id": "1379473",
           "name": "Vercel Racing Club",
           "tagline": "Race against drivers trained by leading AI models",
@@ -1022,54 +1070,6 @@
           "topics": [],
           "isAI": true,
           "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-25T23:13:13.234Z",
-          "fresh": false
-        },
-        {
-          "order": 43,
-          "id": "1379261",
-          "name": "Loglane",
-          "tagline": "Free Open Source observability for you and your agents",
-          "description": "",
-          "slug": "polylane",
-          "url": "https://www.producthunt.com/products/polylane",
-          "phUrl": "https://www.producthunt.com/products/polylane",
-          "website": "https://www.producthunt.com/r/p/1379261?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-23T08:50:35-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-23T08:50:35-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-25T23:13:13.234Z",
-          "fresh": false
-        },
-        {
-          "order": 44,
-          "id": "1293188",
-          "name": "ThinkRail",
-          "tagline": "the agentic IDE that gets better every time you use it",
-          "description": "",
-          "slug": "thinkrail",
-          "url": "https://www.producthunt.com/products/thinkrail",
-          "phUrl": "https://www.producthunt.com/products/thinkrail",
-          "website": "https://www.producthunt.com/r/p/1293188?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-10-26T03:28:19-07:00",
-          "featuredAt": null,
-          "publishedAt": "2026-10-26T03:28:19-07:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
           "inAiCategory": true,
           "listedAfter": "2026-12-25T23:13:13.234Z",
           "fresh": false
@@ -1100,54 +1100,6 @@
         },
         {
           "order": 46,
-          "id": "1377989",
-          "name": "Second Brain for AI 4.2",
-          "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
-          "description": "",
-          "slug": "second-brain-cloudflare",
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "phUrl": "https://www.producthunt.com/products/second-brain-cloudflare",
-          "website": "https://www.producthunt.com/r/p/1377989?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-22T20:26:12-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-22T20:26:12-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": true,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-25T23:13:13.234Z",
-          "fresh": false
-        },
-        {
-          "order": 47,
-          "id": "1382296",
-          "name": "Google Flow Agent",
-          "tagline": "Make a 60-second video with voice and music in one chat",
-          "description": "",
-          "slug": "google-flow",
-          "url": "https://www.producthunt.com/products/google-flow",
-          "phUrl": "https://www.producthunt.com/products/google-flow",
-          "website": "https://www.producthunt.com/r/p/1382296?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-25T04:39:59-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-25T04:39:59-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": true,
-          "isDev": false,
-          "inAiCategory": true,
-          "listedAfter": "2026-12-25T23:13:13.234Z",
-          "fresh": false
-        },
-        {
-          "order": 48,
           "id": "1375472",
           "name": "GPT-6.2 Cyber",
           "tagline": "OpenAI's security model for exploits, patches and binaries",
@@ -1166,6 +1118,54 @@
           "topics": [],
           "isAI": true,
           "isDev": false,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-25T23:13:13.234Z",
+          "fresh": false
+        },
+        {
+          "order": 47,
+          "id": "1293188",
+          "name": "ThinkRail",
+          "tagline": "the agentic IDE that gets better every time you use it",
+          "description": "",
+          "slug": "thinkrail",
+          "url": "https://www.producthunt.com/products/thinkrail",
+          "phUrl": "https://www.producthunt.com/products/thinkrail",
+          "website": "https://www.producthunt.com/r/p/1293188?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-10-26T03:28:19-07:00",
+          "featuredAt": null,
+          "publishedAt": "2026-10-26T03:28:19-07:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
+          "inAiCategory": true,
+          "listedAfter": "2026-12-25T23:13:13.234Z",
+          "fresh": false
+        },
+        {
+          "order": 48,
+          "id": "1379261",
+          "name": "Loglane",
+          "tagline": "Free Open Source observability for you and your agents",
+          "description": "",
+          "slug": "polylane",
+          "url": "https://www.producthunt.com/products/polylane",
+          "phUrl": "https://www.producthunt.com/products/polylane",
+          "website": "https://www.producthunt.com/r/p/1379261?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-23T08:50:35-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-23T08:50:35-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": true,
+          "isDev": true,
           "inAiCategory": true,
           "listedAfter": "2026-12-25T23:13:13.234Z",
           "fresh": false
@@ -1220,6 +1220,30 @@
         },
         {
           "order": 51,
+          "id": "1348439",
+          "name": "Dingbat",
+          "tagline": "A free Mac widget that tells you which app just dinged",
+          "description": "",
+          "slug": "dingbat",
+          "url": "https://www.producthunt.com/products/dingbat",
+          "phUrl": "https://www.producthunt.com/products/dingbat",
+          "website": "https://www.producthunt.com/r/p/1348439?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-07T10:50:17-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-07T10:50:17-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 52,
           "id": "1389135",
           "name": "TapeREC - Cassette Memo",
           "tagline": "A tactile analog cassette voice recorder for iPhone",
@@ -1243,7 +1267,31 @@
           "fresh": true
         },
         {
-          "order": 52,
+          "order": 53,
+          "id": "1378899",
+          "name": "Fumadocs Factory",
+          "tagline": "Keep docs correct as code changes",
+          "description": "",
+          "slug": "fumadocs",
+          "url": "https://www.producthunt.com/products/fumadocs",
+          "phUrl": "https://www.producthunt.com/products/fumadocs",
+          "website": "https://www.producthunt.com/r/p/1378899?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-23T04:59:34-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-23T04:59:34-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 54,
           "id": "1385859",
           "name": "Magic Middle Click",
           "tagline": "Middle click for the Apple Magic Mouse",
@@ -1267,31 +1315,7 @@
           "fresh": true
         },
         {
-          "order": 53,
-          "id": "1390818",
-          "name": "Outpost",
-          "tagline": "Security for the machines that build software",
-          "description": "",
-          "slug": "outpost-7",
-          "url": "https://www.producthunt.com/products/outpost-7",
-          "phUrl": "https://www.producthunt.com/products/outpost-7",
-          "website": "https://www.producthunt.com/r/p/1390818?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-29T19:24:33-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-29T19:24:33-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
-          "order": 54,
+          "order": 55,
           "id": "1388924",
           "name": "YapShelf",
           "tagline": "Turn the AI chats you already have into a second brain",
@@ -1310,30 +1334,6 @@
           "topics": [],
           "isAI": true,
           "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
-          "order": 55,
-          "id": "1390441",
-          "name": "Bloodmotion",
-          "tagline": "Open-source software to turn HTML to video without a browser",
-          "description": "",
-          "slug": "bloodmotion",
-          "url": "https://www.producthunt.com/products/bloodmotion",
-          "phUrl": "https://www.producthunt.com/products/bloodmotion",
-          "website": "https://www.producthunt.com/r/p/1390441?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-29T13:35:14-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-29T13:35:14-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": true,
           "inAiCategory": false,
           "listedAfter": "2026-12-29T23:56:44.428Z",
           "fresh": true
@@ -1364,54 +1364,6 @@
         },
         {
           "order": 57,
-          "id": "1378899",
-          "name": "Fumadocs Factory",
-          "tagline": "Keep docs correct as code changes",
-          "description": "",
-          "slug": "fumadocs",
-          "url": "https://www.producthunt.com/products/fumadocs",
-          "phUrl": "https://www.producthunt.com/products/fumadocs",
-          "website": "https://www.producthunt.com/r/p/1378899?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-23T04:59:34-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-23T04:59:34-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
-          "order": 58,
-          "id": "1348439",
-          "name": "Dingbat",
-          "tagline": "A free Mac widget that tells you which app just dinged",
-          "description": "",
-          "slug": "dingbat",
-          "url": "https://www.producthunt.com/products/dingbat",
-          "phUrl": "https://www.producthunt.com/products/dingbat",
-          "website": "https://www.producthunt.com/r/p/1348439?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-07T10:50:17-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-07T10:50:17-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T23:56:44.428Z",
-          "fresh": true
-        },
-        {
-          "order": 59,
           "id": "1390754",
           "name": "Wislet",
           "tagline": "Your weather as a small living 3D island",
@@ -1435,44 +1387,92 @@
           "fresh": true
         },
         {
-          "order": 60,
-          "id": "1384564",
-          "name": "Vessel",
-          "tagline": "The fastest React framework",
+          "order": 58,
+          "id": "1390818",
+          "name": "Outpost",
+          "tagline": "Security for the machines that build software",
           "description": "",
-          "slug": "vessel-10",
-          "url": "https://www.producthunt.com/products/vessel-10",
-          "phUrl": "https://www.producthunt.com/products/vessel-10",
-          "website": "https://www.producthunt.com/r/p/1384564?app_id=339",
+          "slug": "outpost-7",
+          "url": "https://www.producthunt.com/products/outpost-7",
+          "phUrl": "https://www.producthunt.com/products/outpost-7",
+          "website": "https://www.producthunt.com/r/p/1390818?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-26T15:11:46-08:00",
+          "createdAt": "2026-12-29T19:24:33-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-26T15:11:46-08:00",
+          "publishedAt": "2026-12-29T19:24:33-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
           "isAI": false,
           "isDev": false,
           "inAiCategory": false,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 59,
+          "id": "1390441",
+          "name": "Bloodmotion",
+          "tagline": "Open-source software to turn HTML to video without a browser",
+          "description": "",
+          "slug": "bloodmotion",
+          "url": "https://www.producthunt.com/products/bloodmotion",
+          "phUrl": "https://www.producthunt.com/products/bloodmotion",
+          "website": "https://www.producthunt.com/r/p/1390441?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-29T13:35:14-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-29T13:35:14-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": true,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T23:56:44.428Z",
+          "fresh": true
+        },
+        {
+          "order": 60,
+          "id": "1376626",
+          "name": "Poolside Desktop Assistant",
+          "tagline": "Run multiple coding agents on macOS",
+          "description": "",
+          "slug": "poolside",
+          "url": "https://www.producthunt.com/products/poolside",
+          "phUrl": "https://www.producthunt.com/products/poolside",
+          "website": "https://www.producthunt.com/r/p/1376626?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-22T03:52:46-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-22T03:52:46-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": true,
+          "inAiCategory": false,
           "listedAfter": "2026-12-29T02:05:33.193Z",
           "fresh": false
         },
         {
           "order": 61,
-          "id": "1387118",
-          "name": "Jife for Google TV",
-          "tagline": "Live English subtitles for Japanese TV, on your Google TV",
+          "id": "1387818",
+          "name": "SwapCap",
+          "tagline": "Remap your Mac keyboard visually like swapping keycaps",
           "description": "",
-          "slug": "jife",
-          "url": "https://www.producthunt.com/products/jife",
-          "phUrl": "https://www.producthunt.com/products/jife",
-          "website": "https://www.producthunt.com/r/p/1387118?app_id=339",
+          "slug": "swapcap",
+          "url": "https://www.producthunt.com/products/swapcap",
+          "phUrl": "https://www.producthunt.com/products/swapcap",
+          "website": "https://www.producthunt.com/r/p/1387818?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T01:30:53-08:00",
+          "createdAt": "2026-12-28T08:11:14-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T01:30:53-08:00",
+          "publishedAt": "2026-12-28T08:11:14-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1484,78 +1484,6 @@
         },
         {
           "order": 62,
-          "id": "1388229",
-          "name": "Rimlet",
-          "tagline": "Control your Mac from the edges of its trackpad",
-          "description": "",
-          "slug": "rimlet",
-          "url": "https://www.producthunt.com/products/rimlet",
-          "phUrl": "https://www.producthunt.com/products/rimlet",
-          "website": "https://www.producthunt.com/r/p/1388229?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T12:40:31-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T12:40:31-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 63,
-          "id": "1389022",
-          "name": "Andromedus",
-          "tagline": "The open-source realtime database for TypeScript",
-          "description": "",
-          "slug": "andromedus",
-          "url": "https://www.producthunt.com/products/andromedus",
-          "phUrl": "https://www.producthunt.com/products/andromedus",
-          "website": "https://www.producthunt.com/r/p/1389022?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T23:27:25-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T23:27:25-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": true,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 64,
-          "id": "1387637",
-          "name": "Cloudy",
-          "tagline": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
-          "description": "",
-          "slug": "cloudy-7",
-          "url": "https://www.producthunt.com/products/cloudy-7",
-          "phUrl": "https://www.producthunt.com/products/cloudy-7",
-          "website": "https://www.producthunt.com/r/p/1387637?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-28T06:30:29-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-28T06:30:29-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 65,
           "id": "1382693",
           "name": "Wee Woo",
           "tagline": "A security guard for your MacBook",
@@ -1579,20 +1507,92 @@
           "fresh": false
         },
         {
-          "order": 66,
-          "id": "1388155",
-          "name": "Geulsoe",
-          "tagline": "A typewriter diary for 2027 that never leaves your PC",
+          "order": 63,
+          "id": "1387118",
+          "name": "Jife for Google TV",
+          "tagline": "Live English subtitles for Japanese TV, on your Google TV",
           "description": "",
-          "slug": "geulsoe",
-          "url": "https://www.producthunt.com/products/geulsoe",
-          "phUrl": "https://www.producthunt.com/products/geulsoe",
-          "website": "https://www.producthunt.com/r/p/1388155?app_id=339",
+          "slug": "jife",
+          "url": "https://www.producthunt.com/products/jife",
+          "phUrl": "https://www.producthunt.com/products/jife",
+          "website": "https://www.producthunt.com/r/p/1387118?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T11:46:49-08:00",
+          "createdAt": "2026-12-28T01:30:53-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T11:46:49-08:00",
+          "publishedAt": "2026-12-28T01:30:53-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 64,
+          "id": "1389022",
+          "name": "Andromedus",
+          "tagline": "The open-source realtime database for TypeScript",
+          "description": "",
+          "slug": "andromedus",
+          "url": "https://www.producthunt.com/products/andromedus",
+          "phUrl": "https://www.producthunt.com/products/andromedus",
+          "website": "https://www.producthunt.com/r/p/1389022?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T23:27:25-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T23:27:25-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": true,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 65,
+          "id": "1387094",
+          "name": "Resaved",
+          "tagline": "Every post you saved. One library on your Mac",
+          "description": "",
+          "slug": "resaved",
+          "url": "https://www.producthunt.com/products/resaved",
+          "phUrl": "https://www.producthunt.com/products/resaved",
+          "website": "https://www.producthunt.com/r/p/1387094?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T01:20:26-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T01:20:26-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 66,
+          "id": "1388229",
+          "name": "Rimlet",
+          "tagline": "Control your Mac from the edges of its trackpad",
+          "description": "",
+          "slug": "rimlet",
+          "url": "https://www.producthunt.com/products/rimlet",
+          "phUrl": "https://www.producthunt.com/products/rimlet",
+          "website": "https://www.producthunt.com/r/p/1388229?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T12:40:31-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T12:40:31-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1628,19 +1628,19 @@
         },
         {
           "order": 68,
-          "id": "1387818",
-          "name": "SwapCap",
-          "tagline": "Remap your Mac keyboard visually like swapping keycaps",
+          "id": "1387637",
+          "name": "Cloudy",
+          "tagline": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
           "description": "",
-          "slug": "swapcap",
-          "url": "https://www.producthunt.com/products/swapcap",
-          "phUrl": "https://www.producthunt.com/products/swapcap",
-          "website": "https://www.producthunt.com/r/p/1387818?app_id=339",
+          "slug": "cloudy-7",
+          "url": "https://www.producthunt.com/products/cloudy-7",
+          "phUrl": "https://www.producthunt.com/products/cloudy-7",
+          "website": "https://www.producthunt.com/r/p/1387637?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T08:11:14-08:00",
+          "createdAt": "2026-12-28T06:30:29-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T08:11:14-08:00",
+          "publishedAt": "2026-12-28T06:30:29-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1652,19 +1652,19 @@
         },
         {
           "order": 69,
-          "id": "1387094",
-          "name": "Resaved",
-          "tagline": "Every post you saved. One library on your Mac",
+          "id": "1384564",
+          "name": "Vessel",
+          "tagline": "The fastest React framework",
           "description": "",
-          "slug": "resaved",
-          "url": "https://www.producthunt.com/products/resaved",
-          "phUrl": "https://www.producthunt.com/products/resaved",
-          "website": "https://www.producthunt.com/r/p/1387094?app_id=339",
+          "slug": "vessel-10",
+          "url": "https://www.producthunt.com/products/vessel-10",
+          "phUrl": "https://www.producthunt.com/products/vessel-10",
+          "website": "https://www.producthunt.com/r/p/1384564?app_id=339",
           "votes": null,
           "comments": null,
-          "createdAt": "2026-12-28T01:20:26-08:00",
+          "createdAt": "2026-12-26T15:11:46-08:00",
           "featuredAt": null,
-          "publishedAt": "2026-12-28T01:20:26-08:00",
+          "publishedAt": "2026-12-26T15:11:46-08:00",
           "dailyRank": null,
           "thumbnail": null,
           "topics": [],
@@ -1676,6 +1676,30 @@
         },
         {
           "order": 70,
+          "id": "1388155",
+          "name": "Geulsoe",
+          "tagline": "A typewriter diary for 2027 that never leaves your PC",
+          "description": "",
+          "slug": "geulsoe",
+          "url": "https://www.producthunt.com/products/geulsoe",
+          "phUrl": "https://www.producthunt.com/products/geulsoe",
+          "website": "https://www.producthunt.com/r/p/1388155?app_id=339",
+          "votes": null,
+          "comments": null,
+          "createdAt": "2026-12-28T11:46:49-08:00",
+          "featuredAt": null,
+          "publishedAt": "2026-12-28T11:46:49-08:00",
+          "dailyRank": null,
+          "thumbnail": null,
+          "topics": [],
+          "isAI": false,
+          "isDev": false,
+          "inAiCategory": false,
+          "listedAfter": "2026-12-29T02:05:33.193Z",
+          "fresh": false
+        },
+        {
+          "order": 71,
           "id": "1388163",
           "name": "Stint Browser",
           "tagline": "A headless browser in Rust for scripts, crawlers and agents",
@@ -1694,30 +1718,6 @@
           "topics": [],
           "isAI": false,
           "isDev": false,
-          "inAiCategory": false,
-          "listedAfter": "2026-12-29T02:05:33.193Z",
-          "fresh": false
-        },
-        {
-          "order": 71,
-          "id": "1376626",
-          "name": "Poolside Desktop Assistant",
-          "tagline": "Run multiple coding agents on macOS",
-          "description": "",
-          "slug": "poolside",
-          "url": "https://www.producthunt.com/products/poolside",
-          "phUrl": "https://www.producthunt.com/products/poolside",
-          "website": "https://www.producthunt.com/r/p/1376626?app_id=339",
-          "votes": null,
-          "comments": null,
-          "createdAt": "2026-12-22T03:52:46-08:00",
-          "featuredAt": null,
-          "publishedAt": "2026-12-22T03:52:46-08:00",
-          "dailyRank": null,
-          "thumbnail": null,
-          "topics": [],
-          "isAI": false,
-          "isDev": true,
           "inAiCategory": false,
           "listedAfter": "2026-12-29T02:05:33.193Z",
           "fresh": false
@@ -1750,7 +1750,7 @@
     }
   ],
   "listing": {
-    "lastCompleteAt": "2026-12-30T13:08:39.101Z",
+    "lastCompleteAt": "2026-12-30T17:05:24.787Z",
     "posts": {
       "1108974": {
         "listedAfter": "2026-12-22T01:02:02.194Z",
@@ -1758,7 +1758,7 @@
       },
       "1259002": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1285937": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
@@ -1766,7 +1766,7 @@
       },
       "1293188": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1303257": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
@@ -1786,7 +1786,7 @@
       },
       "1320389": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1324216": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
@@ -1816,10 +1816,6 @@
         "listedAfter": "2026-12-26T22:28:22.333Z",
         "lastSeenAt": "2026-12-29T23:56:44.428Z"
       },
-      "1344974": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-12-20T15:16:59.290Z"
-      },
       "1347771": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
         "lastSeenAt": "2026-12-22T01:02:02.194Z"
@@ -1834,7 +1830,7 @@
       },
       "1348439": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1348792": {
         "listedAfter": "2026-12-18T22:28:13.097Z",
@@ -1894,7 +1890,7 @@
       },
       "1356710": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1357979": {
         "listedAfter": null,
@@ -1960,10 +1956,6 @@
         "listedAfter": "2026-12-22T01:02:02.194Z",
         "lastSeenAt": "2026-12-26T22:28:22.333Z"
       },
-      "1363042": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-12-20T15:16:59.290Z"
-      },
       "1363173": {
         "listedAfter": "2026-12-19T21:43:41.789Z",
         "lastSeenAt": "2026-12-22T01:02:02.194Z"
@@ -1978,7 +1970,7 @@
       },
       "1363354": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1363400": {
         "listedAfter": "2026-12-24T23:16:23.954Z",
@@ -1990,7 +1982,7 @@
       },
       "1363725": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1363742": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
@@ -2054,15 +2046,11 @@
       },
       "1365994": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1366175": {
         "listedAfter": null,
         "lastSeenAt": "2026-12-22T01:02:02.194Z"
-      },
-      "1366183": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-12-20T15:16:59.290Z"
       },
       "1366624": {
         "listedAfter": "2026-12-20T21:57:11.261Z",
@@ -2084,10 +2072,6 @@
         "listedAfter": "2026-12-22T01:02:02.194Z",
         "lastSeenAt": "2026-12-26T22:28:22.333Z"
       },
-      "1367194": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-12-20T15:16:59.290Z"
-      },
       "1367277": {
         "listedAfter": "2026-12-18T22:28:13.097Z",
         "lastSeenAt": "2026-12-22T01:02:02.194Z"
@@ -2106,7 +2090,7 @@
       },
       "1367567": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1367604": {
         "listedAfter": null,
@@ -2186,7 +2170,7 @@
       },
       "1368437": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1368448": {
         "listedAfter": null,
@@ -2244,10 +2228,6 @@
         "listedAfter": "2026-12-22T01:02:02.194Z",
         "lastSeenAt": "2026-12-27T12:03:43.847Z"
       },
-      "1369117": {
-        "listedAfter": null,
-        "lastSeenAt": "2026-12-20T15:16:59.290Z"
-      },
       "1369142": {
         "listedAfter": "2026-12-19T21:43:41.789Z",
         "lastSeenAt": "2026-12-22T01:02:02.194Z"
@@ -2258,7 +2238,7 @@
       },
       "1369654": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1369684": {
         "listedAfter": "2026-12-22T01:02:02.194Z",
@@ -2266,7 +2246,7 @@
       },
       "1369796": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1369847": {
         "listedAfter": "2026-12-18T22:28:13.097Z",
@@ -2442,7 +2422,7 @@
       },
       "1375472": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1375483": {
         "listedAfter": "2026-12-22T01:02:02.194Z",
@@ -2450,7 +2430,7 @@
       },
       "1375497": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1375701": {
         "listedAfter": "2026-12-22T01:02:02.194Z",
@@ -2478,7 +2458,7 @@
       },
       "1376384": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1376435": {
         "listedAfter": "2026-12-22T23:34:33.989Z",
@@ -2486,7 +2466,7 @@
       },
       "1376626": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1376637": {
         "listedAfter": "2026-12-22T23:34:33.989Z",
@@ -2530,7 +2510,7 @@
       },
       "1377600": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1377833": {
         "listedAfter": "2026-12-22T23:34:33.989Z",
@@ -2542,7 +2522,7 @@
       },
       "1377989": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1378063": {
         "listedAfter": "2026-12-23T23:32:46.716Z",
@@ -2562,7 +2542,7 @@
       },
       "1378899": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1378929": {
         "listedAfter": "2026-12-23T23:32:46.716Z",
@@ -2570,7 +2550,7 @@
       },
       "1379261": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1379328": {
         "listedAfter": "2026-12-23T23:32:46.716Z",
@@ -2598,7 +2578,7 @@
       },
       "1379473": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1379497": {
         "listedAfter": "2026-12-23T23:32:46.716Z",
@@ -2618,11 +2598,11 @@
       },
       "1380003": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1380511": {
         "listedAfter": "2026-12-24T23:16:23.954Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1380796": {
         "listedAfter": "2026-12-24T23:16:23.954Z",
@@ -2642,7 +2622,7 @@
       },
       "1381362": {
         "listedAfter": "2026-12-24T23:16:23.954Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1381637": {
         "listedAfter": "2026-12-24T23:16:23.954Z",
@@ -2654,15 +2634,15 @@
       },
       "1381815": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1382296": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1382693": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1382806": {
         "listedAfter": "2026-12-25T23:13:13.234Z",
@@ -2670,19 +2650,19 @@
       },
       "1383461": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1383478": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1383495": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1383496": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1384116": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
@@ -2694,15 +2674,15 @@
       },
       "1384281": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1384564": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1384725": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1384790": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
@@ -2710,7 +2690,7 @@
       },
       "1384887": {
         "listedAfter": "2026-12-26T22:28:22.333Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1385486": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
@@ -2718,23 +2698,23 @@
       },
       "1385550": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1385859": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1386062": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1386100": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1386334": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1386770": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
@@ -2742,146 +2722,146 @@
       },
       "1386818": {
         "listedAfter": "2026-12-27T22:40:29.956Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387094": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387118": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387313": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387407": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387527": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387637": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387638": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387672": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1387818": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388107": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388155": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388163": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388229": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388631": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388722": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388924": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388941": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1388999": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389022": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389026": {
         "listedAfter": "2026-12-29T02:05:33.193Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389133": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389135": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389271": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1389964": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390441": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390446": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390485": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390754": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390787": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1390818": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       },
       "1391005": {
         "listedAfter": "2026-12-29T23:56:44.428Z",
-        "lastSeenAt": "2026-12-30T13:08:39.101Z"
+        "lastSeenAt": "2026-12-30T17:05:24.787Z"
       }
     }
   },
   "listingHealth": {
     "registry": "carried",
     "thisFetch": "complete",
-    "lastCompleteAt": "2026-12-30T13:08:39.101Z",
+    "lastCompleteAt": "2026-12-30T17:05:24.787Z",
     "hoursSinceComplete": 0,
-    "known": 53,
-    "added": 19,
-    "dated": 19,
+    "known": 72,
+    "added": 0,
+    "dated": 0,
     "belowKnown": 0,
     "noKnownInFeed": 0,
     "feedsWithoutKnown": 0,
-    "registrySize": 260,
+    "registrySize": 274,
     "alerts": [],
     "warnings": []
   }
