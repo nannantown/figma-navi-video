@@ -2837,6 +2837,171 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-30"
+    },
+    {
+      "id": "business-025",
+      "topic_key": "business-025-wholesale-retail",
+      "title": "メーカー・卸・小売を1枚でつなぐ",
+      "primaryTermIds": [
+        "manufacturer",
+        "wholesale",
+        "retail"
+      ],
+      "learningObjective": "商品がメーカーから卸、小売を経て消費者へ届く流れと各役割",
+      "englishNames": [
+        {
+          "text": "Manufacturer",
+          "meaning": "作る会社"
+        },
+        {
+          "text": "Wholesale",
+          "meaning": "まとめて仕入れ、小売へ売る卸"
+        },
+        {
+          "text": "Retail",
+          "meaning": "消費者に売る小売"
+        }
+      ],
+      "classificationAxis": "商品の流れの中で、誰が何をするか",
+      "fictionalExample": true,
+      "fictionalNote": "お菓子が店に届くまでの流れは架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "店に届く前",
+          "narration": "お店に並ぶ前、商品は誰の手を通ってきたのでしょうか。作る会社から、買う人までの流れを描いてみましょう。",
+          "onScreen": [
+            "店に届く前の流れ"
+          ],
+          "diagram": "商品の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "作る会社",
+            "？",
+            "買う人"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "title": "四つの正式名",
+          "narration": "マニュファクチャラーは作る会社、ホールセールは卸、リテールは小売です。卸は、メーカーなどからまとめて仕入れ、小売店へ売って届ける役割です。",
+          "onScreen": [
+            "Manufacturer：作る会社",
+            "Wholesale：まとめて仕入れ、小売へ売る卸",
+            "Retail：消費者に売る小売"
+          ],
+          "diagram": "四つの言葉",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "メーカー",
+            "卸",
+            "小売"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空のお菓子",
+          "narration": "架空の例です。お菓子メーカーが作り、卸がまとめて仕入れ、小売店が仕入れて、消費者に売ります。卸は、保管や配送、小分けをして、たくさんの店へ届ける役割を担います。",
+          "onScreen": [
+            "架空の例",
+            "メーカー→卸→小売→消費者"
+          ],
+          "diagram": "商品の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "メーカー",
+            "卸",
+            "小売",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            },
+            {
+              "from": 1,
+              "to": 2
+            },
+            {
+              "from": 2,
+              "to": 3
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "直接売る場合",
+          "narration": "メーカーが自分のお店やネットで消費者に直接売ることもあります。その場合は、外部の卸や小売を通らない流れで、メーカーが小売の役割も担う形です。",
+          "onScreen": [
+            "直接売る流れもある"
+          ],
+          "diagram": "直接の流れ",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "メーカー",
+            "消費者"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "役割で見る",
+          "narration": "名前だけで決めず、誰が作り、誰がまとめて仕入れて届け、誰が消費者に売るのか、役割で見てください。",
+          "onScreen": [
+            "役割で見る"
+          ],
+          "diagram": "役割を比べる",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "作る",
+            "まとめて届ける",
+            "消費者に売る"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空のお菓子で、まとめて買って多くの店へ配る役割は？",
+        "options": [
+          "卸",
+          "消費者",
+          "メーカー"
+        ],
+        "correctIndex": 0,
+        "explanation": "卸はまとめて買い、小売店などへ配る役割を担います。"
+      },
+      "caution": "実際の流通は商品や会社ごとに違い、直接販売など卸や小売を通らない流れもある。",
+      "references": [
+        {
+          "title": "OpenStax: The Nature and Functions of Distribution",
+          "url": "https://openstax.org/books/introduction-business-2e/pages/12-1-the-nature-and-functions-of-distribution-place",
+          "checkedOn": "2026-12-20",
+          "claimScope": "メーカー、卸、小売を含む流通の流れと役割。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2026-12-31"
     }
   ]
 }
