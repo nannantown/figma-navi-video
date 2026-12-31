@@ -3002,6 +3002,139 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2026-12-31"
+    },
+    {
+      "id": "business-026",
+      "topic_key": "business-026-fixed-variable-cost",
+      "title": "売れなくてもかかる費用、売れるほど増える費用",
+      "primaryTermIds": [
+        "fixed-cost",
+        "variable-cost"
+      ],
+      "learningObjective": "一定の活動範囲で固定費と変動費を分ける",
+      "englishNames": [
+        {
+          "text": "Fixed Cost",
+          "meaning": "固定費"
+        },
+        {
+          "text": "Variable Cost",
+          "meaning": "変動費"
+        }
+      ],
+      "classificationAxis": "売れる量で増えるかどうか",
+      "fictionalExample": true,
+      "fictionalNote": "家賃と材料費の金額は架空の店の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "売れない日",
+          "narration": "1個も売れない日にも、家賃はかかります。一方で、材料費は売れる分だけ増えます。費用を二つに分けてみましょう。",
+          "onScreen": [
+            "家賃と材料費"
+          ],
+          "diagram": "二つの費用",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "家賃",
+            "材料費"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "フィックストコストは固定費。一定の範囲では、売れる量が変わっても合計が変わらない費用です。ただし、1個あたりに直すと金額は変わります。バリアブルコストは変動費で、作る量や売る量に応じて合計が増えます。",
+          "onScreen": [
+            "Fixed Cost：固定費",
+            "Variable Cost：変動費"
+          ],
+          "diagram": "量で増えるか",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "固定費",
+            "変動費"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-3",
+          "title": "架空の店",
+          "narration": "注文を受けて作る架空の店では、家賃が月10万円で固定費です。1個作って売るごとに材料費が300円かかるなら、それは変動費です。0個なら材料費は0円、100個なら3万円で、家賃はどちらも10万円です。",
+          "onScreen": [
+            "架空の例",
+            "家賃10万円／月",
+            "材料費0円→3万円"
+          ],
+          "diagram": "固定と変動",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "家賃10万円",
+            "材料費300円×個数"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-4",
+          "title": "範囲の注意",
+          "narration": "ただし、店を増やしたり人を増やしたりすると、固定費も変わります。固定かどうかは、期間と活動の範囲で決まります。",
+          "onScreen": [
+            "期間と範囲で決まる"
+          ],
+          "diagram": "範囲が変わると費用も変わる",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "活動の範囲が広がる",
+            "固定費も変わる"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "title": "分け方",
+          "narration": "費用を見るときは、量が増えたら合計も増えるか、と考えてください。それが分ける目安になります。",
+          "onScreen": [
+            "量が増えたら増える？"
+          ],
+          "diagram": "分ける問い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "固定費：合計は増えない",
+            "変動費：合計が増える"
+          ],
+          "diagramEdges": []
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の店で、1個売れるごとに増える材料費は？",
+        "options": [
+          "固定費",
+          "変動費",
+          "売上"
+        ],
+        "correctIndex": 1,
+        "explanation": "売れる量に応じて増える費用は変動費です。"
+      },
+      "caution": "固定費か変動費かは期間と活動範囲で変わるため、前提をそろえて分ける。",
+      "references": [
+        {
+          "title": "OpenStax: Principles of Managerial Accounting, Chapter 3 Summary",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-summary",
+          "checkedOn": "2026-12-20",
+          "claimScope": "固定費と変動費、限界利益の考え方。架空例と図は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2027-01-01"
     }
   ]
 }
