@@ -70,8 +70,10 @@
   "20270101": {
     "attempts": 2,
     "failures": [
+      "ProcessingFailedError",
       "ProcessingFailedError"
     ],
-    "lastAttemptAt": "2027-01-01T05:22:47.216Z"
+    "lastAttemptAt": "2027-01-01T05:22:47.216Z",
+    "stopped": "ProcessingFailedError on the last 2 automatic attempts — the video or the account, not a passing glitch. Not retried automatically."
   }
 }
