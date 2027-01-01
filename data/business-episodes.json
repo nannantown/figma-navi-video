@@ -3135,6 +3135,149 @@
         "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
       },
       "date": "2027-01-01"
+    },
+    {
+      "id": "business-027",
+      "topic_key": "business-027-contribution-margin",
+      "title": "1個売れると、固定費をいくらまかなえる？",
+      "primaryTermIds": [
+        "contribution-margin"
+      ],
+      "learningObjective": "売価から1個当たり変動費を引いて限界利益を計算し、粗利と必ず同じではないこと",
+      "englishNames": [
+        {
+          "text": "Contribution Margin",
+          "meaning": "限界利益"
+        }
+      ],
+      "classificationAxis": "1個売れたときに固定費へ回せる分",
+      "fictionalExample": true,
+      "fictionalNote": "売価1,000円、変動費600円の商品は架空の例です。",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "title": "売価の内訳",
+          "narration": "架空の商品が1,000円で売れました。この1,000円のうち、固定費を払うために使えるのはいくらでしょうか。",
+          "onScreen": [
+            "架空の例",
+            "売価1,000円"
+          ],
+          "diagram": "売価の内訳",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "売価1,000円",
+            "変動費",
+            "固定費へ回せる分"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-2",
+          "title": "正式名",
+          "narration": "コントリビューション・マージンは限界利益です。ここでは1個あたりの金額で見ます。割合で見る場合は限界利益率と言います。売価から変動費を引いた分で、固定費をまかない、残れば利益になるお金です。",
+          "onScreen": [
+            "Contribution Margin：限界利益"
+          ],
+          "diagram": "売価から変動費を引く",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売価",
+            "変動費",
+            "限界利益"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−変動費"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "title": "計算の例",
+          "narration": "架空の例です。売価1,000円、材料や送料などの変動費が600円なら、限界利益は400円です。1個売れるごとに、固定費をまかなうために400円使えます。",
+          "onScreen": [
+            "架空の例",
+            "1,000円−600円＝400円"
+          ],
+          "diagram": "限界利益の計算",
+          "diagramKind": "equation",
+          "diagramNodes": [
+            "売価1,000円",
+            "変動費600円",
+            "限界利益400円"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 2,
+              "label": "−600円"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "title": "粗利との違い",
+          "narration": "1個あたりで見ると、粗利は売価から1個あたりの売上原価を引いた分です。例えば、送料を変動費に入れても売上原価に入れていなければ、引く金額が変わり、限界利益と粗利は同じ額になりません。",
+          "onScreen": [
+            "限界利益と粗利は別",
+            "引く範囲が違う"
+          ],
+          "diagram": "引く範囲の違い",
+          "diagramKind": "comparison",
+          "diagramNodes": [
+            "限界利益：変動費を引く",
+            "粗利：売上原価を引く"
+          ],
+          "diagramEdges": []
+        },
+        {
+          "id": "scene-5",
+          "title": "使い方",
+          "narration": "限界利益は、1個売れたときに固定費をまかない、残れば利益になる分です。どの費用を引いたかを確認して比べてください。",
+          "onScreen": [
+            "1個で固定費へ回せる分"
+          ],
+          "diagram": "使い方",
+          "diagramKind": "flow",
+          "diagramNodes": [
+            "1個売れる",
+            "固定費へ回す"
+          ],
+          "diagramEdges": [
+            {
+              "from": 0,
+              "to": 1
+            }
+          ]
+        }
+      ],
+      "applicationQuiz": {
+        "question": "架空の商品で売価1,000円、変動費600円なら、限界利益は？",
+        "options": [
+          "600円",
+          "400円",
+          "1,000円"
+        ],
+        "correctIndex": 1,
+        "explanation": "1,000円から600円を引くと400円です。"
+      },
+      "caution": "限界利益と粗利は引く費用の範囲が違う場合があり、必ず同じ額にはならない。",
+      "references": [
+        {
+          "title": "OpenStax: Principles of Managerial Accounting, Chapter 3 Summary",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-summary",
+          "checkedOn": "2026-12-20",
+          "claimScope": "限界利益が固定費をまかない利益に貢献する分であること。架空例と計算は編集部の説明。"
+        }
+      ],
+      "editorialReview": {
+        "status": "reviewed",
+        "checkedOn": "2026-12-20",
+        "note": "2026-12-20に一次・教育資料で定義と計算を確認し、複数readerのレビューを反映済み。音声・尺・実映像の検証は別途。"
+      },
+      "date": "2027-01-02"
     }
   ]
 }
